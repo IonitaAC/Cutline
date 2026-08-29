@@ -1,0 +1,37 @@
+{
+  "id": "bed-offset-01",
+  "path": "assets/music/bed-offset-01.wav",
+  "durationSec": 60,
+  "bpm": 112,
+  "downbeatOffsetMs": 340,
+  "timeSignature": 4,
+  "sections": [
+    {
+      "name": "intro",
+      "start": 0,
+      "energy": 0.25
+    },
+    {
+      "name": "build",
+      "start": 9.34,
+      "energy": 0.55
+    },
+    {
+      "name": "drop",
+      "start": 18.34,
+      "energy": 0.95
+    },
+    {
+      "name": "outro",
+      "start": 46.34,
+      "energy": 0.35
+    }
+  ],
+  "hits": [
+    18.34,
+    30.34,
+    42.34
+  ],
+  "endBehavior": "fade",
+  "license": "Synthesised by scripts/make-music.mjs. No rights reserved. Replace with a licensed bed for anything shipped."
+}

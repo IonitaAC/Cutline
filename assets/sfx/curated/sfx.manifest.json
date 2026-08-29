@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "version": "1",
+  "note": "Curated by tools/local-gen/bake-sfx.mjs from the raw drop in assets/sfx/, which is gitignored (1366 files, ~1.2 GB). These few are committed so a fresh clone renders with sound. Every entry records the source path it was cut from.",
+  "sets": {
+    "trailer-impact": {
+      "note": "For rapid-trailer: cuts land every 0.6-2.2s, so everything here is short and percussive. Nothing longer than the shortest shot it could sit under.",
+      "entries": [
+        {
+          "file": "impact-boom-soft.wav",
+          "role": "impact",
+          "durationSec": 2.552,
+          "gainTrimDb": -3,
+          "leadInSec": 0,
+          "source": "assets/sfx/Boom/Medium/Medium Cinematic Boom 10.wav",
+          "licence": "royalty-free",
+          "nonCommercial": false,
+          "provenanceUncertain": false
+        },
+        {
+          "file": "whoosh-short-01.wav",
+          "role": "whoosh",
+          "durationSec": 0.249,
+          "gainTrimDb": 0,
+          "leadInSec": 0,
+          "source": "assets/sfx/Swoosh/Swoosh 01 - 01.wav",
+          "licence": "royalty-free",
+          "nonCommercial": false,
+          "provenanceUncertain": false
+        },
+        {
+          "file": "whoosh-short-02.wav",
+          "role": "whoosh",
+          "durationSec": 0.391,
+          "gainTrimDb": -1,
+          "leadInSec": 0,
+          "source": "assets/sfx/Whoosh/1.wav",
+          "licence": "royalty-free",
+          "nonCommercial": false,
+          "provenanceUncertain": false
+        },
+        {
+          "file": "accent-tick.wav",
+          "role": "accent",
+          "durationSec": 0.203,
+          "gainTrimDb": -2,
+          "leadInSec": 0,
+          "source": "assets/sfx/Whooshes/fast woosh 2.mp3",
+          "licence": "royalty-free",
+          "nonCommercial": false,
+          "provenanceUncertain": false
+        }
+      ]
+    },
+    "trailer-swell": {
+      "note": "For hype-trailer: slower cuts and a musical drop to arrive at, so this set can carry risers. Risers are placed early — see leadInSec — because the point is arriving at the cut, not starting on it.",
+      "entries": [
+        {
+          "file": "riser-oscillating.wav",
+          "role": "riser",
+          "durationSec": 1.474,
+          "gainTrimDb": -4,
+          "leadInSec": 1.2,
+          "source": "assets/sfx/Transition/Oscillating Sci-fi Transition 05.wav",
+          "licence": "royalty-free",
+          "nonCommercial": false,
+          "provenanceUncertain": false
+        },
+        {
+          "file": "riser-long.wav",
+          "role": "riser",
+          "durationSec": 1.886,
+          "gainTrimDb": -5,
+          "leadInSec": 1.5,
+          "source": "assets/sfx/Transition/Long Sci-fi Transition 01.wav",
+          "licence": "royalty-free",
+          "nonCommercial": false,
+          "provenanceUncertain": false
+        },
+        {
+          "file": "whoosh-slice.wav",
+          "role": "whoosh",
+          "durationSec": 1.304,
+          "gainTrimDb": -2,
+          "leadInSec": 0,
+          "source": "assets/sfx/Whooshes/Slice Woosh.wav",
+          "licence": "royalty-free",
+          "nonCommercial": false,
+          "provenanceUncertain": false
+        },
+        {
+          "file": "impact-boom-soft.wav",
+          "role": "impact",
+          "durationSec": 2.552,
+          "gainTrimDb": -3,
+          "leadInSec": 0,
+          "source": "assets/sfx/Boom/Medium/Medium Cinematic Boom 10.wav",
+          "licence": "royalty-free",
+          "nonCommercial": false,
+          "provenanceUncertain": false
+        }
+      ]
+    }
+  }
+}

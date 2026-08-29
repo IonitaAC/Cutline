@@ -1,0 +1,149 @@
+{
+  "manifestVersion": 1,
+  "caseId": "investor-deck",
+  "approvedAt": "2026-08-28T10:24:44.972Z",
+  "approvedBy": "ionit@IonitaPC",
+  "approvedWith": "scripts/golden.ts --approve",
+  "source": {
+    "runId": "golden-investor-deck",
+    "version": 1,
+    "prompt": "Investor presentation for Humans.ai. We build the identity infrastructure that ties a digital likeness to a verified person. Licensing that likeness is the revenue model, and every use settles on the ledger automatically.",
+    "styleProfile": "corporate-clean",
+    "language": "en",
+    "targetDurationSec": 45,
+    "musicBedId": null,
+    "totalDurationSec": 45,
+    "sceneCount": 17,
+    "storyboardSha256": "d77bda942ad9a54ad0fa1469a742d27fd8f5e5522a3f9b45ff717ea295c3754b",
+    "compositionSha256": "adfb5e05423bdf28cd9cc4fea30d6859a0e86d1bf2c172e89ae7f183e330f140"
+  },
+  "environment": {
+    "rendering": {
+      "platform": "win32",
+      "arch": "x64",
+      "chrome": "152.0.7928.2",
+      "hyperframes": "0.7.70",
+      "container": "none",
+      "adapters": "mock"
+    },
+    "measurement": {
+      "ffmpeg": "8.1.2-full_build-www.gyan.dev"
+    },
+    "informational": {
+      "node": "v24.15.0",
+      "hostname": "IonitaPC",
+      "dockerAvailable": true
+    }
+  },
+  "thresholds": {
+    "minSsim": 0.999,
+    "maxPeakDeviation": 24,
+    "maxMeanDeviation": 0.02,
+    "maxChangedPixelRatio": 0.0005,
+    "noiseFloor": 3
+  },
+  "frames": [
+    {
+      "index": 0,
+      "timeSec": 2.039,
+      "file": "frames/frame-00-at-2.039s.png",
+      "sha256": "e58aaa30906513813e385194589407170f42cea50bf2f0b1ea63e427b4bf064c",
+      "scene": {
+        "id": "s1",
+        "template": "title-card",
+        "startSec": 0,
+        "durationSec": 3.529,
+        "offsetSec": 2.039,
+        "windowSec": [
+          0.95,
+          3.129
+        ]
+      }
+    },
+    {
+      "index": 1,
+      "timeSec": 8.652,
+      "file": "frames/frame-01-at-8.652s.png",
+      "sha256": "9e3f06d1c2731fe99c605cf935662da9115674fa35f19dec7bc73e6719bd6a21",
+      "scene": {
+        "id": "s4",
+        "template": "broll-caption",
+        "startSec": 7.352,
+        "durationSec": 2.05,
+        "offsetSec": 1.3,
+        "windowSec": [
+          8.302,
+          9.002
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "timeSec": 18.515,
+      "file": "frames/frame-02-at-18.515s.png",
+      "sha256": "29a856f484a163827111bad1981804b4ddf50681879984225df4d2a52626b5f5",
+      "scene": {
+        "id": "s7",
+        "template": "stat-punch",
+        "startSec": 17.039,
+        "durationSec": 2.402,
+        "offsetSec": 1.476,
+        "windowSec": [
+          17.989,
+          19.041
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "timeSec": 28.868,
+      "file": "frames/frame-03-at-28.868s.png",
+      "sha256": "6278e567b99a0c39528f8b165bfe6c409a46e9fd6820cae3f9f649a6efd33fd8",
+      "scene": {
+        "id": "s11",
+        "template": "broll-caption",
+        "startSec": 27.678,
+        "durationSec": 1.829,
+        "offsetSec": 1.19,
+        "windowSec": [
+          28.628,
+          29.107
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "timeSec": 35.354,
+      "file": "frames/frame-04-at-35.354s.png",
+      "sha256": "2d6cdc22ad5c636f9fc1053b45a7b610b141badc5d137efb922a328da7ef56cf",
+      "scene": {
+        "id": "s14",
+        "template": "stat-punch",
+        "startSec": 33.997,
+        "durationSec": 2.163,
+        "offsetSec": 1.357,
+        "windowSec": [
+          34.947,
+          35.76
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "timeSec": 43.018,
+      "file": "frames/frame-05-at-43.018s.png",
+      "sha256": "b976eec5695322f58df0dccbd5e9f0c32593c7478cb652eef2b6ab968b403367",
+      "scene": {
+        "id": "s17",
+        "template": "outro-cta",
+        "startSec": 40.486,
+        "durationSec": 4.514,
+        "offsetSec": 2.532,
+        "windowSec": [
+          41.436,
+          44.6
+        ]
+      }
+    }
+  ]
+}

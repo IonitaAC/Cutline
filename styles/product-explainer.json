@@ -1,0 +1,79 @@
+{
+  "id": "product-explainer",
+  "label": "Product Explainer",
+  "selector": {
+    "blurb": "Room to explain a mechanism. For how-it-works, onboarding and documentation.",
+    "keywords": {
+      "en": ["explainer", "explain", "how", "works", "walkthrough", "tutorial", "onboarding", "guide", "demo", "feature", "documentation", "step"],
+      "ro": ["explicativ", "explica", "explică", "cum", "functioneaza", "funcționează", "ghid", "tutorial", "demonstratie", "demonstrație", "pas", "functie", "funcție"]
+    }
+  },
+
+  "canvas": {
+    "background": "#0D0F14",
+    "accent": "#22C7A9",
+    "scrimRadial": "radial-gradient(circle at 50% 48%, rgba(0,0,0,0.08) 0%, rgba(0,0,0,0.68) 100%)"
+  },
+
+  "pacing": {
+    "baseShotSec": 3.6,
+    "weightMultipliers": { "short": 0.65, "medium": 1.0, "long": 1.55 },
+    "curve": [[0.0, 1.20], [0.25, 1.0], [0.55, 0.88], [0.8, 0.95], [1.0, 1.15]],
+    "energyInfluence": 0.25,
+    "beatQuantizeToleranceMs": 100,
+    "quantizeTo": "beat",
+    "voPadSec": 0.4
+  },
+
+  "transitions": {
+    "budgetPer30s": 2,
+    "defaultDurationSec": 0.35,
+    "table": [
+      { "from": "talking-head", "to": "talking-head", "use": "cut" },
+      { "from": "broll-caption", "to": "broll-caption", "use": "cut" },
+      { "from": "*", "to": "stat-punch", "use": "cut" },
+      { "from": "stat-punch", "to": "*", "use": "cut" },
+      { "from": "title-card", "to": "*", "use": "blur-cross", "durationSec": 0.4 },
+      { "from": "*", "to": "outro-cta", "use": "fade", "durationSec": 0.5 },
+      { "from": "*", "to": "*", "use": "cut" }
+    ]
+  },
+
+  "type": {
+    "family": "'Inter', system-ui, sans-serif",
+    "scale": { "title": 72, "subtitle": 36, "caption": 32, "kicker": 20, "stat": 152 },
+    "weights": { "title": 700, "subtitle": 500, "caption": 500, "stat": 800 },
+    "tracking": { "title": "-0.015em", "stat": "-0.03em" },
+    "color": "#FFFFFF",
+    "scrim": "linear-gradient(transparent 42%, rgba(0,0,0,0.68) 100%)",
+    "autoFit": { "minScale": 0.76, "maxLines": 2 },
+    "safeBoxPct": { "x": 6.8, "y": 8.0 },
+    "minOnScreenSec": { "floor": 0.85, "perWord": 0.32 }
+  },
+
+  "grade": {
+    "location": "ffmpeg",
+    "lut": "assets/luts/clean-product.cube",
+    "strength": 0.65,
+    "previewApprox": "contrast(1.03) saturate(1.04)"
+  },
+
+  "audio": {
+    "targetLufs": -14,
+    "musicGainDb": -20,
+    "duck": { "amountDb": -12, "attackMs": 220, "releaseMs": 450 },
+    "voGainDb": -3,
+    "sfxOnlyAtBoundaries": true,
+    "sfxSet": null,
+    "sfxGainDb": -16,
+    "musicEndsWith": "fade"
+  },
+
+  "lint": {
+    "minShotSec": 1.08,
+    "maxStaticShotSec": 7.5,
+    "maxSimultaneousTextElements": 2,
+    "hookMustLandBySec": 4.0,
+    "maxConsecutiveSameTemplate": 2
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "meta": {
+    "title": "Humans.ai — trailer",
+    "targetDurationSec": 30,
+    "language": "en",
+    "aspect": "16:9",
+    "styleProfile": "rapid-trailer",
+    "musicBedId": "bed-hype-01"
+  },
+  "scenes": [
+    {
+      "id": "s1", "intent": "hook", "weight": "short", "emphasis": "high", "vo": null,
+      "note": "The hook has to land under 1.5s.",
+      "template": "title-card",
+      "slots": { "kicker": "HUMANS.AI", "title": "Identity, verifiable" },
+      "generate": []
+    },
+    {
+      "id": "s2", "intent": "claim", "weight": "short", "emphasis": "medium", "vo": null,
+      "template": "broll-caption",
+      "slots": { "caption": "One avatar", "captionPosition": "center" },
+      "generate": [{ "kind": "footage", "prompt": "Close-up of a digital face forming out of cool light particles, black background, slow motion", "options": { "requestedDurationSec": 3, "motion": "slow", "aspect": "16:9" }, "assetId": null, "jobId": null }]
+    },
+    {
+      "id": "s3", "intent": "context", "weight": "short", "emphasis": "medium", "vo": null,
+      "template": "broll-caption",
+      "slots": { "caption": "Dozens of campaigns", "captionPosition": "center" },
+      "generate": [{ "kind": "footage", "prompt": "Grid of screens showing the same advert in different languages, fast cutting, cool tones and high contrast", "options": { "requestedDurationSec": 3, "motion": "dynamic", "aspect": "16:9" }, "assetId": null, "jobId": null }]
+    },
+    {
+      "id": "s4", "intent": "emphasis", "weight": "short", "emphasis": "high", "vo": null,
+      "template": "stat-punch",
+      "slots": { "headline": "3.2M", "support": "avatars generated" },
+      "generate": []
+    },
+    {
+      "id": "s5", "intent": "proof", "weight": "short", "emphasis": "medium", "vo": null,
+      "template": "broll-caption",
+      "slots": { "caption": "Every playback", "captionPosition": "center" },
+      "generate": [{ "kind": "footage", "prompt": "Lines of code scrolling quickly across a transaction ledger, cool blue light, shallow focus", "options": { "requestedDurationSec": 3, "motion": "dynamic", "aspect": "16:9" }, "assetId": null, "jobId": null }]
+    },
+    {
+      "id": "s6", "intent": "claim", "weight": "short", "emphasis": "medium", "vo": null,
+      "template": "broll-caption",
+      "slots": { "caption": "Leaves a trace", "captionPosition": "center" },
+      "generate": [{ "kind": "footage", "prompt": "A digital fingerprint lighting up on a dark glass surface, fine particles, camera pushing in slowly", "options": { "requestedDurationSec": 3, "motion": "slow", "aspect": "16:9" }, "assetId": null, "jobId": null }]
+    },
+    {
+      "id": "s7", "intent": "emphasis", "weight": "short", "emphasis": "high", "vo": null,
+      "template": "stat-punch",
+      "slots": { "headline": "0 clones", "support": "without consent" },
+      "generate": []
+    },
+    {
+      "id": "s8", "intent": "proof", "weight": "medium", "emphasis": "medium", "vo": null,
+      "template": "broll-caption",
+      "slots": { "caption": "Rights stay with the person", "captionPosition": "lower-third" },
+      "generate": [{ "kind": "footage", "prompt": "Hands signing a digital contract on a tablet, warm side light, shallow depth of field", "options": { "requestedDurationSec": 4, "motion": "slow", "aspect": "16:9" }, "assetId": null, "jobId": null }]
+    },
+    {
+      "id": "s9", "intent": "context", "weight": "short", "emphasis": "medium", "vo": null,
+      "template": "broll-caption",
+      "slots": { "caption": "Not with the platform", "captionPosition": "center" },
+      "generate": [{ "kind": "footage", "prompt": "Server rack seen from below looking up, blinking green lights, wide perspective and strong contrast", "options": { "requestedDurationSec": 3, "motion": "static", "aspect": "16:9" }, "assetId": null, "jobId": null }]
+    },
+    {
+      "id": "s10", "intent": "emphasis", "weight": "short", "emphasis": "high", "vo": null,
+      "template": "stat-punch",
+      "slots": { "headline": "100%", "support": "traceable" },
+      "generate": []
+    },
+    {
+      "id": "s11", "intent": "claim", "weight": "short", "emphasis": "medium", "vo": null,
+      "template": "broll-caption",
+      "slots": { "caption": "Generate in seconds", "captionPosition": "center" },
+      "generate": [{ "kind": "footage", "prompt": "A video generation interface producing new frames in real time, fast animation, cool saturated palette", "options": { "requestedDurationSec": 3, "motion": "dynamic", "aspect": "16:9" }, "assetId": null, "jobId": null }]
+    },
+    {
+      "id": "s12", "intent": "proof", "weight": "short", "emphasis": "medium", "vo": null,
+      "template": "broll-caption",
+      "slots": { "caption": "Publish in minutes", "captionPosition": "center" },
+      "generate": [{ "kind": "footage", "prompt": "Phone showing a video post rising quickly through a feed, vertical motion, neon light", "options": { "requestedDurationSec": 3, "motion": "dynamic", "aspect": "16:9" }, "assetId": null, "jobId": null }]
+    },
+    {
+      "id": "s13", "intent": "proof", "weight": "medium", "emphasis": "medium",
+      "vo": "The avatar stays yours.",
+      "note": "The only vo_driven scene. It locks time — which is why there is exactly one.",
+      "template": "split-focus",
+      "slots": { "caption": "Owned, not borrowed", "layout": "60-40", "avatarSide": "left" },
+      "generate": [
+        { "kind": "avatar", "script": "The avatar stays yours.", "options": { "voiceId": "default", "language": "en", "tone": "energetic" }, "assetId": null, "jobId": null },
+        { "kind": "footage", "prompt": "A control panel listing active licences, slow scroll, large type on a dark background", "options": { "requestedDurationSec": 4, "motion": "slow", "aspect": "16:9" }, "assetId": null, "jobId": null }
+      ]
+    },
+    {
+      "id": "s14", "intent": "claim", "weight": "short", "emphasis": "medium", "vo": null,
+      "template": "broll-caption",
+      "slots": { "caption": "Built on a ledger", "captionPosition": "center" },
+      "generate": [{ "kind": "footage", "prompt": "A network of connected nodes pulsing in sync, abstract graphics, black background with orange accents", "options": { "requestedDurationSec": 3, "motion": "slow", "aspect": "16:9" }, "assetId": null, "jobId": null }]
+    },
+    {
+      "id": "s15", "intent": "emphasis", "weight": "short", "emphasis": "high", "vo": null,
+      "template": "stat-punch",
+      "slots": { "headline": "12 languages", "support": "one source" },
+      "generate": []
+    },
+    {
+      "id": "s16", "intent": "proof", "weight": "short", "emphasis": "medium", "vo": null,
+      "template": "broll-caption",
+      "slots": { "caption": "The same voice", "captionPosition": "center" },
+      "generate": [{ "kind": "footage", "prompt": "An audio waveform morphing smoothly from one language into another, abstract visualisation on a dark background", "options": { "requestedDurationSec": 3, "motion": "dynamic", "aspect": "16:9" }, "assetId": null, "jobId": null }]
+    },
+    {
+      "id": "s17", "intent": "context", "weight": "short", "emphasis": "medium", "vo": null,
+      "template": "broll-caption",
+      "slots": { "caption": "The same face", "captionPosition": "center" },
+      "generate": [{ "kind": "footage", "prompt": "A portrait turning slowly under controlled studio light, even background, high detail on skin", "options": { "requestedDurationSec": 3, "motion": "slow", "aspect": "16:9" }, "assetId": null, "jobId": null }]
+    },
+    {
+      "id": "s18", "intent": "claim", "weight": "short", "emphasis": "medium", "vo": null,
+      "template": "broll-caption",
+      "slots": { "caption": "One agreement", "captionPosition": "center" },
+      "generate": [{ "kind": "footage", "prompt": "A digital document sealing with a glowing mark, short precise animation, cool tones", "options": { "requestedDurationSec": 3, "motion": "slow", "aspect": "16:9" }, "assetId": null, "jobId": null }]
+    },
+    {
+      "id": "s19", "intent": "emphasis", "weight": "short", "emphasis": "high", "vo": null,
+      "template": "stat-punch",
+      "slots": { "headline": "Now", "support": "in open beta" },
+      "generate": []
+    },
+    {
+      "id": "s20", "intent": "cta", "weight": "medium", "emphasis": "high", "vo": null,
+      "template": "outro-cta",
+      "slots": { "tagline": "Digital identity, owned by people", "cta": "humans.ai" },
+      "generate": []
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "meta": {
+    "title": "How licensing an avatar works",
+    "targetDurationSec": 40,
+    "language": "en",
+    "aspect": "16:9",
+    "styleProfile": "product-explainer",
+    "musicBedId": "bed-calm-01"
+  },
+  "scenes": [
+    {
+      "id": "s1", "intent": "hook", "weight": "short", "emphasis": "high", "vo": null,
+      "note": "Silent title. The question from the brief, asked directly.",
+      "template": "title-card",
+      "slots": { "kicker": "HUMANS.AI", "title": "Who owns your avatar?" },
+      "generate": []
+    },
+    {
+      "id": "s2", "intent": "context", "weight": "medium", "emphasis": "medium",
+      "vo": "A digital avatar starts from a real person, and the link between them stays on the record.",
+      "template": "talking-head",
+      "slots": { "lowerThirdName": "Andrei Ionita", "lowerThirdRole": "Product Lead", "showCaptions": true },
+      "generate": [
+        {
+          "kind": "avatar",
+          "script": "A digital avatar starts from a real person, and the link between them stays on the record.",
+          "options": { "voiceId": "default", "language": "en", "tone": "professional" },
+          "assetId": null, "jobId": null
+        }
+      ]
+    },
+    {
+      "id": "s3", "intent": "claim", "weight": "medium", "emphasis": "medium", "vo": null,
+      "template": "broll-caption",
+      "slots": { "caption": "Step one: register the person", "captionPosition": "lower-third" },
+      "generate": [
+        {
+          "kind": "footage",
+          "prompt": "A portrait filmed in a studio under controlled light, camera orbiting very slowly around the subject, even grey background",
+          "options": { "requestedDurationSec": 6, "motion": "slow", "aspect": "16:9" },
+          "assetId": null, "jobId": null
+        }
+      ]
+    },
+    {
+      "id": "s4", "intent": "proof", "weight": "medium", "emphasis": "medium", "vo": null,
+      "template": "broll-caption",
+      "slots": { "caption": "Step two: every use is written to the ledger", "captionPosition": "lower-third" },
+      "generate": [
+        {
+          "kind": "footage",
+          "prompt": "Wide shot of a dark office with screens showing a transaction ledger, very slow dolly move to the left",
+          "options": { "requestedDurationSec": 6, "motion": "slow", "aspect": "16:9" },
+          "assetId": null, "jobId": null
+        }
+      ]
+    },
+    {
+      "id": "s5", "intent": "emphasis", "weight": "short", "emphasis": "high", "vo": null,
+      "template": "stat-punch",
+      "slots": { "headline": "100%", "support": "traceable" },
+      "generate": []
+    },
+    {
+      "id": "s6", "intent": "proof", "weight": "long", "emphasis": "medium",
+      "vo": "The person who licensed their likeness can revoke that right at any time, and the platform cannot continue without it.",
+      "template": "split-focus",
+      "slots": { "caption": "The right can be revoked at any time", "layout": "60-40", "avatarSide": "left" },
+      "generate": [
+        {
+          "kind": "avatar",
+          "script": "The person who licensed their likeness can revoke that right at any time, and the platform cannot continue without it.",
+          "options": { "voiceId": "default", "language": "en", "tone": "warm" },
+          "assetId": null, "jobId": null
+        },
+        {
+          "kind": "footage",
+          "prompt": "An admin interface with a list of active licences and a revoke switch, slow vertical scroll, cool tones",
+          "options": { "requestedDurationSec": 5, "motion": "slow", "aspect": "16:9" },
+          "assetId": null, "jobId": null
+        }
+      ]
+    },
+    {
+      "id": "s7", "intent": "claim", "weight": "medium", "emphasis": "medium", "vo": null,
+      "template": "broll-caption",
+      "slots": { "caption": "Step three: publish in twelve languages", "captionPosition": "lower-third" },
+      "generate": [
+        {
+          "kind": "footage",
+          "prompt": "An audio waveform passing smoothly from one language into another over a stylised map, slow animation, dark background",
+          "options": { "requestedDurationSec": 6, "motion": "slow", "aspect": "16:9" },
+          "assetId": null, "jobId": null
+        }
+      ]
+    },
+    {
+      "id": "s8", "intent": "context", "weight": "medium", "emphasis": "low", "vo": null,
+      "template": "broll-caption",
+      "slots": { "caption": "Same voice, same agreement", "captionPosition": "lower-third" },
+      "generate": [
+        {
+          "kind": "footage",
+          "prompt": "A digital document sealing with a glowing mark on a matte screen, short precise animation, cool side light",
+          "options": { "requestedDurationSec": 5, "motion": "slow", "aspect": "16:9" },
+          "assetId": null, "jobId": null
+        }
+      ]
+    },
+    {
+      "id": "s9", "intent": "emphasis", "weight": "short", "emphasis": "high", "vo": null,
+      "template": "stat-punch",
+      "slots": { "headline": "0", "support": "unauthorised clones" },
+      "generate": []
+    },
+    {
+      "id": "s10", "intent": "proof", "weight": "medium", "emphasis": "medium", "vo": null,
+      "template": "broll-caption",
+      "slots": { "caption": "The audit is public and verifiable", "captionPosition": "lower-third" },
+      "generate": [
+        {
+          "kind": "footage",
+          "prompt": "A network of connected nodes pulsing in sync over a black background, abstract graphics, cool colour accents, slow motion",
+          "options": { "requestedDurationSec": 5, "motion": "slow", "aspect": "16:9" },
+          "assetId": null, "jobId": null
+        }
+      ]
+    },
+    {
+      "id": "s11", "intent": "cta", "weight": "medium", "emphasis": "medium", "vo": null,
+      "template": "outro-cta",
+      "slots": { "tagline": "Infrastructure for digital identity", "cta": "humans.ai/docs" },
+      "generate": []
+    }
+  ]
+}

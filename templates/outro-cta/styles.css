@@ -1,0 +1,54 @@
+/* outro-cta — locked brand close. Deliberately the least flexible template. */
+
+.clip--outro-cta .oc {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  /* See the note in title-card/styles.css: em would resolve against 16px. */
+  gap: var(--stack-gap, 28px);
+  padding: var(--safe-y) var(--safe-x);
+  text-align: center;
+  background: var(--hf-canvas);
+}
+
+.clip--outro-cta .oc__mark {
+  position: relative;
+  z-index: var(--track-text);
+  width: 132px;
+  height: 132px;
+  border-radius: 50%;
+  border: 4px solid var(--hf-accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform-origin: center center;
+}
+
+.clip--outro-cta .oc__mark-inner {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--hf-accent);
+}
+
+.clip--outro-cta .oc__tagline {
+  position: relative;
+  z-index: var(--track-text);
+  line-height: 1.26;
+  opacity: 0.78;
+  text-wrap: balance;
+}
+
+.clip--outro-cta .oc__cta {
+  position: relative;
+  z-index: var(--track-text);
+  line-height: 1.1;
+  padding: 0.34em 0.9em;
+  border-radius: 999px;
+  background: var(--hf-accent);
+  color: var(--hf-canvas);
+  white-space: nowrap;
+}

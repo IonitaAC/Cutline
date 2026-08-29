@@ -1,0 +1,67 @@
+/* title-card — opener, section break, silent statement. */
+
+.clip--title-card .tc {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: var(--safe-y) var(--safe-x);
+  text-align: center;
+}
+
+.clip--title-card .tc__bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: var(--track-background);
+}
+
+.clip--title-card .tc__scrim {
+  position: absolute;
+  inset: 0;
+  background: var(--hf-scrim-radial);
+  z-index: var(--track-overlay);
+}
+
+.clip--title-card .tc__stack {
+  position: relative;
+  z-index: var(--track-text);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  /*
+   * NOT `em`: gap resolves against this element's own font-size, which is the
+   * inherited 16px, not the fitted title size. Scaled from the fitted size by
+   * the renderer instead, so spacing tracks the profile's type scale.
+   */
+  gap: var(--stack-gap, 22px);
+  max-width: 100%;
+}
+
+.clip--title-card .tc__kicker {
+  text-transform: uppercase;
+  opacity: 0.72;
+  white-space: nowrap;
+}
+
+.clip--title-card .tc__rule {
+  height: 3px;
+  width: 180px;
+  background: currentColor;
+  opacity: 0.9;
+  transform-origin: center center;
+}
+
+.clip--title-card .tc__title {
+  line-height: 1.06;
+  text-wrap: balance;
+}
+
+.clip--title-card .tc__subtitle {
+  line-height: 1.3;
+  opacity: 0.82;
+}

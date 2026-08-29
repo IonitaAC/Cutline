@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "caseId": "event-recap",
+      "criterion": "hook-lands",
+      "verdict": "pass",
+      "subjectHash": "2cb498ed4e6272ab053725b8bcf6bd484ae45a9c464ab93bc114953aa307c990",
+      "reviewer": "Andrei",
+      "recordedAt": "2026-08-17T12:23:43.633Z",
+      "note": "why"
+    },
+    {
+      "caseId": "platform-launch",
+      "criterion": "hook-lands",
+      "verdict": "pass",
+      "subjectHash": "cda168e5da4851468e63295bf708c35fcfd0b249fbac959d04dcac02ecc878a7",
+      "reviewer": "Andrei",
+      "recordedAt": "2026-08-17T12:28:52.760Z",
+      "note": "why"
+    },
+    {
+      "caseId": "platform-launch",
+      "criterion": "style-consistent",
+      "verdict": "pass",
+      "subjectHash": "a7ed84dc07ced6ef668b19e3121482b0569ff83a7f5646ee47180296bc2db1c3",
+      "reviewer": "Reads as one piece, everything is fine, except there are too many shots where only numbers are shown without any visual representation, meaning background or other elements. I want it to show more visual elements with the numbers.",
+      "recordedAt": "2026-08-18T06:51:09.341Z",
+      "note": "Read the first note I left."
+    },
+    {
+      "caseId": "creator-beta",
+      "criterion": "hook-lands",
+      "verdict": "pass",
+      "subjectHash": "07526c77b5f28fe4e3a19f2214a69a888e9cf6083933369c188a6626273601d4",
+      "reviewer": "Reads as one piece, everything is fine, except there are too many shots where only numbers are shown without any visual representation, meaning background or other elements. I want it to show more visual elements with the numbers.",
+      "recordedAt": "2026-08-18T06:52:31.324Z",
+      "note": "The structure is nicely made."
+    },
+    {
+      "caseId": "creator-beta",
+      "criterion": "style-consistent",
+      "verdict": "pass",
+      "subjectHash": "9cb62736781e087455fdb2bd5f5fc25ea399dd2e66ad1f510efe383ef8e89018",
+      "reviewer": "Reads as one piece, everything is fine, except there are too many shots where only numbers are shown without any visual representation, meaning background or other elements. I want it to show more visual elements with the numbers.",
+      "recordedAt": "2026-08-18T06:52:40.462Z",
+      "note": null
+    }
+  ]
+}

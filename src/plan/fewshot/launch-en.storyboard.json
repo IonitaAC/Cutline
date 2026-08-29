@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "meta": {
+    "title": "Open beta",
+    "targetDurationSec": 30,
+    "language": "en",
+    "aspect": "16:9",
+    "styleProfile": "hype-trailer",
+    "musicBedId": "bed-hype-01"
+  },
+  "scenes": [
+    {
+      "id": "s1", "intent": "hook", "weight": "short", "emphasis": "high", "vo": null,
+      "note": "Twenty seconds: seven scenes, not fourteen.",
+      "template": "title-card",
+      "slots": { "kicker": "HUMANS.AI", "title": "Open beta" },
+      "generate": []
+    },
+    {
+      "id": "s2", "intent": "claim", "weight": "medium", "emphasis": "medium", "vo": null,
+      "template": "broll-caption",
+      "slots": { "caption": "Build your avatar in minutes", "captionPosition": "lower-third" },
+      "generate": [
+        {
+          "kind": "footage",
+          "prompt": "An avatar setup interface filling in step by step, slow camera move toward the screen, cool light, dark background",
+          "options": { "requestedDurationSec": 4, "motion": "slow", "aspect": "16:9" },
+          "assetId": null, "jobId": null
+        }
+      ]
+    },
+    {
+      "id": "s3", "intent": "emphasis", "weight": "short", "emphasis": "high", "vo": null,
+      "template": "stat-punch",
+      "slots": { "headline": "under 5 min" },
+      "generate": []
+    },
+    {
+      "id": "s4", "intent": "proof", "weight": "medium", "emphasis": "medium", "vo": null,
+      "template": "broll-caption",
+      "slots": { "caption": "Every clip stays tied to you", "captionPosition": "lower-third" },
+      "generate": [
+        {
+          "kind": "footage",
+          "prompt": "A digital fingerprint lighting up on a dark glass surface, fine light particles, camera pushing in very slowly",
+          "options": { "requestedDurationSec": 4, "motion": "slow", "aspect": "16:9" },
+          "assetId": null, "jobId": null
+        }
+      ]
+    },
+    {
+      "id": "s5", "intent": "proof", "weight": "medium", "emphasis": "medium",
+      "vo": "Join the beta now and keep the rights to everything you generate.",
+      "template": "split-focus",
+      "slots": { "caption": "The rights stay yours", "layout": "60-40", "avatarSide": "right" },
+      "generate": [
+        {
+          "kind": "avatar",
+          "script": "Join the beta now and keep the rights to everything you generate.",
+          "options": { "voiceId": "default", "language": "en", "tone": "energetic" },
+          "assetId": null, "jobId": null
+        },
+        {
+          "kind": "footage",
+          "prompt": "A panel listing the active licences on an account, slow vertical scroll, large type, cool light, black background",
+          "options": { "requestedDurationSec": 4, "motion": "slow", "aspect": "16:9" },
+          "assetId": null, "jobId": null
+        }
+      ]
+    },
+    {
+      "id": "s6", "intent": "emphasis", "weight": "short", "emphasis": "high", "vo": null,
+      "template": "stat-punch",
+      "slots": { "headline": "Now", "support": "limited places" },
+      "generate": []
+    },
+    {
+      "id": "s7", "intent": "cta", "weight": "medium", "emphasis": "high", "vo": null,
+      "template": "outro-cta",
+      "slots": { "tagline": "Digital identity, owned by people", "cta": "humans.ai/beta" },
+      "generate": []
+    }
+  ]
+}

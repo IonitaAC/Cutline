@@ -1,0 +1,43 @@
+{
+  "name": "cutline",
+  "version": "0.1.0",
+  "description": "Turns a written brief into a finished, verified promo video.",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "npx --yes hyperframes@0.7.70 preview",
+    "check": "npx --yes hyperframes@0.7.70 check",
+    "render": "npx --yes hyperframes@0.7.70 render",
+    "publish": "npx --yes hyperframes@0.7.70 publish",
+    "plan": "tsx scripts/plan.ts",
+    "eval-plan": "tsx scripts/eval-plan.ts",
+    "compose": "tsx scripts/generate.ts",
+    "edit": "tsx scripts/edit.ts",
+    "build-video": "tsx scripts/render.ts",
+    "verify-audio": "tsx scripts/verify-audio.ts",
+    "golden": "tsx scripts/golden.ts",
+    "eval-run": "tsx scripts/eval-run.ts",
+    "review-renders": "tsx scripts/render-review.ts",
+    "adapter-check": "tsx scripts/adapter-check.ts",
+    "adapter-check:all": "tsx scripts/adapter-check.ts --all",
+    "capture": "tsx scripts/capture-frame.ts",
+    "make-music": "node scripts/make-music.mjs",
+    "postinstall": "node scripts/make-music.mjs",
+    "vendor-gsap": "node scripts/vendor-gsap.mjs",
+    "clone-check": "tsx scripts/clone-check.ts",
+    "typecheck": "tsc --noEmit",
+    "ui": "tsx scripts/ui.ts"
+  },
+  "dependencies": {
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}

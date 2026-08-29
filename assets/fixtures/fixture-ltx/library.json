@@ -1,0 +1,3442 @@
+{
+  "schemaVersion": 1,
+  "providerId": "fixture-ltx",
+  "version": "ltx2",
+  "note": "Real text-to-video from LTX-Video 2B, upscaled from 704x512. One clip per corpus contentKey, generated from that request's own prompt with the item-22 look lock applied at plan time, so the fixture adapter's exact-match tier hits and footage matches the caption it plays under (workbook item 5). Speech entries are merged in by bake-voice.py. The soft look is a property of a 2B model at this resolution and is deliberately not hidden; comparing against fixture-kenburns is the point.",
+  "entries": [
+    {
+      "file": "avatar-en-057ceaecea87.mp4",
+      "kind": "avatar",
+      "durationSec": 4.481,
+      "hasAudio": true,
+      "tags": {
+        "language": "en"
+      },
+      "contentKey": "057ceaecea87d9a022181790bef75c40",
+      "producedBy": "piper:en_US-lessac-medium+ffmpeg plate",
+      "licence": "MIT",
+      "nonCommercial": false,
+      "source": "We build the infrastructure that ties verification to the real person behind it.",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "avatar-en-1e6b7e627a01.mp4",
+      "kind": "avatar",
+      "durationSec": 5.933,
+      "hasAudio": true,
+      "tags": {
+        "language": "en"
+      },
+      "contentKey": "1e6b7e627a01844fc0be6d89b681baf3",
+      "producedBy": "piper:en_US-lessac-medium+ffmpeg plate",
+      "licence": "MIT",
+      "nonCommercial": false,
+      "source": "We build the infrastructure that ties agency to the real person behind it, and every use stays recorded.",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "avatar-en-20169ba905a8.mp4",
+      "kind": "avatar",
+      "durationSec": 5.596,
+      "hasAudio": true,
+      "tags": {
+        "language": "en"
+      },
+      "contentKey": "20169ba905a8c67dc9046b88f550a0ca",
+      "producedBy": "piper:en_US-lessac-medium+ffmpeg plate",
+      "licence": "MIT",
+      "nonCommercial": false,
+      "source": "We build the infrastructure that ties review to the real person behind it, and every use stays recorded.",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "avatar-en-2270ee349375.mp4",
+      "kind": "avatar",
+      "durationSec": 3.971,
+      "hasAudio": true,
+      "tags": {
+        "language": "en"
+      },
+      "contentKey": "2270ee349375582d7126ed161a41bd09",
+      "producedBy": "piper:en_US-lessac-medium+ffmpeg plate",
+      "licence": "MIT",
+      "nonCommercial": false,
+      "source": "We build the infrastructure that ties conference to the real person behind it.",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "avatar-en-2f1db51312c0.mp4",
+      "kind": "avatar",
+      "durationSec": 5.747,
+      "hasAudio": true,
+      "tags": {
+        "language": "en"
+      },
+      "contentKey": "2f1db51312c04481cfda066be09f4a45",
+      "producedBy": "piper:en_US-lessac-medium+ffmpeg plate",
+      "licence": "MIT",
+      "nonCommercial": false,
+      "source": "We build the infrastructure that ties growth to the real person behind it, and every use stays recorded.",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "avatar-en-41ea9f06c724.mp4",
+      "kind": "avatar",
+      "durationSec": 5.793,
+      "hasAudio": true,
+      "tags": {
+        "language": "en"
+      },
+      "contentKey": "41ea9f06c7241517ba7b2536f56d57ba",
+      "producedBy": "piper:en_US-lessac-medium+ffmpeg plate",
+      "licence": "MIT",
+      "nonCommercial": false,
+      "source": "We build the infrastructure that ties engineering to the real person behind it, and every use stays recorded.",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "avatar-en-43b187615676.mp4",
+      "kind": "avatar",
+      "durationSec": 5.851,
+      "hasAudio": true,
+      "tags": {
+        "language": "en"
+      },
+      "contentKey": "43b1876156769e8b56cebd3675a55879",
+      "producedBy": "piper:en_US-lessac-medium+ffmpeg plate",
+      "licence": "MIT",
+      "nonCommercial": false,
+      "source": "We build the infrastructure that ties licensed to the real person behind it, and every use stays recorded.",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "avatar-en-707bd2496afa.mp4",
+      "kind": "avatar",
+      "durationSec": 3.762,
+      "hasAudio": true,
+      "tags": {
+        "language": "en"
+      },
+      "contentKey": "707bd2496afa521051f1b5a68c83877b",
+      "producedBy": "piper:en_US-lessac-medium+ffmpeg plate",
+      "licence": "MIT",
+      "nonCommercial": false,
+      "source": "We build the infrastructure that ties live to the real person behind it.",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "avatar-en-7b7754574345.mp4",
+      "kind": "avatar",
+      "durationSec": 4.272,
+      "hasAudio": true,
+      "tags": {
+        "language": "en"
+      },
+      "contentKey": "7b77545743456c1d0a10978d7c7b7fef",
+      "producedBy": "piper:en_US-lessac-medium+ffmpeg plate",
+      "licence": "MIT",
+      "nonCommercial": false,
+      "source": "We build the infrastructure that ties verifiable to the real person behind it.",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "avatar-en-7f1de654a89b.mp4",
+      "kind": "avatar",
+      "durationSec": 5.886,
+      "hasAudio": true,
+      "tags": {
+        "language": "en"
+      },
+      "contentKey": "7f1de654a89b09b3ae82bcfec1a2a7f9",
+      "producedBy": "piper:en_US-lessac-medium+ffmpeg plate",
+      "licence": "MIT",
+      "nonCommercial": false,
+      "source": "We build the infrastructure that ties presentation to the real person behind it, and every use stays recorded.",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "avatar-en-8fbcb58a0b21.mp4",
+      "kind": "avatar",
+      "durationSec": 5.782,
+      "hasAudio": true,
+      "tags": {
+        "language": "en"
+      },
+      "contentKey": "8fbcb58a0b214dbcefde567ae5e84a28",
+      "producedBy": "piper:en_US-lessac-medium+ffmpeg plate",
+      "licence": "MIT",
+      "nonCommercial": false,
+      "source": "We build the infrastructure that ties avatar to the real person behind it, and every use stays recorded.",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "avatar-en-94ac4c9af59a.mp4",
+      "kind": "avatar",
+      "durationSec": 6.351,
+      "hasAudio": true,
+      "tags": {
+        "language": "en"
+      },
+      "contentKey": "94ac4c9af59a44b3d8660d8bcec6ad23",
+      "producedBy": "piper:en_US-lessac-medium+ffmpeg plate",
+      "licence": "MIT",
+      "nonCommercial": false,
+      "source": "We build the infrastructure that ties humans.ai to the real person behind it, and every use stays recorded.",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "avatar-en-a3ba30439679.mp4",
+      "kind": "avatar",
+      "durationSec": 5.654,
+      "hasAudio": true,
+      "tags": {
+        "language": "en"
+      },
+      "contentKey": "a3ba30439679f87383262d85cd4741ea",
+      "producedBy": "piper:en_US-lessac-medium+ffmpeg plate",
+      "licence": "MIT",
+      "nonCommercial": false,
+      "source": "We build the infrastructure that ties single to the real person behind it, and every use stays recorded.",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "avatar-en-a46d8eab3e04.mp4",
+      "kind": "avatar",
+      "durationSec": 3.971,
+      "hasAudio": true,
+      "tags": {
+        "language": "en"
+      },
+      "contentKey": "a46d8eab3e04539cfcf3c72743889eac",
+      "producedBy": "piper:en_US-lessac-medium+ffmpeg plate",
+      "licence": "MIT",
+      "nonCommercial": false,
+      "source": "We build the infrastructure that ties platform to the real person behind it.",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "avatar-en-a8c72ae3f701.mp4",
+      "kind": "avatar",
+      "durationSec": 3.82,
+      "hasAudio": true,
+      "tags": {
+        "language": "en"
+      },
+      "contentKey": "a8c72ae3f7017467907911170fb1aa9d",
+      "producedBy": "piper:en_US-lessac-medium+ffmpeg plate",
+      "licence": "MIT",
+      "nonCommercial": false,
+      "source": "We build the infrastructure that ties new to the real person behind it.",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "avatar-en-acb6807714f1.mp4",
+      "kind": "avatar",
+      "durationSec": 5.77,
+      "hasAudio": true,
+      "tags": {
+        "language": "en"
+      },
+      "contentKey": "acb6807714f15ab381766d453f8c024d",
+      "producedBy": "piper:en_US-lessac-medium+ffmpeg plate",
+      "licence": "MIT",
+      "nonCommercial": false,
+      "source": "We build the infrastructure that ties build to the real person behind it, and every use stays recorded.",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "avatar-en-dcdff2375e2c.mp4",
+      "kind": "avatar",
+      "durationSec": 5.979,
+      "hasAudio": true,
+      "tags": {
+        "language": "en"
+      },
+      "contentKey": "dcdff2375e2cefa4db3f1dad48398392",
+      "producedBy": "piper:en_US-lessac-medium+ffmpeg plate",
+      "licence": "MIT",
+      "nonCommercial": false,
+      "source": "We build the infrastructure that ties campaign to the real person behind it, and every use stays recorded.",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "avatar-en-e90eabaab93d.mp4",
+      "kind": "avatar",
+      "durationSec": 4.168,
+      "hasAudio": true,
+      "tags": {
+        "language": "en"
+      },
+      "contentKey": "e90eabaab93d7bf1f24555565baac3b1",
+      "producedBy": "piper:en_US-lessac-medium+ffmpeg plate",
+      "licence": "MIT",
+      "nonCommercial": false,
+      "source": "We build the infrastructure that ties developer to the real person behind it.",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "avatar-en-fe9c225c68dd.mp4",
+      "kind": "avatar",
+      "durationSec": 4.122,
+      "hasAudio": true,
+      "tags": {
+        "language": "en"
+      },
+      "contentKey": "fe9c225c68dddad3636d847bebf380e7",
+      "producedBy": "piper:en_US-lessac-medium+ffmpeg plate",
+      "licence": "MIT",
+      "nonCommercial": false,
+      "source": "We build the infrastructure that ties demos to the real person behind it.",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "avatar-en-fff72133b65c.mp4",
+      "kind": "avatar",
+      "durationSec": 5.909,
+      "hasAudio": true,
+      "tags": {
+        "language": "en"
+      },
+      "contentKey": "fff72133b65cb2223369e0aaf7c96aaf",
+      "producedBy": "piper:en_US-lessac-medium+ffmpeg plate",
+      "licence": "MIT",
+      "nonCommercial": false,
+      "source": "We build the infrastructure that ties campaigns to the real person behind it, and every use stays recorded.",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "ltx-slow-01632ddba4e8.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "01632ddba4e8b8207aa86e77adf1edb5",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Portrait under controlled studio light while assessing scrolls on a screen behind, almost static camera, even background, high contrast | Locked look: 50mm lens, flat overcast daylight, soft box fill, warm neutral background, desaturated midtones, one teal accent."
+    },
+    {
+      "file": "ltx-slow-03366216ef67.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "03366216ef67c1cc6fac6c0e013c4d53",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Close-up of a display showing year, cold studio light, slow dolly move to the right, dark background, shallow depth of field | Locked look: 50mm lens, mid-morning daylight, north-facing window, neutral greys and off-white with one muted blue accent, low saturation."
+    },
+    {
+      "file": "ltx-dynamic-03e99535549d.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "dynamic",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "03e99535549d1066b5d942da9d0604be",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Close-up of a display showing step, cold studio light, slow dolly move to the right, dark background, shallow depth of field | Locked look: 50mm lens, flat overcast daylight, soft box fill, warm neutral background, desaturated midtones, one teal accent."
+    },
+    {
+      "file": "ltx-static-040b10db640f.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "static",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "040b10db640f328d101dc9129ffbeb2f",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Close-up of a display showing agency, cold studio light, slow dolly move to the right, dark background, shallow depth of field | Locked look: 28mm lens, blue hour, practical lights on, deep indigo and electric cyan, high saturation, crushed blacks."
+    },
+    {
+      "file": "ltx-slow-05c042c2ac29.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "05c042c2ac2914a5aeaa6d199f262870",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Abstract graphic of connected nodes pulsing in sync as a reference for identity, black background, cool accent colour, slow motion | Locked look: 50mm lens, mid-morning daylight, north-facing window, neutral greys and off-white with one muted blue accent, low saturation."
+    },
+    {
+      "file": "ltx-static-05e93bb83530.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "static",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "05e93bb835304914756badfaf46ae1a6",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Hands working a touch interface that displays humans.ai, warm side light, shallow depth of field, slow camera move, dark room | Locked look: 50mm lens, mid-morning daylight, north-facing window, neutral greys and off-white with one muted blue accent, low saturation."
+    },
+    {
+      "file": "ltx-slow-05f31ffbb330.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "05f31ffbb330966b07748c366eea4bd8",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Slow dolly across a modern workspace, screens glowing, warm afternoon light, cinematic, shallow depth of field"
+    },
+    {
+      "file": "ltx-slow-0b5349e389de.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "0b5349e389deff9397ab4fa88f23c4e4",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Hands working a touch interface that displays partners, warm side light, shallow depth of field, slow camera move, dark room | Locked look: 50mm lens, flat overcast daylight, soft box fill, warm neutral background, desaturated midtones, one teal accent."
+    },
+    {
+      "file": "ltx-dynamic-0b68de3e0821.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "dynamic",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "0b68de3e08219b7dc2239abf7d0639a3",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Wide shot of a modern workspace with screens showing verified, very slow camera move, high contrast, neutral background, no people | Locked look: 50mm lens, mid-morning daylight, north-facing window, neutral greys and off-white with one muted blue accent, low saturation."
+    },
+    {
+      "file": "ltx-dynamic-0e3128cc88e6.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "dynamic",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "0e3128cc88e6f8a66a6009f445d46549",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Portrait under controlled studio light while matters scrolls on a screen behind, almost static camera, even background, high contrast | Locked look: 50mm lens, mid-morning daylight, north-facing window, neutral greys and off-white with one muted blue accent, low saturation."
+    },
+    {
+      "file": "ltx-slow-0e73a3b0d55f.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "0e73a3b0d55f7b22d2aa6d14a4a85f4e",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Macro shot of a glass surface where digital appears, fine light particles, camera moving in very slowly, dark frame, cold light | Locked look: 28mm lens, blue hour, practical lights on, deep indigo and electric cyan, high saturation, crushed blacks."
+    },
+    {
+      "file": "ltx-dynamic-0fbd63cad334.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "dynamic",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "0fbd63cad3346bc94c68ce0345a95b67",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Abstract graphic of connected nodes pulsing in sync as a reference for multilingual, black background, cool accent colour, slow motion | Locked look: 28mm lens, blue hour, practical lights on, deep indigo and electric cyan, high saturation, crushed blacks."
+    },
+    {
+      "file": "ltx-slow-1310337c6e3a.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "1310337c6e3aed5d0eb1f21f246e70bf",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Close-up of a display showing build, cold studio light, slow dolly move to the right, dark background, shallow depth of field | Locked look: 28mm lens, blue hour, practical lights on, deep indigo and electric cyan, high saturation, crushed blacks."
+    },
+    {
+      "file": "ltx-static-1417fc13802c.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "static",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "1417fc13802c8a3c52ca1f81e3f77e86",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Close-up of a glass display panel, faint light reflections, shallow depth of field, static camera, cinematic"
+    },
+    {
+      "file": "ltx-dynamic-147598bdf4d6.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "dynamic",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "147598bdf4d649f74bafeb48c9957515",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Fast camera move through a corridor of light, motion blur, dark background, cinematic"
+    },
+    {
+      "file": "ltx-dynamic-1645af437bca.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "dynamic",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "1645af437bcacd241a8a95a330fc7689",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Abstract particles streaming toward the camera, deep blue and warm highlights, energetic motion, cinematic"
+    },
+    {
+      "file": "ltx-slow-16ac68ee4abb.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "16ac68ee4abb1a085652a0818b1f2423",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Wide shot of a modern workspace with screens showing partnership, very slow camera move, high contrast, neutral background, no people | Locked look: 28mm lens, blue hour, practical lights on, deep indigo and electric cyan, high saturation, crushed blacks."
+    },
+    {
+      "file": "ltx-dynamic-178fa804500f.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "dynamic",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "178fa804500fe3f583f3dc81f2b848b7",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Handheld shot walking through a busy modern office, people moving, natural light, cinematic"
+    },
+    {
+      "file": "ltx-static-183ebc9505ee.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "static",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "183ebc9505eeb435dcd0b6b213cd9fb9",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Wide shot of a modern workspace with screens showing generate, very slow camera move, high contrast, neutral background, no people | Locked look: 28mm lens, blue hour, practical lights on, deep indigo and electric cyan, high saturation, crushed blacks."
+    },
+    {
+      "file": "ltx-dynamic-1b4ff5b5791f.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "dynamic",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "1b4ff5b5791f3a1ec074312b6d9a035f",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Close-up of a display showing identity, cold studio light, slow dolly move to the right, dark background, shallow depth of field | Locked look: 35mm lens, night interior, hard key light, near-black background with a single crimson accent, cold highlights."
+    },
+    {
+      "file": "ltx-static-1c8012fed368.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "static",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "1c8012fed368ac85f7be36f53fc91a33",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Hands working a touch interface that displays licensed, warm side light, shallow depth of field, slow camera move, dark room | Locked look: 28mm lens, blue hour, practical lights on, deep indigo and electric cyan, high saturation, crushed blacks."
+    },
+    {
+      "file": "ltx-static-1c9b12266275.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "static",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "1c9b1226627590955d40f66bcb55d870",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Portrait under controlled studio light while identity scrolls on a screen behind, almost static camera, even background, high contrast | Locked look: 50mm lens, mid-morning daylight, north-facing window, neutral greys and off-white with one muted blue accent, low saturation."
+    },
+    {
+      "file": "ltx-slow-1cde5eb60e09.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "1cde5eb60e091ba2bb0dec58a18d9fc5",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Macro shot of a glass surface where verifiable appears, fine light particles, camera moving in very slowly, dark frame, cold light | Locked look: 35mm lens, night interior, hard key light, near-black background with a single crimson accent, cold highlights."
+    },
+    {
+      "file": "ltx-slow-1dad14a02ea8.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "1dad14a02ea80add13a45be2d6ba0c37",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Close-up of a display showing stay, cold studio light, slow dolly move to the right, dark background, shallow depth of field | Locked look: 35mm lens, night interior, hard key light, near-black background with a single crimson accent, cold highlights."
+    },
+    {
+      "file": "ltx-dynamic-1e1fd2ac6ca9.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "dynamic",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "1e1fd2ac6ca99acf8fed0465ef360e60",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Wide shot of a modern workspace with screens showing consent, very slow camera move, high contrast, neutral background, no people | Locked look: 50mm lens, flat overcast daylight, soft box fill, warm neutral background, desaturated midtones, one teal accent."
+    },
+    {
+      "file": "ltx-slow-1f7a6c616994.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "1f7a6c616994e697dc5349dcdcede742",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Hands working a touch interface that displays identity, warm side light, shallow depth of field, slow camera move, dark room | Locked look: 35mm lens, night interior, hard key light, near-black background with a single crimson accent, cold highlights."
+    },
+    {
+      "file": "ltx-slow-21392aa8dfd5.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "21392aa8dfd5395d2291185ecdee9722",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Abstract graphic of connected nodes pulsing in sync as a reference for generate, black background, cool accent colour, slow motion | Locked look: 28mm lens, blue hour, practical lights on, deep indigo and electric cyan, high saturation, crushed blacks."
+    },
+    {
+      "file": "ltx-slow-21f3b4fa6a0c.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "21f3b4fa6a0c8d1f817bf020c963a6db",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Wide shot of a modern workspace with screens showing verifiable, very slow camera move, high contrast, neutral background, no people | Locked look: 35mm lens, night interior, hard key light, near-black background with a single crimson accent, cold highlights."
+    },
+    {
+      "file": "ltx-dynamic-251b836a99b4.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "dynamic",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "251b836a99b4b52776efd0b0c8e2698c",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Rapid aerial move over a city at dusk, lights streaking, cinematic, high contrast"
+    },
+    {
+      "file": "ltx-slow-258caf501d6f.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "258caf501d6fc5f0d21748ad7216a9cb",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Abstract graphic of connected nodes pulsing in sync as a reference for presentation, black background, cool accent colour, slow motion | Locked look: 50mm lens, mid-morning daylight, north-facing window, neutral greys and off-white with one muted blue accent, low saturation."
+    },
+    {
+      "file": "ltx-static-26f021998c09.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "static",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "26f021998c09cbcd83056995e9c71401",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Hands working a touch interface that displays live, warm side light, shallow depth of field, slow camera move, dark room | Locked look: 35mm lens, night interior, hard key light, near-black background with a single crimson accent, cold highlights."
+    },
+    {
+      "file": "ltx-slow-28294fba72d2.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "28294fba72d2e586cc5a002c041d5fd3",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Portrait under controlled studio light while delivered scrolls on a screen behind, almost static camera, even background, high contrast | Locked look: 28mm lens, blue hour, practical lights on, deep indigo and electric cyan, high saturation, crushed blacks."
+    },
+    {
+      "file": "ltx-slow-29606e607503.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "29606e607503fd1b9424d32bd72e5302",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Slow push toward a window at sunset, city skyline beyond, soft haze, cinematic"
+    },
+    {
+      "file": "ltx-slow-2b79c1b6b72e.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "2b79c1b6b72e2284a21effec8257f350",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Close-up of a display showing integrations, cold studio light, slow dolly move to the right, dark background, shallow depth of field | Locked look: 35mm lens, night interior, hard key light, near-black background with a single crimson accent, cold highlights."
+    },
+    {
+      "file": "ltx-static-2cae2dda2efa.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "static",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "2cae2dda2efade3c482f17d4c499fbc1",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Macro shot of a glass surface where anyone appears, fine light particles, camera moving in very slowly, dark frame, cold light | Locked look: 28mm lens, blue hour, practical lights on, deep indigo and electric cyan, high saturation, crushed blacks."
+    },
+    {
+      "file": "ltx-dynamic-2e70a16a6ad6.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "dynamic",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "2e70a16a6ad629f4868d5fb609ce2743",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Close-up of a display showing engineering, cold studio light, slow dolly move to the right, dark background, shallow depth of field | Locked look: 50mm lens, mid-morning daylight, north-facing window, neutral greys and off-white with one muted blue accent, low saturation."
+    },
+    {
+      "file": "ltx-static-331d7da08a4c.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "static",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "331d7da08a4cb9da49279d24df67d757",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "A quiet modern office at dawn, empty desks, soft window light, locked-off camera, cinematic"
+    },
+    {
+      "file": "ltx-static-38e3483f382b.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "static",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "38e3483f382b66104bf8d8e4c3abdd89",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Wide shot of a modern workspace with screens showing assessing, very slow camera move, high contrast, neutral background, no people | Locked look: 50mm lens, flat overcast daylight, soft box fill, warm neutral background, desaturated midtones, one teal accent."
+    },
+    {
+      "file": "ltx-slow-3cdf3f92a679.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "3cdf3f92a679af19fe3155e3f7c66cc6",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Gentle drift over a desk with a keyboard and notebook, natural light, shallow depth of field, cinematic"
+    },
+    {
+      "file": "ltx-static-3f01dd0131e0.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "static",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "3f01dd0131e0d304a5b8d48c1e36e6bc",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Abstract graphic of connected nodes pulsing in sync as a reference for infrastructure, black background, cool accent colour, slow motion | Locked look: 50mm lens, mid-morning daylight, north-facing window, neutral greys and off-white with one muted blue accent, low saturation."
+    },
+    {
+      "file": "ltx-slow-403b5320952d.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "bright"
+      },
+      "contentKey": "403b5320952d09d9ed672f8fabbfc89f",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Wide shot of a modern workspace with screens showing licensed, very slow camera move, high contrast, neutral background, no people | Locked look: 50mm lens, flat overcast daylight, soft box fill, warm neutral background, desaturated midtones, one teal accent."
+    },
+    {
+      "file": "ltx-static-40b7783c99a5.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "static",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "40b7783c99a5bedcaa6fcf9080cba6cb",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Wide shot of a modern workspace with screens showing digital, very slow camera move, high contrast, neutral background, no people | Locked look: 28mm lens, blue hour, practical lights on, deep indigo and electric cyan, high saturation, crushed blacks."
+    },
+    {
+      "file": "ltx-slow-4163743b1691.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "4163743b169148c1325bd73169b50948",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Portrait under controlled studio light while model scrolls on a screen behind, almost static camera, even background, high contrast | Locked look: 50mm lens, mid-morning daylight, north-facing window, neutral greys and off-white with one muted blue accent, low saturation."
+    },
+    {
+      "file": "ltx-slow-42ce33421a27.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "42ce33421a27d878ef55e7c45ad620cc",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Wide shot of a modern workspace with screens showing ledger, very slow camera move, high contrast, neutral background, no people | Locked look: 50mm lens, flat overcast daylight, soft box fill, warm neutral background, desaturated midtones, one teal accent."
+    },
+    {
+      "file": "ltx-slow-433e82e2b8c6.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "433e82e2b8c61b01f97e7501230059da",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Close-up of a display showing digital, cold studio light, slow dolly move to the right, dark background, shallow depth of field | Locked look: 50mm lens, mid-morning daylight, north-facing window, neutral greys and off-white with one muted blue accent, low saturation."
+    },
+    {
+      "file": "ltx-slow-434212d33619.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "434212d33619e619e10d87d2956c1c26",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Macro shot of a glass surface where ledger appears, fine light particles, camera moving in very slowly, dark frame, cold light | Locked look: 50mm lens, flat overcast daylight, soft box fill, warm neutral background, desaturated midtones, one teal accent."
+    },
+    {
+      "file": "ltx-slow-44b75310eb03.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "44b75310eb03f3744e5f0f221893dc5d",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Macro shot of a glass surface where revenue appears, fine light particles, camera moving in very slowly, dark frame, cold light | Locked look: 50mm lens, mid-morning daylight, north-facing window, neutral greys and off-white with one muted blue accent, low saturation."
+    },
+    {
+      "file": "ltx-dynamic-44eb7862c0e6.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "dynamic",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "44eb7862c0e6b8b8406a378a085e5f73",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Abstract graphic of connected nodes pulsing in sync as a reference for use, black background, cool accent colour, slow motion | Locked look: 50mm lens, flat overcast daylight, soft box fill, warm neutral background, desaturated midtones, one teal accent."
+    },
+    {
+      "file": "ltx-static-46990543ce98.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "static",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "46990543ce983b114f2194f2b0370b9e",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Macro shot of a circuit board, fine detail, cool light, static camera, shallow depth of field"
+    },
+    {
+      "file": "ltx-slow-46f4aeb40093.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "46f4aeb400939f50842fb5044f055d3f",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Portrait under controlled studio light while ownership scrolls on a screen behind, almost static camera, even background, high contrast | Locked look: 50mm lens, mid-morning daylight, north-facing window, neutral greys and off-white with one muted blue accent, low saturation."
+    },
+    {
+      "file": "ltx-static-47d0230b4a26.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "static",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "47d0230b4a26af86a9158e48f44561c7",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Hands working a touch interface that displays after, warm side light, shallow depth of field, slow camera move, dark room | Locked look: 35mm lens, night interior, hard key light, near-black background with a single crimson accent, cold highlights."
+    },
+    {
+      "file": "ltx-slow-482a81ae98c6.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "482a81ae98c6fcf0edc0540fcfd29a19",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Macro shot of a glass surface where opening appears, fine light particles, camera moving in very slowly, dark frame, cold light | Locked look: 28mm lens, blue hour, practical lights on, deep indigo and electric cyan, high saturation, crushed blacks."
+    },
+    {
+      "file": "ltx-slow-4a4bc41b1c66.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "4a4bc41b1c66db614cbea887f35680b5",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Close-up of a display showing model, cold studio light, slow dolly move to the right, dark background, shallow depth of field | Locked look: 50mm lens, mid-morning daylight, north-facing window, neutral greys and off-white with one muted blue accent, low saturation."
+    },
+    {
+      "file": "ltx-dynamic-4d41978521b7.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "dynamic",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "4d41978521b7f12d2aae30a67c500d66",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Portrait under controlled studio light while agency scrolls on a screen behind, almost static camera, even background, high contrast | Locked look: 28mm lens, blue hour, practical lights on, deep indigo and electric cyan, high saturation, crushed blacks."
+    },
+    {
+      "file": "ltx-static-4e51aecb700d.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "static",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "4e51aecb700d5d447f33fea70a9f5324",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Close-up of a display showing rights, cold studio light, slow dolly move to the right, dark background, shallow depth of field | Locked look: 28mm lens, blue hour, practical lights on, deep indigo and electric cyan, high saturation, crushed blacks."
+    },
+    {
+      "file": "ltx-slow-4ef8e00b0ee8.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "4ef8e00b0ee8453e436231b46c418e93",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Hands working a touch interface that displays community, warm side light, shallow depth of field, slow camera move, dark room | Locked look: 50mm lens, mid-morning daylight, north-facing window, neutral greys and off-white with one muted blue accent, low saturation."
+    },
+    {
+      "file": "ltx-slow-4fbf67b4b8ca.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "4fbf67b4b8ca343e656a7221bc669b02",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Macro shot of a glass surface where real appears, fine light particles, camera moving in very slowly, dark frame, cold light | Locked look: 35mm lens, night interior, hard key light, near-black background with a single crimson accent, cold highlights."
+    },
+    {
+      "file": "ltx-dynamic-4fd6c057b520.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "dynamic",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "4fd6c057b5201840639ad378b8d6874c",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Wide shot of a modern workspace with screens showing integrations, very slow camera move, high contrast, neutral background, no people | Locked look: 35mm lens, night interior, hard key light, near-black background with a single crimson accent, cold highlights."
+    },
+    {
+      "file": "ltx-slow-52b1bfb9ebcf.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "52b1bfb9ebcf8bcca055a80f629a3cf6",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Abstract graphic of connected nodes pulsing in sync as a reference for campaigns, black background, cool accent colour, slow motion | Locked look: 28mm lens, blue hour, practical lights on, deep indigo and electric cyan, high saturation, crushed blacks."
+    },
+    {
+      "file": "ltx-static-52c98ad6ea0c.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "static",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "52c98ad6ea0c36bde191a50a5ed82403",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Hands working a touch interface that displays built, warm side light, shallow depth of field, slow camera move, dark room | Locked look: 28mm lens, blue hour, practical lights on, deep indigo and electric cyan, high saturation, crushed blacks."
+    },
+    {
+      "file": "ltx-slow-56126cac7467.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "56126cac7467d784a414a1305a527f5b",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Hands working a touch interface that displays beta, warm side light, shallow depth of field, slow camera move, dark room | Locked look: 28mm lens, blue hour, practical lights on, deep indigo and electric cyan, high saturation, crushed blacks."
+    },
+    {
+      "file": "ltx-dynamic-5c3dda01e25a.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "dynamic",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "5c3dda01e25a824d7565858910bd2b90",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Close-up of a display showing platform, cold studio light, slow dolly move to the right, dark background, shallow depth of field | Locked look: 35mm lens, night interior, hard key light, near-black background with a single crimson accent, cold highlights."
+    },
+    {
+      "file": "ltx-dynamic-5e8b08943d00.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "dynamic",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "5e8b08943d00f7be2a4488b632c06e18",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Wide shot of a modern workspace with screens showing beta, very slow camera move, high contrast, neutral background, no people | Locked look: 28mm lens, blue hour, practical lights on, deep indigo and electric cyan, high saturation, crushed blacks."
+    },
+    {
+      "file": "ltx-static-60014fe9a40e.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "static",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "60014fe9a40e581a593b063717db9939",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Abstract graphic of connected nodes pulsing in sync as a reference for licensing, black background, cool accent colour, slow motion | Locked look: 50mm lens, mid-morning daylight, north-facing window, neutral greys and off-white with one muted blue accent, low saturation."
+    },
+    {
+      "file": "ltx-slow-601161440e75.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "601161440e7577e717cc6c5d9110165a",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Hands working a touch interface that displays platform, warm side light, shallow depth of field, slow camera move, dark room | Locked look: 35mm lens, night interior, hard key light, near-black background with a single crimson accent, cold highlights."
+    },
+    {
+      "file": "ltx-slow-603d8b626e1f.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "603d8b626e1faef6e5693fbd8dd31d6b",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Hands working a touch interface that displays hood, warm side light, shallow depth of field, slow camera move, dark room | Locked look: 50mm lens, mid-morning daylight, north-facing window, neutral greys and off-white with one muted blue accent, low saturation."
+    },
+    {
+      "file": "ltx-static-62c8d70c50eb.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "static",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "62c8d70c50ebca99f6f6a45966d45020",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Hands working a touch interface that displays programme, warm side light, shallow depth of field, slow camera move, dark room | Locked look: 35mm lens, night interior, hard key light, near-black background with a single crimson accent, cold highlights."
+    },
+    {
+      "file": "ltx-dynamic-6378a0e84d17.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "dynamic",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "6378a0e84d178d9c1dc4a18d01ec1f4f",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Close-up of a display showing week, cold studio light, slow dolly move to the right, dark background, shallow depth of field | Locked look: 28mm lens, blue hour, practical lights on, deep indigo and electric cyan, high saturation, crushed blacks."
+    },
+    {
+      "file": "ltx-dynamic-639e05ed9d1e.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "dynamic",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "639e05ed9d1ee069788e118eae354bbf",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Portrait under controlled studio light while engineering scrolls on a screen behind, almost static camera, even background, high contrast | Locked look: 50mm lens, mid-morning daylight, north-facing window, neutral greys and off-white with one muted blue accent, low saturation."
+    },
+    {
+      "file": "ltx-slow-6a22f03d83a1.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "6a22f03d83a1789fa060def9bdd1729f",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Macro shot of a glass surface where audit appears, fine light particles, camera moving in very slowly, dark frame, cold light | Locked look: 50mm lens, flat overcast daylight, soft box fill, warm neutral background, desaturated midtones, one teal accent."
+    },
+    {
+      "file": "ltx-slow-6a89496d23ff.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "6a89496d23ff80adc286bcce6237a5a9",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Macro shot of a glass surface where licensed appears, fine light particles, camera moving in very slowly, dark frame, cold light | Locked look: 28mm lens, blue hour, practical lights on, deep indigo and electric cyan, high saturation, crushed blacks."
+    },
+    {
+      "file": "ltx-slow-6b5bdb7d9ad9.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "6b5bdb7d9ad9939190a02bdab38ac348",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Portrait under controlled studio light while anyone scrolls on a screen behind, almost static camera, even background, high contrast | Locked look: 28mm lens, blue hour, practical lights on, deep indigo and electric cyan, high saturation, crushed blacks."
+    },
+    {
+      "file": "ltx-dynamic-6f69ccaf29fe.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "dynamic",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "6f69ccaf29fed91021da8579b8093d29",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Portrait under controlled studio light while several scrolls on a screen behind, almost static camera, even background, high contrast | Locked look: 35mm lens, night interior, hard key light, near-black background with a single crimson accent, cold highlights."
+    },
+    {
+      "file": "ltx-static-73c470e1f415.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "static",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "73c470e1f415e46501873a17e801ba3f",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Macro shot of a glass surface where avatar appears, fine light particles, camera moving in very slowly, dark frame, cold light | Locked look: 35mm lens, night interior, hard key light, near-black background with a single crimson accent, cold highlights."
+    },
+    {
+      "file": "ltx-static-7501f96235ed.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "static",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "7501f96235ed5fc391b7e85c575c56de",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "A single desk lamp lighting a dark room, warm pool of light, motionless camera, cinematic"
+    },
+    {
+      "file": "ltx-slow-76b41c4a1aa0.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "76b41c4a1aa0f6421e3d9dc329cac5df",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Macro shot of a glass surface where single appears, fine light particles, camera moving in very slowly, dark frame, cold light | Locked look: 28mm lens, blue hour, practical lights on, deep indigo and electric cyan, high saturation, crushed blacks."
+    },
+    {
+      "file": "ltx-static-76d3e345386d.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "static",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "76d3e345386d4eed87dc5bfb2129343f",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Macro shot of a glass surface where business appears, fine light particles, camera moving in very slowly, dark frame, cold light | Locked look: 50mm lens, flat overcast daylight, soft box fill, warm neutral background, desaturated midtones, one teal accent."
+    },
+    {
+      "file": "ltx-dynamic-779d262be6c9.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "dynamic",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "779d262be6c95e2c99dcbe50c3801041",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Abstract graphic of connected nodes pulsing in sync as a reference for avatars, black background, cool accent colour, slow motion | Locked look: 50mm lens, mid-morning daylight, north-facing window, neutral greys and off-white with one muted blue accent, low saturation."
+    },
+    {
+      "file": "ltx-dynamic-782411b48b3c.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "dynamic",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "782411b48b3c7a173156e6f0c9f9c586",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Macro shot of a glass surface where live appears, fine light particles, camera moving in very slowly, dark frame, cold light | Locked look: 35mm lens, night interior, hard key light, near-black background with a single crimson accent, cold highlights."
+    },
+    {
+      "file": "ltx-static-7850dc0bcf04.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "static",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "7850dc0bcf041e0fa9f0b384841f85b5",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Wide shot of a modern workspace with screens showing person, very slow camera move, high contrast, neutral background, no people | Locked look: 35mm lens, night interior, hard key light, near-black background with a single crimson accent, cold highlights."
+    },
+    {
+      "file": "ltx-dynamic-7c14cf8f09fa.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "dynamic",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "7c14cf8f09fae809cb83ae042ff09a1d",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Close-up of a display showing advertising, cold studio light, slow dolly move to the right, dark background, shallow depth of field | Locked look: 28mm lens, blue hour, practical lights on, deep indigo and electric cyan, high saturation, crushed blacks."
+    },
+    {
+      "file": "ltx-static-7ddc64340698.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "static",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "7ddc6434069826b26866f91797ef09a1",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Portrait under controlled studio light while records scrolls on a screen behind, almost static camera, even background, high contrast | Locked look: 50mm lens, flat overcast daylight, soft box fill, warm neutral background, desaturated midtones, one teal accent."
+    },
+    {
+      "file": "ltx-slow-80b3907908bc.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "80b3907908bcca26189e49f8fc6e14df",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Macro shot of a glass surface where next appears, fine light particles, camera moving in very slowly, dark frame, cold light | Locked look: 50mm lens, mid-morning daylight, north-facing window, neutral greys and off-white with one muted blue accent, low saturation."
+    },
+    {
+      "file": "ltx-slow-810bc0166806.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "810bc0166806d9d8079b63403eefe886",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Portrait under controlled studio light while review scrolls on a screen behind, almost static camera, even background, high contrast | Locked look: 50mm lens, mid-morning daylight, north-facing window, neutral greys and off-white with one muted blue accent, low saturation."
+    },
+    {
+      "file": "ltx-slow-8185fb1886bf.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "8185fb1886bf8ad26e7e455d8e00a67f",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Wide shot of a modern workspace with screens showing recruiting, very slow camera move, high contrast, neutral background, no people | Locked look: 50mm lens, mid-morning daylight, north-facing window, neutral greys and off-white with one muted blue accent, low saturation."
+    },
+    {
+      "file": "ltx-static-82da4a031f45.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "static",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "82da4a031f4595bd744bc4ff219c1bdf",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Wide shot of a modern workspace with screens showing revoked, very slow camera move, high contrast, neutral background, no people | Locked look: 50mm lens, flat overcast daylight, soft box fill, warm neutral background, desaturated midtones, one teal accent."
+    },
+    {
+      "file": "ltx-static-86283c079def.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "static",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "86283c079def61788410793ab5eae8e3",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Macro shot of a glass surface where why appears, fine light particles, camera moving in very slowly, dark frame, cold light | Locked look: 50mm lens, mid-morning daylight, north-facing window, neutral greys and off-white with one muted blue accent, low saturation."
+    },
+    {
+      "file": "ltx-slow-8673f8cbe946.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "8673f8cbe9468d42ea0fad7fd551f7a1",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Hands working a touch interface that displays avatar, warm side light, shallow depth of field, slow camera move, dark room | Locked look: 50mm lens, flat overcast daylight, soft box fill, warm neutral background, desaturated midtones, one teal accent."
+    },
+    {
+      "file": "ltx-static-86fb0cb26513.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "static",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "86fb0cb265133b941d6c34913faadfb0",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Abstract graphic of connected nodes pulsing in sync as a reference for creator, black background, cool accent colour, slow motion | Locked look: 35mm lens, night interior, hard key light, near-black background with a single crimson accent, cold highlights."
+    },
+    {
+      "file": "ltx-dynamic-8757fb1ff146.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "dynamic",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "8757fb1ff146012b8a56ce815f07b9ae",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Portrait under controlled studio light while technical scrolls on a screen behind, almost static camera, even background, high contrast | Locked look: 50mm lens, flat overcast daylight, soft box fill, warm neutral background, desaturated midtones, one teal accent."
+    },
+    {
+      "file": "ltx-slow-88595efcdd7f.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "88595efcdd7fdad05f043d50f046eb21",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Abstract graphic of connected nodes pulsing in sync as a reference for records, black background, cool accent colour, slow motion | Locked look: 50mm lens, flat overcast daylight, soft box fill, warm neutral background, desaturated midtones, one teal accent."
+    },
+    {
+      "file": "ltx-slow-8907d8cacc28.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "8907d8cacc28df85bf1b19495fd8d850",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Abstract graphic of connected nodes pulsing in sync as a reference for several, black background, cool accent colour, slow motion | Locked look: 35mm lens, night interior, hard key light, near-black background with a single crimson accent, cold highlights."
+    },
+    {
+      "file": "ltx-dynamic-8dd774b1b6a5.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "dynamic",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "8dd774b1b6a5a02ddaf1215c04322d87",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Portrait under controlled studio light while launch scrolls on a screen behind, almost static camera, even background, high contrast | Locked look: 28mm lens, blue hour, practical lights on, deep indigo and electric cyan, high saturation, crushed blacks."
+    },
+    {
+      "file": "ltx-slow-8e4ea124ab9f.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "8e4ea124ab9f92968cc586d0fc16b263",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Macro shot of a glass surface where right appears, fine light particles, camera moving in very slowly, dark frame, cold light | Locked look: 50mm lens, flat overcast daylight, soft box fill, warm neutral background, desaturated midtones, one teal accent."
+    },
+    {
+      "file": "ltx-slow-9053a1ce8965.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "9053a1ce8965e41e4ee2f806c9ad3e19",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Hands working a touch interface that displays conference, warm side light, shallow depth of field, slow camera move, dark room | Locked look: 35mm lens, night interior, hard key light, near-black background with a single crimson accent, cold highlights."
+    },
+    {
+      "file": "ltx-dynamic-9379c759c00c.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "dynamic",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "9379c759c00c6ec7c065cb26aa17290e",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Portrait under controlled studio light while conference scrolls on a screen behind, almost static camera, even background, high contrast | Locked look: 35mm lens, night interior, hard key light, near-black background with a single crimson accent, cold highlights."
+    },
+    {
+      "file": "ltx-dynamic-93d7175ed5c7.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "dynamic",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "93d7175ed5c712b209b9b8d1497c0479",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Abstract graphic of connected nodes pulsing in sync as a reference for ledger, black background, cool accent colour, slow motion | Locked look: 50mm lens, mid-morning daylight, north-facing window, neutral greys and off-white with one muted blue accent, low saturation."
+    },
+    {
+      "file": "ltx-slow-940e358c6e9f.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "940e358c6e9f1ba55975597734acfc65",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Wide shot of a modern workspace with screens showing growth, very slow camera move, high contrast, neutral background, no people | Locked look: 50mm lens, mid-morning daylight, north-facing window, neutral greys and off-white with one muted blue accent, low saturation."
+    },
+    {
+      "file": "ltx-slow-962a891265f2.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "962a891265f2022a72ec1b5020b9365c",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Macro shot of a glass surface where ownership appears, fine light particles, camera moving in very slowly, dark frame, cold light | Locked look: 50mm lens, mid-morning daylight, north-facing window, neutral greys and off-white with one muted blue accent, low saturation."
+    },
+    {
+      "file": "ltx-dynamic-976ed8451a35.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "dynamic",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "976ed8451a354951b365fa54a14aa377",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Macro shot of a glass surface where new appears, fine light particles, camera moving in very slowly, dark frame, cold light | Locked look: 35mm lens, night interior, hard key light, near-black background with a single crimson accent, cold highlights."
+    },
+    {
+      "file": "ltx-slow-9824d9e3ed32.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "9824d9e3ed32765669ed3aff7a19f868",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Wide shot of a modern workspace with screens showing build, very slow camera move, high contrast, neutral background, no people | Locked look: 50mm lens, mid-morning daylight, north-facing window, neutral greys and off-white with one muted blue accent, low saturation."
+    },
+    {
+      "file": "ltx-dynamic-9838eaf13dc7.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "dynamic",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "9838eaf13dc7a62e771d18f1077dd3f4",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Hands working a touch interface that displays rights, warm side light, shallow depth of field, slow camera move, dark room | Locked look: 28mm lens, blue hour, practical lights on, deep indigo and electric cyan, high saturation, crushed blacks."
+    },
+    {
+      "file": "ltx-dynamic-9b4a33d045f0.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "dynamic",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "9b4a33d045f071e7d95e7b0df4e1c311",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Wide shot of a modern workspace with screens showing public, very slow camera move, high contrast, neutral background, no people | Locked look: 50mm lens, mid-morning daylight, north-facing window, neutral greys and off-white with one muted blue accent, low saturation."
+    },
+    {
+      "file": "ltx-slow-9fee620e5ed0.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "9fee620e5ed0dff3a3294bfea0ed74a2",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Close-up of a display showing demos, cold studio light, slow dolly move to the right, dark background, shallow depth of field | Locked look: 35mm lens, night interior, hard key light, near-black background with a single crimson accent, cold highlights."
+    },
+    {
+      "file": "ltx-slow-a044c471415c.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "a044c471415c0880943f896b8bb713d1",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Macro shot of a glass surface where film appears, fine light particles, camera moving in very slowly, dark frame, cold light | Locked look: 50mm lens, mid-morning daylight, north-facing window, neutral greys and off-white with one muted blue accent, low saturation."
+    },
+    {
+      "file": "ltx-slow-a16bc24819b8.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "a16bc24819b869bf876772a25497973d",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Macro shot of a glass surface where after appears, fine light particles, camera moving in very slowly, dark frame, cold light | Locked look: 35mm lens, night interior, hard key light, near-black background with a single crimson accent, cold highlights."
+    },
+    {
+      "file": "ltx-static-a1c985a72b41.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "static",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "a1c985a72b41009398900fed275a03bd",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Hands working a touch interface that displays open, warm side light, shallow depth of field, slow camera move, dark room | Locked look: 28mm lens, blue hour, practical lights on, deep indigo and electric cyan, high saturation, crushed blacks."
+    },
+    {
+      "file": "ltx-slow-a21a1f80ef66.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "a21a1f80ef667204330029338874830f",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Abstract graphic of connected nodes pulsing in sync as a reference for programme, black background, cool accent colour, slow motion | Locked look: 35mm lens, night interior, hard key light, near-black background with a single crimson accent, cold highlights."
+    },
+    {
+      "file": "ltx-static-a53daf3a2e6e.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "static",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "a53daf3a2e6e9dc721cad955a188cd1e",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Abstract graphic of connected nodes pulsing in sync as a reference for developer, black background, cool accent colour, slow motion | Locked look: 35mm lens, night interior, hard key light, near-black background with a single crimson accent, cold highlights."
+    },
+    {
+      "file": "ltx-slow-a62270f3d192.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "a62270f3d1923f1c6e35416c51f9aff7",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Abstract graphic of connected nodes pulsing in sync as a reference for verification, black background, cool accent colour, slow motion | Locked look: 50mm lens, mid-morning daylight, north-facing window, neutral greys and off-white with one muted blue accent, low saturation."
+    },
+    {
+      "file": "ltx-static-a7798095c755.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "static",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "a7798095c7555fe6eced7d5e25d081d7",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Abstract graphic of connected nodes pulsing in sync as a reference for launch, black background, cool accent colour, slow motion | Locked look: 28mm lens, blue hour, practical lights on, deep indigo and electric cyan, high saturation, crushed blacks."
+    },
+    {
+      "file": "ltx-static-a787e1775be9.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "static",
+        "aspect": "16:9",
+        "brightness": "bright"
+      },
+      "contentKey": "a787e1775be99f8f0b64dfef37319a4b",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Abstract graphic of connected nodes pulsing in sync as a reference for technical, black background, cool accent colour, slow motion | Locked look: 50mm lens, flat overcast daylight, soft box fill, warm neutral background, desaturated midtones, one teal accent."
+    },
+    {
+      "file": "ltx-static-a89db8c66caa.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "static",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "a89db8c66caa7a675693a4fd89334823",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Hands working a touch interface that displays everything, warm side light, shallow depth of field, slow camera move, dark room | Locked look: 28mm lens, blue hour, practical lights on, deep indigo and electric cyan, high saturation, crushed blacks."
+    },
+    {
+      "file": "ltx-dynamic-aae2064af7bb.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "dynamic",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "aae2064af7bba63060bb2c4271f7e448",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Hands working a touch interface that displays licensing, warm side light, shallow depth of field, slow camera move, dark room | Locked look: 50mm lens, flat overcast daylight, soft box fill, warm neutral background, desaturated midtones, one teal accent."
+    },
+    {
+      "file": "ltx-slow-ac3482e781fc.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "ac3482e781fc63926ff73e98f1b0c693",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Close-up of a display showing beta, cold studio light, slow dolly move to the right, dark background, shallow depth of field | Locked look: 28mm lens, blue hour, practical lights on, deep indigo and electric cyan, high saturation, crushed blacks."
+    },
+    {
+      "file": "ltx-dynamic-ad3e35bf0a3d.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "dynamic",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "ad3e35bf0a3d77d122f0588b5e11261f",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Wide shot of a modern workspace with screens showing identity, very slow camera move, high contrast, neutral background, no people | Locked look: 50mm lens, mid-morning daylight, north-facing window, neutral greys and off-white with one muted blue accent, low saturation."
+    },
+    {
+      "file": "ltx-dynamic-b09dd336e4fa.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "dynamic",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "b09dd336e4fa4d8eb9a798f09b2cd1b9",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Close-up of a display showing partners, cold studio light, slow dolly move to the right, dark background, shallow depth of field | Locked look: 50mm lens, flat overcast daylight, soft box fill, warm neutral background, desaturated midtones, one teal accent."
+    },
+    {
+      "file": "ltx-dynamic-b0c41f5f000d.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "dynamic",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "b0c41f5f000d4f83eaa0c23bafe13f69",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Close-up of a display showing campaigns, cold studio light, slow dolly move to the right, dark background, shallow depth of field | Locked look: 28mm lens, blue hour, practical lights on, deep indigo and electric cyan, high saturation, crushed blacks."
+    },
+    {
+      "file": "ltx-static-b78bea56bf73.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "static",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "b78bea56bf735d93c14f7c3175e73f3b",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Hands working a touch interface that displays markets, warm side light, shallow depth of field, slow camera move, dark room | Locked look: 50mm lens, mid-morning daylight, north-facing window, neutral greys and off-white with one muted blue accent, low saturation."
+    },
+    {
+      "file": "ltx-dynamic-bc113e8ee853.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "dynamic",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "bc113e8ee8535c8b3c96df219cbfbdc5",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Wide shot of a modern workspace with screens showing avatar, very slow camera move, high contrast, neutral background, no people | Locked look: 35mm lens, night interior, hard key light, near-black background with a single crimson accent, cold highlights."
+    },
+    {
+      "file": "ltx-dynamic-bcb6dfbb8813.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "dynamic",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "bcb6dfbb88138a9998e08f4295836c49",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Portrait under controlled studio light while product scrolls on a screen behind, almost static camera, even background, high contrast | Locked look: 50mm lens, mid-morning daylight, north-facing window, neutral greys and off-white with one muted blue accent, low saturation."
+    },
+    {
+      "file": "ltx-slow-be9d210c5132.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "be9d210c513205a64aef2193f13736df",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Portrait under controlled studio light while avatar scrolls on a screen behind, almost static camera, even background, high contrast | Locked look: 28mm lens, blue hour, practical lights on, deep indigo and electric cyan, high saturation, crushed blacks."
+    },
+    {
+      "file": "ltx-slow-bfabde72aab1.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "bfabde72aab1acc14eb1898cad9d653c",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Portrait under controlled studio light while plan scrolls on a screen behind, almost static camera, even background, high contrast | Locked look: 50mm lens, mid-morning daylight, north-facing window, neutral greys and off-white with one muted blue accent, low saturation."
+    },
+    {
+      "file": "ltx-dynamic-bfcf9a1a0de9.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "dynamic",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "bfcf9a1a0de92cf91ed08ca940cdd254",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Abstract graphic of connected nodes pulsing in sync as a reference for legal, black background, cool accent colour, slow motion | Locked look: 50mm lens, flat overcast daylight, soft box fill, warm neutral background, desaturated midtones, one teal accent."
+    },
+    {
+      "file": "ltx-slow-c16d0719ea40.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "c16d0719ea40574413dc526f25a5f124",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Hands working a touch interface that displays explain, warm side light, shallow depth of field, slow camera move, dark room | Locked look: 50mm lens, flat overcast daylight, soft box fill, warm neutral background, desaturated midtones, one teal accent."
+    },
+    {
+      "file": "ltx-static-c1f5f0b2bbe1.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "static",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "c1f5f0b2bbe1ad27166f5c516fd7f92e",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Close-up of a display showing avatar, cold studio light, slow dolly move to the right, dark background, shallow depth of field | Locked look: 50mm lens, flat overcast daylight, soft box fill, warm neutral background, desaturated midtones, one teal accent."
+    },
+    {
+      "file": "ltx-static-c27f0874cccd.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "static",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "c27f0874cccdd2a9d67992734a4ef7cb",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Abstract graphic of connected nodes pulsing in sync as a reference for built, black background, cool accent colour, slow motion | Locked look: 28mm lens, blue hour, practical lights on, deep indigo and electric cyan, high saturation, crushed blacks."
+    },
+    {
+      "file": "ltx-slow-c41b3f81ce00.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "c41b3f81ce005338fb5953473d3df588",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Portrait under controlled studio light while use scrolls on a screen behind, almost static camera, even background, high contrast | Locked look: 50mm lens, flat overcast daylight, soft box fill, warm neutral background, desaturated midtones, one teal accent."
+    },
+    {
+      "file": "ltx-slow-c6a9f510004d.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "c6a9f510004dc8e6b740ad0990413e71",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Portrait under controlled studio light while beta scrolls on a screen behind, almost static camera, even background, high contrast | Locked look: 28mm lens, blue hour, practical lights on, deep indigo and electric cyan, high saturation, crushed blacks."
+    },
+    {
+      "file": "ltx-slow-c8b2e6c3f28d.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "c8b2e6c3f28deaf98559a6e73b747ad7",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Hands working a touch interface that displays audit, warm side light, shallow depth of field, slow camera move, dark room | Locked look: 50mm lens, mid-morning daylight, north-facing window, neutral greys and off-white with one muted blue accent, low saturation."
+    },
+    {
+      "file": "ltx-static-c8c48806762f.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "static",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "c8c48806762f5c446c65d24ce6751063",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Portrait under controlled studio light while licensed scrolls on a screen behind, almost static camera, even background, high contrast | Locked look: 50mm lens, mid-morning daylight, north-facing window, neutral greys and off-white with one muted blue accent, low saturation."
+    },
+    {
+      "file": "ltx-static-c9e7b1e0f428.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "static",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "c9e7b1e0f4283e9f796fc4715da2fa0d",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Hands working a touch interface that displays build, warm side light, shallow depth of field, slow camera move, dark room | Locked look: 28mm lens, blue hour, practical lights on, deep indigo and electric cyan, high saturation, crushed blacks."
+    },
+    {
+      "file": "ltx-slow-ca37afa9c0b8.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "ca37afa9c0b888fb890384211a91cd08",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Wide shot of a modern workspace with screens showing multilingual, very slow camera move, high contrast, neutral background, no people | Locked look: 28mm lens, blue hour, practical lights on, deep indigo and electric cyan, high saturation, crushed blacks."
+    },
+    {
+      "file": "ltx-slow-cd09c1d597d3.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "cd09c1d597d3ab2b58251fb105717cd6",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Portrait under controlled studio light while demos scrolls on a screen behind, almost static camera, even background, high contrast | Locked look: 35mm lens, night interior, hard key light, near-black background with a single crimson accent, cold highlights."
+    },
+    {
+      "file": "ltx-slow-d1c5e87ab45c.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "d1c5e87ab45cb2ade3e92b26833f5486",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Portrait under controlled studio light while rights scrolls on a screen behind, almost static camera, even background, high contrast | Locked look: 28mm lens, blue hour, practical lights on, deep indigo and electric cyan, high saturation, crushed blacks."
+    },
+    {
+      "file": "ltx-slow-d2565585f476.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "d2565585f47694e3dabd09c8f03f7a00",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Close-up of a display showing community, cold studio light, slow dolly move to the right, dark background, shallow depth of field | Locked look: 50mm lens, mid-morning daylight, north-facing window, neutral greys and off-white with one muted blue accent, low saturation."
+    },
+    {
+      "file": "ltx-static-d3dc282a0717.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "static",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "d3dc282a07177ad8c58ea8cd93a96cb0",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Hands working a touch interface that displays opening, warm side light, shallow depth of field, slow camera move, dark room | Locked look: 28mm lens, blue hour, practical lights on, deep indigo and electric cyan, high saturation, crushed blacks."
+    },
+    {
+      "file": "ltx-dynamic-d50feabe18e3.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "dynamic",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "d50feabe18e32974022846bbdb15a8a9",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Macro shot of a glass surface where delivered appears, fine light particles, camera moving in very slowly, dark frame, cold light | Locked look: 28mm lens, blue hour, practical lights on, deep indigo and electric cyan, high saturation, crushed blacks."
+    },
+    {
+      "file": "ltx-slow-d529cb486d46.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "d529cb486d461c119a8edb291344ace6",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Abstract graphic of connected nodes pulsing in sync as a reference for avatar, black background, cool accent colour, slow motion | Locked look: 28mm lens, blue hour, practical lights on, deep indigo and electric cyan, high saturation, crushed blacks."
+    },
+    {
+      "file": "ltx-dynamic-d5346953206f.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "dynamic",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "d5346953206fc2e946c2fd2ebaaa3624",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Wide shot of a modern workspace with screens showing rights, very slow camera move, high contrast, neutral background, no people | Locked look: 28mm lens, blue hour, practical lights on, deep indigo and electric cyan, high saturation, crushed blacks."
+    },
+    {
+      "file": "ltx-dynamic-d5a8f5d47629.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "dynamic",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "d5a8f5d476290521a74e866dfe9c8b1b",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Abstract graphic of connected nodes pulsing in sync as a reference for digital, black background, cool accent colour, slow motion | Locked look: 35mm lens, night interior, hard key light, near-black background with a single crimson accent, cold highlights."
+    },
+    {
+      "file": "ltx-slow-d639bca0d980.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "d639bca0d98038e05bf3e80eb3207036",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Wide shot of a modern workspace with screens showing everything, very slow camera move, high contrast, neutral background, no people | Locked look: 28mm lens, blue hour, practical lights on, deep indigo and electric cyan, high saturation, crushed blacks."
+    },
+    {
+      "file": "ltx-slow-d6d8d93a6007.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "d6d8d93a6007ed90ac356461da41b033",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Wide shot of a modern workspace with screens showing single, very slow camera move, high contrast, neutral background, no people | Locked look: 28mm lens, blue hour, practical lights on, deep indigo and electric cyan, high saturation, crushed blacks."
+    },
+    {
+      "file": "ltx-static-d79f3f4663b6.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "static",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "d79f3f4663b68ee926c284e5fa5cd723",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Macro shot of a glass surface where open appears, fine light particles, camera moving in very slowly, dark frame, cold light | Locked look: 28mm lens, blue hour, practical lights on, deep indigo and electric cyan, high saturation, crushed blacks."
+    },
+    {
+      "file": "ltx-slow-d89c7062da7c.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "d89c7062da7c1ef510e7f2d1068183c1",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Macro shot of a glass surface where hood appears, fine light particles, camera moving in very slowly, dark frame, cold light | Locked look: 50mm lens, mid-morning daylight, north-facing window, neutral greys and off-white with one muted blue accent, low saturation."
+    },
+    {
+      "file": "ltx-slow-d9c536fce6b8.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "d9c536fce6b863d1bb0a73b45b0149a6",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Abstract graphic of connected nodes pulsing in sync as a reference for engineering, black background, cool accent colour, slow motion | Locked look: 50mm lens, mid-morning daylight, north-facing window, neutral greys and off-white with one muted blue accent, low saturation."
+    },
+    {
+      "file": "ltx-dynamic-da8b7772c7fd.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "dynamic",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "da8b7772c7fd8fed95a393e16f885a71",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Macro shot of a glass surface where step appears, fine light particles, camera moving in very slowly, dark frame, cold light | Locked look: 50mm lens, flat overcast daylight, soft box fill, warm neutral background, desaturated midtones, one teal accent."
+    },
+    {
+      "file": "ltx-dynamic-db90fb93e0e2.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "dynamic",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "db90fb93e0e2f997eb11942cc548720e",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Wide shot of a modern workspace with screens showing programme, very slow camera move, high contrast, neutral background, no people | Locked look: 35mm lens, night interior, hard key light, near-black background with a single crimson accent, cold highlights."
+    },
+    {
+      "file": "ltx-slow-dca298547a91.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "dca298547a913eb1ada5e4f57b11b631",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Close-up of a display showing business, cold studio light, slow dolly move to the right, dark background, shallow depth of field | Locked look: 50mm lens, flat overcast daylight, soft box fill, warm neutral background, desaturated midtones, one teal accent."
+    },
+    {
+      "file": "ltx-slow-dd3b4af2861c.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "dd3b4af2861c55d38d38fff5bc1e42e8",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Portrait under controlled studio light while partnership scrolls on a screen behind, almost static camera, even background, high contrast | Locked look: 28mm lens, blue hour, practical lights on, deep indigo and electric cyan, high saturation, crushed blacks."
+    },
+    {
+      "file": "ltx-static-deac106f0171.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "static",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "deac106f01718865b3769ffc8f9651a9",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Close-up of a display showing presentation, cold studio light, slow dolly move to the right, dark background, shallow depth of field | Locked look: 50mm lens, mid-morning daylight, north-facing window, neutral greys and off-white with one muted blue accent, low saturation."
+    },
+    {
+      "file": "ltx-static-deb9339870ee.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "static",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "deb9339870ee24bb76dedb13945c4c66",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Portrait under controlled studio light while digital scrolls on a screen behind, almost static camera, even background, high contrast | Locked look: 28mm lens, blue hour, practical lights on, deep indigo and electric cyan, high saturation, crushed blacks."
+    },
+    {
+      "file": "ltx-static-e0c0a867550e.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "static",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "e0c0a867550e2116552a6f49048d6e2c",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Close-up of a display showing avatars, cold studio light, slow dolly move to the right, dark background, shallow depth of field | Locked look: 50mm lens, mid-morning daylight, north-facing window, neutral greys and off-white with one muted blue accent, low saturation."
+    },
+    {
+      "file": "ltx-static-e383c443338e.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "static",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "e383c443338ea17cfeba0e18aa355288",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Macro shot of a glass surface where build appears, fine light particles, camera moving in very slowly, dark frame, cold light | Locked look: 28mm lens, blue hour, practical lights on, deep indigo and electric cyan, high saturation, crushed blacks."
+    },
+    {
+      "file": "ltx-slow-e63448209fd6.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "e63448209fd6fd65e080afa7f364a871",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Hands working a touch interface that displays use, warm side light, shallow depth of field, slow camera move, dark room | Locked look: 50mm lens, flat overcast daylight, soft box fill, warm neutral background, desaturated midtones, one teal accent."
+    },
+    {
+      "file": "ltx-slow-e79ca956a79f.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "e79ca956a79fbe2d656a2864cc7e169a",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Close-up of a display showing right, cold studio light, slow dolly move to the right, dark background, shallow depth of field | Locked look: 50mm lens, flat overcast daylight, soft box fill, warm neutral background, desaturated midtones, one teal accent."
+    },
+    {
+      "file": "ltx-static-e81cd8b98c26.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "static",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "e81cd8b98c262dd3a6c4b5c40817f203",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Abstract graphic of connected nodes pulsing in sync as a reference for right, black background, cool accent colour, slow motion | Locked look: 50mm lens, flat overcast daylight, soft box fill, warm neutral background, desaturated midtones, one teal accent."
+    },
+    {
+      "file": "ltx-slow-e95cd0e653f9.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "e95cd0e653f97e6e09aaa652b24978f7",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Macro shot of a glass surface where launch appears, fine light particles, camera moving in very slowly, dark frame, cold light | Locked look: 28mm lens, blue hour, practical lights on, deep indigo and electric cyan, high saturation, crushed blacks."
+    },
+    {
+      "file": "ltx-slow-eb3f8e2bb81a.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "eb3f8e2bb81a710af1b4af151e5535b2",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Hands working a touch interface that displays traction, warm side light, shallow depth of field, slow camera move, dark room | Locked look: 50mm lens, mid-morning daylight, north-facing window, neutral greys and off-white with one muted blue accent, low saturation."
+    },
+    {
+      "file": "ltx-dynamic-ed5889a796a6.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "dynamic",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "ed5889a796a6b9c237bbae5c23ee95ef",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Abstract graphic of connected nodes pulsing in sync as a reference for opening, black background, cool accent colour, slow motion | Locked look: 28mm lens, blue hour, practical lights on, deep indigo and electric cyan, high saturation, crushed blacks."
+    },
+    {
+      "file": "ltx-slow-ed7fc98aaf87.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "ed7fc98aaf873bd71126e4ba971fd3c2",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Hands working a touch interface that displays verification, warm side light, shallow depth of field, slow camera move, dark room | Locked look: 50mm lens, mid-morning daylight, north-facing window, neutral greys and off-white with one muted blue accent, low saturation."
+    },
+    {
+      "file": "ltx-static-f29e67b39bda.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "static",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "f29e67b39bda7101aaa64b0f886e6d8b",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Portrait under controlled studio light while playback scrolls on a screen behind, almost static camera, even background, high contrast | Locked look: 50mm lens, flat overcast daylight, soft box fill, warm neutral background, desaturated midtones, one teal accent."
+    },
+    {
+      "file": "ltx-slow-f2b44e120054.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "f2b44e120054a13bf209150ebacb045d",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Close-up of a display showing team, cold studio light, slow dolly move to the right, dark background, shallow depth of field | Locked look: 50mm lens, mid-morning daylight, north-facing window, neutral greys and off-white with one muted blue accent, low saturation."
+    },
+    {
+      "file": "ltx-static-f31e98012915.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "static",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "f31e9801291595387f83adc821041dcf",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Portrait under controlled studio light while presentation scrolls on a screen behind, almost static camera, even background, high contrast | Locked look: 50mm lens, mid-morning daylight, north-facing window, neutral greys and off-white with one muted blue accent, low saturation."
+    },
+    {
+      "file": "ltx-slow-f4a96785aa3d.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "f4a96785aa3decc827f66aa0a4829100",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Hands working a touch interface that displays campaigns, warm side light, shallow depth of field, slow camera move, dark room | Locked look: 28mm lens, blue hour, practical lights on, deep indigo and electric cyan, high saturation, crushed blacks."
+    },
+    {
+      "file": "ltx-slow-f65e9db82e1d.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "f65e9db82e1d1137721b6dfaded71fdf",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Close-up of a display showing new, cold studio light, slow dolly move to the right, dark background, shallow depth of field | Locked look: 35mm lens, night interior, hard key light, near-black background with a single crimson accent, cold highlights."
+    },
+    {
+      "file": "ltx-slow-f7303f9c46f6.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "f7303f9c46f6fe77e5a01558e2b0f6aa",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Portrait under controlled studio light while new scrolls on a screen behind, almost static camera, even background, high contrast | Locked look: 35mm lens, night interior, hard key light, near-black background with a single crimson accent, cold highlights."
+    },
+    {
+      "file": "ltx-slow-f75631ee56bc.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "f75631ee56bc00b0d80876d0cedc54d5",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Abstract graphic of connected nodes pulsing in sync as a reference for agency, black background, cool accent colour, slow motion | Locked look: 28mm lens, blue hour, practical lights on, deep indigo and electric cyan, high saturation, crushed blacks."
+    },
+    {
+      "file": "ltx-slow-fb25a42d0a4f.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "fb25a42d0a4fb58bd2c4a26edc28c7c4",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Wide shot of a modern workspace with screens showing partner, very slow camera move, high contrast, neutral background, no people | Locked look: 35mm lens, night interior, hard key light, near-black background with a single crimson accent, cold highlights."
+    },
+    {
+      "file": "ltx-dynamic-fc2ffb4dd4a1.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "dynamic",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "fc2ffb4dd4a1da6939ec00f24051fe73",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Abstract graphic of connected nodes pulsing in sync as a reference for review, black background, cool accent colour, slow motion | Locked look: 50mm lens, mid-morning daylight, north-facing window, neutral greys and off-white with one muted blue accent, low saturation."
+    },
+    {
+      "file": "ltx-slow-fc7940d66f1f.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "fc7940d66f1f9828eb0340934497ace1",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Macro shot of a glass surface where growth appears, fine light particles, camera moving in very slowly, dark frame, cold light | Locked look: 50mm lens, mid-morning daylight, north-facing window, neutral greys and off-white with one muted blue accent, low saturation."
+    },
+    {
+      "file": "ltx-slow-fcb54cabe49d.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "fcb54cabe49d4ca8a562777d0823b67f",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Close-up of a display showing launch, cold studio light, slow dolly move to the right, dark background, shallow depth of field | Locked look: 28mm lens, blue hour, practical lights on, deep indigo and electric cyan, high saturation, crushed blacks."
+    },
+    {
+      "file": "ltx-slow-ffcdbbe1c8dd.mp4",
+      "kind": "footage",
+      "durationSec": 4.833,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "ffcdbbe1c8dd4632632d7166df6914f0",
+      "producedBy": "ltx-video-2b (704x512, 40 steps) + ffmpeg upscale",
+      "licence": "LTXV Open Weights",
+      "nonCommercial": false,
+      "source": "Macro shot of a glass surface where everything appears, fine light particles, camera moving in very slowly, dark frame, cold light | Locked look: 28mm lens, blue hour, practical lights on, deep indigo and electric cyan, high saturation, crushed blacks."
+    }
+  ]
+}

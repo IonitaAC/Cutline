@@ -1,0 +1,1452 @@
+{
+  "schemaVersion": 1,
+  "rubricVersion": 1,
+  "planner": "mock-planner@1",
+  "fidelity": {
+    "generateAssets": true,
+    "browserGate": true,
+    "audioPass": true,
+    "lintAutofix": false
+  },
+  "instrumentVersions": {
+    "hyperframes": "hyperframes@0.7.70"
+  },
+  "criteria": [
+    {
+      "id": "text-legible",
+      "label": "text legible",
+      "code": "TL",
+      "kind": "measured",
+      "instrument": "lint text.min-on-screen (needs measured durations) + hyperframes check --json contrast pass"
+    },
+    {
+      "id": "no-overflow",
+      "label": "no overflow",
+      "code": "OV",
+      "kind": "measured",
+      "instrument": "hyperframes check --json layout issues, sampled across the timeline"
+    },
+    {
+      "id": "audio-synced",
+      "label": "audio synced",
+      "code": "AS",
+      "kind": "measured",
+      "instrument": "VO onset measured against the retimed placement, plus ducking depth vs the profile"
+    },
+    {
+      "id": "cuts-on-beat",
+      "label": "cuts on beat",
+      "code": "CB",
+      "kind": "measured",
+      "instrument": "scene.onBeat over internal cuts, as the composer reports it"
+    },
+    {
+      "id": "style-consistent",
+      "label": "style consistent",
+      "code": "SC",
+      "kind": "human",
+      "instrument": "human review — no mechanical proxy is honest here; lint evidence is attached, not scored"
+    },
+    {
+      "id": "hook-lands",
+      "label": "hook lands",
+      "code": "HL",
+      "kind": "human",
+      "instrument": "human review — pacing.hook-timing measures the deadline, not whether it works"
+    },
+    {
+      "id": "no-transition-spam",
+      "label": "no transition spam",
+      "code": "TS",
+      "kind": "measured",
+      "instrument": "transition.budget against the profile budgetPer30s, scored before autofix"
+    }
+  ],
+  "thresholds": {
+    "corporate-clean": {
+      "textLegible": {
+        "maxMinOnScreenErrors": 0,
+        "minContrastPassRatio": 1
+      },
+      "noOverflow": {
+        "maxLayoutIssues": 0,
+        "overflowTolerancePx": 2
+      },
+      "audioSynced": {
+        "voPlacementToleranceMs": 40,
+        "duckDepthToleranceDb": 2.5
+      },
+      "noTransitionSpam": {
+        "overBudgetAllowance": 0
+      }
+    },
+    "hype-trailer": {
+      "textLegible": {
+        "maxMinOnScreenErrors": 0,
+        "minContrastPassRatio": 1
+      },
+      "noOverflow": {
+        "maxLayoutIssues": 0,
+        "overflowTolerancePx": 2
+      },
+      "audioSynced": {
+        "voPlacementToleranceMs": 40,
+        "duckDepthToleranceDb": 2.5
+      },
+      "noTransitionSpam": {
+        "overBudgetAllowance": 0
+      }
+    },
+    "product-explainer": {
+      "textLegible": {
+        "maxMinOnScreenErrors": 0,
+        "minContrastPassRatio": 1
+      },
+      "noOverflow": {
+        "maxLayoutIssues": 0,
+        "overflowTolerancePx": 2
+      },
+      "audioSynced": {
+        "voPlacementToleranceMs": 40,
+        "duckDepthToleranceDb": 2.5
+      },
+      "noTransitionSpam": {
+        "overBudgetAllowance": 0
+      }
+    },
+    "rapid-trailer": {
+      "textLegible": {
+        "maxMinOnScreenErrors": 0,
+        "minContrastPassRatio": 1
+      },
+      "noOverflow": {
+        "maxLayoutIssues": 0,
+        "overflowTolerancePx": 2
+      },
+      "audioSynced": {
+        "voPlacementToleranceMs": 40,
+        "duckDepthToleranceDb": 2.5
+      },
+      "noTransitionSpam": {
+        "overBudgetAllowance": 0
+      }
+    }
+  },
+  "cases": [
+    {
+      "id": "platform-launch",
+      "style": "rapid-trailer",
+      "language": "en",
+      "targetDurationSec": 30,
+      "planned": true,
+      "acceptedOnAttempt": 1,
+      "shape": {
+        "scenes": 16,
+        "totalDurationSec": 29.032,
+        "targetDurationSec": 30,
+        "generativeClips": 16,
+        "assetsCached": 16,
+        "assetsGenerated": 0
+      },
+      "lint": {
+        "errors": 0,
+        "warnings": 3,
+        "ruleIds": [
+          "pacing.hook-timing",
+          "rhythm.beat-hit-rate"
+        ]
+      },
+      "autofixable": 0,
+      "scores": [
+        {
+          "id": "text-legible",
+          "verdict": "pass",
+          "source": "measured",
+          "measures": {
+            "minOnScreenErrors": 0,
+            "simultaneousTextErrors": 0,
+            "contrastChecked": 7,
+            "contrastPassed": 7,
+            "contrastSamples": 5,
+            "contrastRatio": 1
+          },
+          "evidence": [],
+          "note": "contrast sampled at 5 scene midpoint(s) of 16; steady state only, transitions are not audited"
+        },
+        {
+          "id": "no-overflow",
+          "verdict": "pass",
+          "source": "measured",
+          "measures": {
+            "layoutErrors": 0,
+            "layoutWarnings": 0,
+            "layoutSamples": 16,
+            "runtimeErrors": 0
+          },
+          "evidence": []
+        },
+        {
+          "id": "audio-synced",
+          "verdict": "pass",
+          "source": "measured",
+          "measures": {
+            "voSegments": 1,
+            "segmentsLocated": 1,
+            "maxPlacementErrorMs": 0,
+            "worstPlacementScene": "s5",
+            "duckedSegments": 1,
+            "worstDuckErrorDb": 0,
+            "worstDuckScene": "s5",
+            "voClipErrors": 0
+          },
+          "evidence": []
+        },
+        {
+          "id": "cuts-on-beat",
+          "verdict": "pass",
+          "source": "measured",
+          "measures": {
+            "actBoundaryFailures": 0,
+            "looseHighEnergyBeats": 2,
+            "inWindow": 6,
+            "measuredCuts": 13,
+            "excludedCuts": 2,
+            "ratio": 0.462,
+            "meanSignedFrames": -0.38,
+            "toleranceFrames": "-3..+1",
+            "speechBoundMisses": 2,
+            "movableMisses": 5,
+            "quantizeTo": "beat",
+            "beatQuantizeToleranceMs": 90
+          },
+          "evidence": [
+            "rhythm.beat-hit-rate"
+          ]
+        },
+        {
+          "id": "style-consistent",
+          "verdict": "stale-human",
+          "source": "human",
+          "measures": {
+            "templateRepeatWarnings": 0,
+            "monotonyWarnings": 0,
+            "statDensityWarnings": 0,
+            "styleProfile": "rapid-trailer",
+            "previousVerdict": "pass",
+            "reviewer": "Reads as one piece, everything is fine, except there are too many shots where only numbers are shown without any visual representation, meaning background or other elements. I want it to show more visual elements with the numbers."
+          },
+          "evidence": [],
+          "note": "answered \"pass\" about an earlier cut of this case; the edit has changed since, so re-review"
+        },
+        {
+          "id": "hook-lands",
+          "verdict": "stale-human",
+          "source": "human",
+          "measures": {
+            "hookScene": "s1",
+            "hookEndsAtSec": 1.692,
+            "hookMustLandBySec": 1.5,
+            "hookTimingErrors": 1,
+            "previousVerdict": "pass",
+            "reviewer": "Andrei"
+          },
+          "evidence": [
+            "pacing.hook-timing"
+          ],
+          "note": "answered \"pass\" about an earlier cut of this case; the edit has changed since, so re-review"
+        },
+        {
+          "id": "no-transition-spam",
+          "verdict": "pass",
+          "source": "measured",
+          "measures": {
+            "decorativeTransitions": 4,
+            "budget": 4,
+            "budgetPer30s": 4,
+            "sameTemplateDissolves": 0,
+            "cuts": 12
+          },
+          "evidence": []
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "creator-beta",
+      "style": "hype-trailer",
+      "language": "en",
+      "targetDurationSec": 30,
+      "planned": true,
+      "acceptedOnAttempt": 2,
+      "shape": {
+        "scenes": 16,
+        "totalDurationSec": 29.034,
+        "targetDurationSec": 30,
+        "generativeClips": 15,
+        "assetsCached": 15,
+        "assetsGenerated": 0
+      },
+      "lint": {
+        "errors": 0,
+        "warnings": 4,
+        "ruleIds": [
+          "rhythm.beat-hit-rate",
+          "text.readable-after-entrance"
+        ]
+      },
+      "autofixable": 0,
+      "scores": [
+        {
+          "id": "text-legible",
+          "verdict": "pass",
+          "source": "measured",
+          "measures": {
+            "minOnScreenErrors": 0,
+            "simultaneousTextErrors": 0,
+            "contrastChecked": 10,
+            "contrastPassed": 10,
+            "contrastSamples": 5,
+            "contrastRatio": 1
+          },
+          "evidence": [],
+          "note": "contrast sampled at 5 scene midpoint(s) of 16; steady state only, transitions are not audited"
+        },
+        {
+          "id": "no-overflow",
+          "verdict": "pass",
+          "source": "measured",
+          "measures": {
+            "layoutErrors": 0,
+            "layoutWarnings": 0,
+            "layoutSamples": 16,
+            "runtimeErrors": 0
+          },
+          "evidence": []
+        },
+        {
+          "id": "audio-synced",
+          "verdict": "n/a",
+          "source": "measured",
+          "measures": {
+            "voSegments": 0
+          },
+          "evidence": [],
+          "note": "no VO in this storyboard, so there is nothing to sync"
+        },
+        {
+          "id": "cuts-on-beat",
+          "verdict": "pass",
+          "source": "measured",
+          "measures": {
+            "actBoundaryFailures": 0,
+            "looseHighEnergyBeats": 2,
+            "inWindow": 8,
+            "measuredCuts": 13,
+            "excludedCuts": 2,
+            "ratio": 0.615,
+            "meanSignedFrames": -1.62,
+            "toleranceFrames": "-3..+1",
+            "speechBoundMisses": 0,
+            "movableMisses": 5,
+            "quantizeTo": "beat",
+            "beatQuantizeToleranceMs": 120
+          },
+          "evidence": [
+            "rhythm.beat-hit-rate"
+          ]
+        },
+        {
+          "id": "style-consistent",
+          "verdict": "stale-human",
+          "source": "human",
+          "measures": {
+            "templateRepeatWarnings": 0,
+            "monotonyWarnings": 0,
+            "statDensityWarnings": 0,
+            "styleProfile": "hype-trailer",
+            "previousVerdict": "pass",
+            "reviewer": "Reads as one piece, everything is fine, except there are too many shots where only numbers are shown without any visual representation, meaning background or other elements. I want it to show more visual elements with the numbers."
+          },
+          "evidence": [],
+          "note": "answered \"pass\" about an earlier cut of this case; the edit has changed since, so re-review"
+        },
+        {
+          "id": "hook-lands",
+          "verdict": "stale-human",
+          "source": "human",
+          "measures": {
+            "hookScene": "s1",
+            "hookEndsAtSec": 1.935,
+            "hookMustLandBySec": 3,
+            "hookTimingErrors": 0,
+            "previousVerdict": "pass",
+            "reviewer": "Reads as one piece, everything is fine, except there are too many shots where only numbers are shown without any visual representation, meaning background or other elements. I want it to show more visual elements with the numbers."
+          },
+          "evidence": [],
+          "note": "answered \"pass\" about an earlier cut of this case; the edit has changed since, so re-review"
+        },
+        {
+          "id": "no-transition-spam",
+          "verdict": "pass",
+          "source": "measured",
+          "measures": {
+            "decorativeTransitions": 1,
+            "budget": 2,
+            "budgetPer30s": 2,
+            "sameTemplateDissolves": 0,
+            "cuts": 15
+          },
+          "evidence": []
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "licensing-explainer",
+      "style": "product-explainer",
+      "language": "en",
+      "targetDurationSec": 40,
+      "planned": true,
+      "acceptedOnAttempt": 1,
+      "shape": {
+        "scenes": 20,
+        "totalDurationSec": 40.001,
+        "targetDurationSec": 40,
+        "generativeClips": 19,
+        "assetsCached": 19,
+        "assetsGenerated": 0
+      },
+      "lint": {
+        "errors": 0,
+        "warnings": 6,
+        "ruleIds": [
+          "rhythm.beat-hit-rate",
+          "text.readable-after-entrance"
+        ]
+      },
+      "autofixable": 0,
+      "scores": [
+        {
+          "id": "text-legible",
+          "verdict": "pass",
+          "source": "measured",
+          "measures": {
+            "minOnScreenErrors": 0,
+            "simultaneousTextErrors": 0,
+            "contrastChecked": 10,
+            "contrastPassed": 10,
+            "contrastSamples": 5,
+            "contrastRatio": 1
+          },
+          "evidence": [],
+          "note": "contrast sampled at 5 scene midpoint(s) of 20; steady state only, transitions are not audited"
+        },
+        {
+          "id": "no-overflow",
+          "verdict": "pass",
+          "source": "measured",
+          "measures": {
+            "layoutErrors": 0,
+            "layoutWarnings": 0,
+            "layoutSamples": 20,
+            "runtimeErrors": 0
+          },
+          "evidence": []
+        },
+        {
+          "id": "audio-synced",
+          "verdict": "n/a",
+          "source": "measured",
+          "measures": {
+            "voSegments": 0
+          },
+          "evidence": [],
+          "note": "no VO in this storyboard, so there is nothing to sync"
+        },
+        {
+          "id": "cuts-on-beat",
+          "verdict": "pass",
+          "source": "measured",
+          "measures": {
+            "actBoundaryFailures": 0,
+            "looseHighEnergyBeats": 4,
+            "inWindow": 3,
+            "measuredCuts": 16,
+            "excludedCuts": 3,
+            "ratio": 0.188,
+            "meanSignedFrames": 1,
+            "toleranceFrames": "-3..+1",
+            "speechBoundMisses": 0,
+            "movableMisses": 13,
+            "quantizeTo": "beat",
+            "beatQuantizeToleranceMs": 100
+          },
+          "evidence": [
+            "rhythm.beat-hit-rate"
+          ]
+        },
+        {
+          "id": "style-consistent",
+          "verdict": "awaiting-human",
+          "source": "unfilled",
+          "measures": {
+            "templateRepeatWarnings": 0,
+            "monotonyWarnings": 0,
+            "statDensityWarnings": 0,
+            "styleProfile": "product-explainer"
+          },
+          "evidence": [],
+          "note": "no mechanical proxy is honest here; record a verdict with --review"
+        },
+        {
+          "id": "hook-lands",
+          "verdict": "awaiting-human",
+          "source": "unfilled",
+          "measures": {
+            "hookScene": "s1",
+            "hookEndsAtSec": 2.13,
+            "hookMustLandBySec": 4,
+            "hookTimingErrors": 0
+          },
+          "evidence": [],
+          "note": "no mechanical proxy is honest here; record a verdict with --review"
+        },
+        {
+          "id": "no-transition-spam",
+          "verdict": "pass",
+          "source": "measured",
+          "measures": {
+            "decorativeTransitions": 0,
+            "budget": 4,
+            "budgetPer30s": 2,
+            "sameTemplateDissolves": 0,
+            "cuts": 20
+          },
+          "evidence": []
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "investor-deck",
+      "style": "corporate-clean",
+      "language": "en",
+      "targetDurationSec": 45,
+      "planned": true,
+      "acceptedOnAttempt": 1,
+      "shape": {
+        "scenes": 17,
+        "totalDurationSec": 45,
+        "targetDurationSec": 45,
+        "generativeClips": 16,
+        "assetsCached": 16,
+        "assetsGenerated": 0
+      },
+      "lint": {
+        "errors": 0,
+        "warnings": 1,
+        "ruleIds": [
+          "text.readable-after-entrance"
+        ]
+      },
+      "autofixable": 0,
+      "scores": [
+        {
+          "id": "text-legible",
+          "verdict": "pass",
+          "source": "measured",
+          "measures": {
+            "minOnScreenErrors": 0,
+            "simultaneousTextErrors": 0,
+            "contrastChecked": 7,
+            "contrastPassed": 7,
+            "contrastSamples": 5,
+            "contrastRatio": 1
+          },
+          "evidence": [],
+          "note": "contrast sampled at 5 scene midpoint(s) of 17; steady state only, transitions are not audited"
+        },
+        {
+          "id": "no-overflow",
+          "verdict": "pass",
+          "source": "measured",
+          "measures": {
+            "layoutErrors": 0,
+            "layoutWarnings": 0,
+            "layoutSamples": 17,
+            "runtimeErrors": 0
+          },
+          "evidence": []
+        },
+        {
+          "id": "audio-synced",
+          "verdict": "n/a",
+          "source": "measured",
+          "measures": {
+            "voSegments": 0
+          },
+          "evidence": [],
+          "note": "no VO in this storyboard, so there is nothing to sync"
+        },
+        {
+          "id": "cuts-on-beat",
+          "verdict": "n/a",
+          "source": "measured",
+          "measures": {
+            "hasMusicBed": false
+          },
+          "evidence": [],
+          "note": "musicBedId is null, so there is no grid to land on — a third outcome, not a pass"
+        },
+        {
+          "id": "style-consistent",
+          "verdict": "awaiting-human",
+          "source": "unfilled",
+          "measures": {
+            "templateRepeatWarnings": 0,
+            "monotonyWarnings": 0,
+            "statDensityWarnings": 0,
+            "styleProfile": "corporate-clean"
+          },
+          "evidence": [],
+          "note": "no mechanical proxy is honest here; record a verdict with --review"
+        },
+        {
+          "id": "hook-lands",
+          "verdict": "awaiting-human",
+          "source": "unfilled",
+          "measures": {
+            "hookScene": "s1",
+            "hookEndsAtSec": 3.529,
+            "hookMustLandBySec": 5,
+            "hookTimingErrors": 0
+          },
+          "evidence": [],
+          "note": "no mechanical proxy is honest here; record a verdict with --review"
+        },
+        {
+          "id": "no-transition-spam",
+          "verdict": "pass",
+          "source": "measured",
+          "measures": {
+            "decorativeTransitions": 1,
+            "budget": 6,
+            "budgetPer30s": 3,
+            "sameTemplateDissolves": 0,
+            "cuts": 16
+          },
+          "evidence": []
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "ledger-explainer",
+      "style": "product-explainer",
+      "language": "en",
+      "targetDurationSec": 35,
+      "planned": true,
+      "acceptedOnAttempt": 2,
+      "shape": {
+        "scenes": 18,
+        "totalDurationSec": 34.668,
+        "targetDurationSec": 35,
+        "generativeClips": 17,
+        "assetsCached": 17,
+        "assetsGenerated": 0
+      },
+      "lint": {
+        "errors": 1,
+        "warnings": 12,
+        "ruleIds": [
+          "rhythm.beat-hit-rate",
+          "text.readable-after-entrance",
+          "transition.same-template-dissolve"
+        ]
+      },
+      "autofixable": 1,
+      "scores": [
+        {
+          "id": "text-legible",
+          "verdict": "pass",
+          "source": "measured",
+          "measures": {
+            "minOnScreenErrors": 0,
+            "simultaneousTextErrors": 0,
+            "contrastChecked": 6,
+            "contrastPassed": 6,
+            "contrastSamples": 5,
+            "contrastRatio": 1
+          },
+          "evidence": [],
+          "note": "contrast sampled at 5 scene midpoint(s) of 18; steady state only, transitions are not audited"
+        },
+        {
+          "id": "no-overflow",
+          "verdict": "pass",
+          "source": "measured",
+          "measures": {
+            "layoutErrors": 0,
+            "layoutWarnings": 0,
+            "layoutSamples": 18,
+            "runtimeErrors": 0
+          },
+          "evidence": []
+        },
+        {
+          "id": "audio-synced",
+          "verdict": "n/a",
+          "source": "measured",
+          "measures": {
+            "voSegments": 0
+          },
+          "evidence": [],
+          "note": "no VO in this storyboard, so there is nothing to sync"
+        },
+        {
+          "id": "cuts-on-beat",
+          "verdict": "pass",
+          "source": "measured",
+          "measures": {
+            "actBoundaryFailures": 0,
+            "looseHighEnergyBeats": 4,
+            "inWindow": 5,
+            "measuredCuts": 14,
+            "excludedCuts": 3,
+            "ratio": 0.357,
+            "meanSignedFrames": -0.57,
+            "toleranceFrames": "-3..+1",
+            "speechBoundMisses": 0,
+            "movableMisses": 9,
+            "quantizeTo": "beat",
+            "beatQuantizeToleranceMs": 100
+          },
+          "evidence": [
+            "rhythm.beat-hit-rate"
+          ]
+        },
+        {
+          "id": "style-consistent",
+          "verdict": "awaiting-human",
+          "source": "unfilled",
+          "measures": {
+            "templateRepeatWarnings": 0,
+            "monotonyWarnings": 0,
+            "statDensityWarnings": 0,
+            "styleProfile": "product-explainer"
+          },
+          "evidence": [],
+          "note": "no mechanical proxy is honest here; record a verdict with --review"
+        },
+        {
+          "id": "hook-lands",
+          "verdict": "awaiting-human",
+          "source": "unfilled",
+          "measures": {
+            "hookScene": "s1",
+            "hookEndsAtSec": 2.301,
+            "hookMustLandBySec": 4,
+            "hookTimingErrors": 0
+          },
+          "evidence": [],
+          "note": "no mechanical proxy is honest here; record a verdict with --review"
+        },
+        {
+          "id": "no-transition-spam",
+          "verdict": "fail",
+          "source": "measured",
+          "measures": {
+            "decorativeTransitions": 3,
+            "budget": 4,
+            "budgetPer30s": 2,
+            "sameTemplateDissolves": 1,
+            "cuts": 15
+          },
+          "evidence": [
+            "transition.same-template-dissolve"
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "open-beta",
+      "style": "hype-trailer",
+      "language": "en",
+      "targetDurationSec": 60,
+      "planned": true,
+      "acceptedOnAttempt": 2,
+      "shape": {
+        "scenes": 32,
+        "totalDurationSec": 60,
+        "targetDurationSec": 60,
+        "generativeClips": 32,
+        "assetsCached": 32,
+        "assetsGenerated": 0
+      },
+      "lint": {
+        "errors": 0,
+        "warnings": 12,
+        "ruleIds": [
+          "rhythm.beat-hit-rate",
+          "text.readable-after-entrance"
+        ]
+      },
+      "autofixable": 0,
+      "scores": [
+        {
+          "id": "text-legible",
+          "verdict": "pass",
+          "source": "measured",
+          "measures": {
+            "minOnScreenErrors": 0,
+            "simultaneousTextErrors": 0,
+            "contrastChecked": 7,
+            "contrastPassed": 7,
+            "contrastSamples": 5,
+            "contrastRatio": 1
+          },
+          "evidence": [],
+          "note": "contrast sampled at 5 scene midpoint(s) of 32; steady state only, transitions are not audited"
+        },
+        {
+          "id": "no-overflow",
+          "verdict": "pass",
+          "source": "measured",
+          "measures": {
+            "layoutErrors": 0,
+            "layoutWarnings": 0,
+            "layoutSamples": 32,
+            "runtimeErrors": 0
+          },
+          "evidence": []
+        },
+        {
+          "id": "audio-synced",
+          "verdict": "pass",
+          "source": "measured",
+          "measures": {
+            "voSegments": 1,
+            "segmentsLocated": 1,
+            "maxPlacementErrorMs": 0,
+            "worstPlacementScene": "s7",
+            "duckedSegments": 1,
+            "worstDuckErrorDb": 0,
+            "worstDuckScene": "s7",
+            "voClipErrors": 0
+          },
+          "evidence": []
+        },
+        {
+          "id": "cuts-on-beat",
+          "verdict": "pass",
+          "source": "measured",
+          "measures": {
+            "actBoundaryFailures": 0,
+            "looseHighEnergyBeats": 4,
+            "inWindow": 10,
+            "measuredCuts": 26,
+            "excludedCuts": 5,
+            "ratio": 0.385,
+            "meanSignedFrames": 1.04,
+            "toleranceFrames": "-3..+1",
+            "speechBoundMisses": 1,
+            "movableMisses": 15,
+            "quantizeTo": "beat",
+            "beatQuantizeToleranceMs": 120
+          },
+          "evidence": [
+            "rhythm.beat-hit-rate"
+          ]
+        },
+        {
+          "id": "style-consistent",
+          "verdict": "awaiting-human",
+          "source": "unfilled",
+          "measures": {
+            "templateRepeatWarnings": 0,
+            "monotonyWarnings": 0,
+            "statDensityWarnings": 0,
+            "styleProfile": "hype-trailer"
+          },
+          "evidence": [],
+          "note": "no mechanical proxy is honest here; record a verdict with --review"
+        },
+        {
+          "id": "hook-lands",
+          "verdict": "awaiting-human",
+          "source": "unfilled",
+          "measures": {
+            "hookScene": "s1",
+            "hookEndsAtSec": 1.9,
+            "hookMustLandBySec": 3,
+            "hookTimingErrors": 0
+          },
+          "evidence": [],
+          "note": "no mechanical proxy is honest here; record a verdict with --review"
+        },
+        {
+          "id": "no-transition-spam",
+          "verdict": "pass",
+          "source": "measured",
+          "measures": {
+            "decorativeTransitions": 1,
+            "budget": 4,
+            "budgetPer30s": 2,
+            "sameTemplateDissolves": 0,
+            "cuts": 31
+          },
+          "evidence": []
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "event-recap",
+      "style": "rapid-trailer",
+      "language": "en",
+      "targetDurationSec": 75,
+      "planned": true,
+      "acceptedOnAttempt": 1,
+      "shape": {
+        "scenes": 42,
+        "totalDurationSec": 75.484,
+        "targetDurationSec": 75,
+        "generativeClips": 45,
+        "assetsCached": 45,
+        "assetsGenerated": 0
+      },
+      "lint": {
+        "errors": 0,
+        "warnings": 12,
+        "ruleIds": [
+          "pacing.hook-timing",
+          "rhythm.beat-hit-rate",
+          "text.readable-after-entrance"
+        ]
+      },
+      "autofixable": 0,
+      "scores": [
+        {
+          "id": "text-legible",
+          "verdict": "pass",
+          "source": "measured",
+          "measures": {
+            "minOnScreenErrors": 0,
+            "simultaneousTextErrors": 0,
+            "contrastChecked": 8,
+            "contrastPassed": 8,
+            "contrastSamples": 5,
+            "contrastRatio": 1
+          },
+          "evidence": [],
+          "note": "contrast sampled at 5 scene midpoint(s) of 42; steady state only, transitions are not audited"
+        },
+        {
+          "id": "no-overflow",
+          "verdict": "pass",
+          "source": "measured",
+          "measures": {
+            "layoutErrors": 0,
+            "layoutWarnings": 0,
+            "layoutSamples": 42,
+            "runtimeErrors": 0
+          },
+          "evidence": []
+        },
+        {
+          "id": "audio-synced",
+          "verdict": "pass",
+          "source": "measured",
+          "measures": {
+            "voSegments": 4,
+            "segmentsLocated": 4,
+            "maxPlacementErrorMs": 0,
+            "worstPlacementScene": "s16",
+            "duckedSegments": 4,
+            "worstDuckErrorDb": 0,
+            "worstDuckScene": "s8",
+            "voClipErrors": 0
+          },
+          "evidence": []
+        },
+        {
+          "id": "cuts-on-beat",
+          "verdict": "pass",
+          "source": "measured",
+          "measures": {
+            "actBoundaryFailures": 0,
+            "looseHighEnergyBeats": 4,
+            "inWindow": 16,
+            "measuredCuts": 36,
+            "excludedCuts": 5,
+            "ratio": 0.444,
+            "meanSignedFrames": -0.39,
+            "toleranceFrames": "-3..+1",
+            "speechBoundMisses": 5,
+            "movableMisses": 15,
+            "quantizeTo": "beat",
+            "beatQuantizeToleranceMs": 90
+          },
+          "evidence": [
+            "rhythm.beat-hit-rate"
+          ]
+        },
+        {
+          "id": "style-consistent",
+          "verdict": "awaiting-human",
+          "source": "unfilled",
+          "measures": {
+            "templateRepeatWarnings": 0,
+            "monotonyWarnings": 0,
+            "statDensityWarnings": 0,
+            "styleProfile": "rapid-trailer"
+          },
+          "evidence": [],
+          "note": "no mechanical proxy is honest here; record a verdict with --review"
+        },
+        {
+          "id": "hook-lands",
+          "verdict": "stale-human",
+          "source": "human",
+          "measures": {
+            "hookScene": "s1",
+            "hookEndsAtSec": 1.521,
+            "hookMustLandBySec": 1.5,
+            "hookTimingErrors": 1,
+            "previousVerdict": "pass",
+            "reviewer": "Andrei"
+          },
+          "evidence": [
+            "pacing.hook-timing"
+          ],
+          "note": "answered \"pass\" about an earlier cut of this case; the edit has changed since, so re-review"
+        },
+        {
+          "id": "no-transition-spam",
+          "verdict": "pass",
+          "source": "measured",
+          "measures": {
+            "decorativeTransitions": 12,
+            "budget": 12,
+            "budgetPer30s": 4,
+            "sameTemplateDissolves": 0,
+            "cuts": 30
+          },
+          "evidence": []
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "annual-report",
+      "style": "corporate-clean",
+      "language": "en",
+      "targetDurationSec": 90,
+      "planned": true,
+      "acceptedOnAttempt": 1,
+      "shape": {
+        "scenes": 38,
+        "totalDurationSec": 91.919,
+        "targetDurationSec": 90,
+        "generativeClips": 40,
+        "assetsCached": 40,
+        "assetsGenerated": 0
+      },
+      "lint": {
+        "errors": 0,
+        "warnings": 9,
+        "ruleIds": [
+          "rhythm.act-boundary-on-grid",
+          "rhythm.beat-hit-rate",
+          "text.readable-after-entrance"
+        ]
+      },
+      "autofixable": 0,
+      "scores": [
+        {
+          "id": "text-legible",
+          "verdict": "pass",
+          "source": "measured",
+          "measures": {
+            "minOnScreenErrors": 0,
+            "simultaneousTextErrors": 0,
+            "contrastChecked": 6,
+            "contrastPassed": 6,
+            "contrastSamples": 5,
+            "contrastRatio": 1
+          },
+          "evidence": [],
+          "note": "contrast sampled at 5 scene midpoint(s) of 38; steady state only, transitions are not audited"
+        },
+        {
+          "id": "no-overflow",
+          "verdict": "pass",
+          "source": "measured",
+          "measures": {
+            "layoutErrors": 0,
+            "layoutWarnings": 0,
+            "layoutSamples": 38,
+            "runtimeErrors": 0
+          },
+          "evidence": []
+        },
+        {
+          "id": "audio-synced",
+          "verdict": "pass",
+          "source": "measured",
+          "measures": {
+            "voSegments": 3,
+            "segmentsLocated": 3,
+            "maxPlacementErrorMs": 0,
+            "worstPlacementScene": "s5",
+            "duckedSegments": 3,
+            "worstDuckErrorDb": 0,
+            "worstDuckScene": "s22",
+            "voClipErrors": 0
+          },
+          "evidence": []
+        },
+        {
+          "id": "cuts-on-beat",
+          "verdict": "fail",
+          "source": "measured",
+          "measures": {
+            "actBoundaryFailures": 1,
+            "looseHighEnergyBeats": 5,
+            "inWindow": 6,
+            "measuredCuts": 31,
+            "excludedCuts": 6,
+            "ratio": 0.194,
+            "meanSignedFrames": -2.87,
+            "toleranceFrames": "-3..+1",
+            "speechBoundMisses": 3,
+            "movableMisses": 22,
+            "quantizeTo": "half-bar",
+            "beatQuantizeToleranceMs": 90
+          },
+          "evidence": [
+            "rhythm.act-boundary-on-grid",
+            "rhythm.beat-hit-rate"
+          ]
+        },
+        {
+          "id": "style-consistent",
+          "verdict": "awaiting-human",
+          "source": "unfilled",
+          "measures": {
+            "templateRepeatWarnings": 0,
+            "monotonyWarnings": 0,
+            "statDensityWarnings": 0,
+            "styleProfile": "corporate-clean"
+          },
+          "evidence": [],
+          "note": "no mechanical proxy is honest here; record a verdict with --review"
+        },
+        {
+          "id": "hook-lands",
+          "verdict": "awaiting-human",
+          "source": "unfilled",
+          "measures": {
+            "hookScene": "s1",
+            "hookEndsAtSec": 2.4,
+            "hookMustLandBySec": 5,
+            "hookTimingErrors": 0
+          },
+          "evidence": [],
+          "note": "no mechanical proxy is honest here; record a verdict with --review"
+        },
+        {
+          "id": "no-transition-spam",
+          "verdict": "pass",
+          "source": "measured",
+          "measures": {
+            "decorativeTransitions": 7,
+            "budget": 12,
+            "budgetPer30s": 3,
+            "sameTemplateDissolves": 0,
+            "cuts": 31
+          },
+          "evidence": []
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "recruiting",
+      "style": "corporate-clean",
+      "language": "en",
+      "targetDurationSec": 105,
+      "planned": true,
+      "acceptedOnAttempt": 2,
+      "shape": {
+        "scenes": 45,
+        "totalDurationSec": 106.453,
+        "targetDurationSec": 105,
+        "generativeClips": 47,
+        "assetsCached": 47,
+        "assetsGenerated": 0
+      },
+      "lint": {
+        "errors": 0,
+        "warnings": 6,
+        "ruleIds": [
+          "text.readable-after-entrance"
+        ]
+      },
+      "autofixable": 0,
+      "scores": [
+        {
+          "id": "text-legible",
+          "verdict": "pass",
+          "source": "measured",
+          "measures": {
+            "minOnScreenErrors": 0,
+            "simultaneousTextErrors": 0,
+            "contrastChecked": 6,
+            "contrastPassed": 6,
+            "contrastSamples": 5,
+            "contrastRatio": 1
+          },
+          "evidence": [],
+          "note": "contrast sampled at 5 scene midpoint(s) of 45; steady state only, transitions are not audited"
+        },
+        {
+          "id": "no-overflow",
+          "verdict": "pass",
+          "source": "measured",
+          "measures": {
+            "layoutErrors": 0,
+            "layoutWarnings": 0,
+            "layoutSamples": 45,
+            "runtimeErrors": 0
+          },
+          "evidence": []
+        },
+        {
+          "id": "audio-synced",
+          "verdict": "pass",
+          "source": "measured",
+          "measures": {
+            "voSegments": 3,
+            "segmentsLocated": 3,
+            "maxPlacementErrorMs": 0,
+            "worstPlacementScene": "s30",
+            "duckedSegments": 0,
+            "worstDuckErrorDb": null,
+            "worstDuckScene": null,
+            "voClipErrors": 0
+          },
+          "evidence": [],
+          "note": "no music bed: ducking is not applicable, placement is"
+        },
+        {
+          "id": "cuts-on-beat",
+          "verdict": "n/a",
+          "source": "measured",
+          "measures": {
+            "hasMusicBed": false
+          },
+          "evidence": [],
+          "note": "musicBedId is null, so there is no grid to land on — a third outcome, not a pass"
+        },
+        {
+          "id": "style-consistent",
+          "verdict": "awaiting-human",
+          "source": "unfilled",
+          "measures": {
+            "templateRepeatWarnings": 0,
+            "monotonyWarnings": 0,
+            "statDensityWarnings": 0,
+            "styleProfile": "corporate-clean"
+          },
+          "evidence": [],
+          "note": "no mechanical proxy is honest here; record a verdict with --review"
+        },
+        {
+          "id": "hook-lands",
+          "verdict": "awaiting-human",
+          "source": "unfilled",
+          "measures": {
+            "hookScene": "s1",
+            "hookEndsAtSec": 2.4,
+            "hookMustLandBySec": 5,
+            "hookTimingErrors": 0
+          },
+          "evidence": [],
+          "note": "no mechanical proxy is honest here; record a verdict with --review"
+        },
+        {
+          "id": "no-transition-spam",
+          "verdict": "pass",
+          "source": "measured",
+          "measures": {
+            "decorativeTransitions": 10,
+            "budget": 12,
+            "budgetPer30s": 3,
+            "sameTemplateDissolves": 0,
+            "cuts": 35
+          },
+          "evidence": []
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "partnership-announcement",
+      "style": "hype-trailer",
+      "language": "en",
+      "targetDurationSec": 120,
+      "planned": true,
+      "acceptedOnAttempt": 2,
+      "shape": {
+        "scenes": 67,
+        "totalDurationSec": 119.993,
+        "targetDurationSec": 120,
+        "generativeClips": 68,
+        "assetsCached": 68,
+        "assetsGenerated": 0
+      },
+      "lint": {
+        "errors": 0,
+        "warnings": 17,
+        "ruleIds": [
+          "rhythm.beat-hit-rate",
+          "text.readable-after-entrance"
+        ]
+      },
+      "autofixable": 0,
+      "scores": [
+        {
+          "id": "text-legible",
+          "verdict": "pass",
+          "source": "measured",
+          "measures": {
+            "minOnScreenErrors": 0,
+            "simultaneousTextErrors": 0,
+            "contrastChecked": 6,
+            "contrastPassed": 6,
+            "contrastSamples": 5,
+            "contrastRatio": 1
+          },
+          "evidence": [],
+          "note": "contrast sampled at 5 scene midpoint(s) of 67; steady state only, transitions are not audited"
+        },
+        {
+          "id": "no-overflow",
+          "verdict": "pass",
+          "source": "measured",
+          "measures": {
+            "layoutErrors": 0,
+            "layoutWarnings": 0,
+            "layoutSamples": 67,
+            "runtimeErrors": 0
+          },
+          "evidence": []
+        },
+        {
+          "id": "audio-synced",
+          "verdict": "pass",
+          "source": "measured",
+          "measures": {
+            "voSegments": 2,
+            "segmentsLocated": 2,
+            "maxPlacementErrorMs": 0,
+            "worstPlacementScene": "s5",
+            "duckedSegments": 2,
+            "worstDuckErrorDb": 0,
+            "worstDuckScene": "s5",
+            "voClipErrors": 0
+          },
+          "evidence": []
+        },
+        {
+          "id": "cuts-on-beat",
+          "verdict": "pass",
+          "source": "measured",
+          "measures": {
+            "actBoundaryFailures": 0,
+            "looseHighEnergyBeats": 6,
+            "inWindow": 22,
+            "measuredCuts": 59,
+            "excludedCuts": 7,
+            "ratio": 0.373,
+            "meanSignedFrames": -0.66,
+            "toleranceFrames": "-3..+1",
+            "speechBoundMisses": 3,
+            "movableMisses": 34,
+            "quantizeTo": "beat",
+            "beatQuantizeToleranceMs": 120
+          },
+          "evidence": [
+            "rhythm.beat-hit-rate"
+          ]
+        },
+        {
+          "id": "style-consistent",
+          "verdict": "awaiting-human",
+          "source": "unfilled",
+          "measures": {
+            "templateRepeatWarnings": 0,
+            "monotonyWarnings": 0,
+            "statDensityWarnings": 0,
+            "styleProfile": "hype-trailer"
+          },
+          "evidence": [],
+          "note": "no mechanical proxy is honest here; record a verdict with --review"
+        },
+        {
+          "id": "hook-lands",
+          "verdict": "awaiting-human",
+          "source": "unfilled",
+          "measures": {
+            "hookScene": "s1",
+            "hookEndsAtSec": 1.9,
+            "hookMustLandBySec": 3,
+            "hookTimingErrors": 0
+          },
+          "evidence": [],
+          "note": "no mechanical proxy is honest here; record a verdict with --review"
+        },
+        {
+          "id": "no-transition-spam",
+          "verdict": "pass",
+          "source": "measured",
+          "measures": {
+            "decorativeTransitions": 2,
+            "budget": 8,
+            "budgetPer30s": 2,
+            "sameTemplateDissolves": 0,
+            "cuts": 65
+          },
+          "evidence": []
+        }
+      ],
+      "problems": []
+    }
+  ],
+  "totals": {
+    "cases": 10,
+    "planned": 10,
+    "verdicts": {
+      "pass": 42,
+      "fail": 2,
+      "n/a": 6,
+      "not-measured": 0,
+      "awaiting-human": 15,
+      "stale-human": 5
+    },
+    "casesFullyMeasuredClean": 8,
+    "humanSlotsTotal": 20,
+    "humanSlotsFilled": 0,
+    "humanSlotsStale": 5
+  },
+  "baseline": {
+    "approvedAt": "2026-08-28T13:56:14.296Z",
+    "approvedBy": "root@vm",
+    "approvedWith": "npm run eval-run -- --approve-baseline",
+    "hyperframes": "hyperframes@0.7.70",
+    "node": "v22.22.2",
+    "platform": "linux"
+  }
+}

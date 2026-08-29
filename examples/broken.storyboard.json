@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "meta": {
+    "title": "Deliberately broken storyboard",
+    "targetDurationSec": 30,
+    "language": "en",
+    "aspect": "16:9",
+    "styleProfile": "rapid-trailer",
+    "musicBedId": "bed-hype-01"
+  },
+  "scenes": [
+    {
+      "id": "s1", "intent": "context", "weight": "short", "emphasis": "medium", "vo": null,
+      "note": "structure.hook-first: the first scene is not a hook",
+      "template": "title-card",
+      "slots": { "title": "Some title or other" },
+      "generate": []
+    },
+    {
+      "id": "s2", "intent": "claim", "weight": "short", "emphasis": "medium", "vo": null,
+      "note": "copy.caption-length + text.min-on-screen: far too many words for a short shot",
+      "template": "broll-caption",
+      "slots": { "caption": "A caption far too long to be read within a single trailer shot", "captionPosition": "center" },
+      "generate": [{ "kind": "footage", "prompt": "a screen", "options": { "requestedDurationSec": 3, "motion": "slow", "aspect": "16:9" }, "assetId": null, "jobId": null }]
+    },
+    {
+      "id": "s3", "intent": "proof", "weight": "short", "emphasis": "medium",
+      "vo": "This is a very long piece of voice-over that cannot possibly fit inside a single two second b-roll shot, because it has far too many words to be spoken that quickly by anyone at all.",
+      "note": "copy.vo-word-rate: VO well over the template ceiling",
+      "template": "broll-caption",
+      "slots": { "caption": "Short", "captionPosition": "center" },
+      "generate": [{ "kind": "footage", "prompt": "another screen", "options": { "requestedDurationSec": 3, "motion": "slow", "aspect": "16:9" }, "assetId": null, "jobId": null }]
+    },
+    {
+      "id": "s4", "intent": "proof", "weight": "short", "emphasis": "medium", "vo": null,
+      "note": "structure.template-repeat: four broll-caption scenes in a row",
+      "template": "broll-caption",
+      "slots": { "caption": "Three", "captionPosition": "center" },
+      "generate": [{ "kind": "footage", "prompt": "yet another screen", "options": { "requestedDurationSec": 3, "motion": "slow", "aspect": "16:9" }, "assetId": null, "jobId": null }]
+    },
+    {
+      "id": "s5", "intent": "proof", "weight": "short", "emphasis": "medium", "vo": null,
+      "template": "broll-caption",
+      "slots": { "caption": "Four", "captionPosition": "center" },
+      "generate": [{ "kind": "footage", "prompt": "and one more screen", "options": { "requestedDurationSec": 3, "motion": "slow", "aspect": "16:9" }, "assetId": null, "jobId": null }]
+    },
+    {
+      "id": "s6", "intent": "claim", "weight": "short", "emphasis": "medium", "vo": null,
+      "note": "structure.has-cta: the last scene is not outro-cta",
+      "template": "broll-caption",
+      "slots": { "caption": "Five", "captionPosition": "center" },
+      "generate": [{ "kind": "footage", "prompt": "the last screen", "options": { "requestedDurationSec": 3, "motion": "slow", "aspect": "16:9" }, "assetId": null, "jobId": null }]
+    }
+  ]
+}

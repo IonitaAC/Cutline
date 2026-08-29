@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "meta": {
+    "title": "Humans.ai — platform overview",
+    "targetDurationSec": 35,
+    "language": "en",
+    "aspect": "16:9",
+    "styleProfile": "corporate-clean",
+    "musicBedId": null
+  },
+  "scenes": [
+    {
+      "id": "s1", "intent": "hook", "weight": "short", "emphasis": "high", "vo": null,
+      "note": "No music bed on this one, so the open carries no cut on a downbeat.",
+      "template": "title-card",
+      "slots": { "kicker": "HUMANS.AI", "title": "Identity, owned by people" },
+      "generate": []
+    },
+    {
+      "id": "s2", "intent": "context", "weight": "medium", "emphasis": "medium",
+      "vo": "We build the infrastructure that ties a digital avatar to the real person behind it.",
+      "template": "talking-head",
+      "slots": { "lowerThirdName": "Andrei Ioniță", "lowerThirdRole": "Product Lead", "showCaptions": true },
+      "generate": [
+        {
+          "kind": "avatar",
+          "script": "We build the infrastructure that ties a digital avatar to the real person behind it.",
+          "options": { "voiceId": "default", "language": "en", "tone": "professional" },
+          "assetId": null, "jobId": null
+        }
+      ]
+    },
+    {
+      "id": "s3", "intent": "claim", "weight": "medium", "emphasis": "medium", "vo": null,
+      "template": "broll-caption",
+      "slots": { "caption": "One avatar, licensed for many campaigns", "captionPosition": "lower-third" },
+      "generate": [
+        {
+          "kind": "footage",
+          "prompt": "Wide shot of a modern workspace where screens display a digital profile, very slow dolly move to the right, cool light, dark background",
+          "options": { "requestedDurationSec": 6, "motion": "slow", "aspect": "16:9" },
+          "assetId": null, "jobId": null
+        }
+      ]
+    },
+    {
+      "id": "s4", "intent": "emphasis", "weight": "short", "emphasis": "high", "vo": null,
+      "template": "stat-punch",
+      "slots": { "headline": "3.2M", "support": "avatars" },
+      "generate": []
+    },
+    {
+      "id": "s5", "intent": "proof", "weight": "medium", "emphasis": "medium", "vo": null,
+      "template": "broll-caption",
+      "slots": { "caption": "Every playback is written to the ledger", "captionPosition": "lower-third" },
+      "generate": [
+        {
+          "kind": "footage",
+          "prompt": "Close-up of a transaction ledger scrolling on a matte display, cold blue light from the left, shallow depth of field, dark room",
+          "options": { "requestedDurationSec": 6, "motion": "slow", "aspect": "16:9" },
+          "assetId": null, "jobId": null
+        }
+      ]
+    },
+    {
+      "id": "s6", "intent": "proof", "weight": "long", "emphasis": "medium",
+      "vo": "Rights stay with the person who licensed their likeness, and every use is recorded.",
+      "template": "split-focus",
+      "slots": { "caption": "The licence stays with the person", "layout": "60-40", "avatarSide": "left" },
+      "generate": [
+        {
+          "kind": "avatar",
+          "script": "Rights stay with the person who licensed their likeness, and every use is recorded.",
+          "options": { "voiceId": "default", "language": "en", "tone": "warm" },
+          "assetId": null, "jobId": null
+        },
+        {
+          "kind": "footage",
+          "prompt": "Admin interface listing active licences with a revoke control, slow vertical scroll, neutral studio light, high contrast panels",
+          "options": { "requestedDurationSec": 5, "motion": "slow", "aspect": "16:9" },
+          "assetId": null, "jobId": null
+        }
+      ]
+    },
+    {
+      "id": "s7", "intent": "claim", "weight": "medium", "emphasis": "low", "vo": null,
+      "template": "broll-caption",
+      "slots": { "caption": "Twelve languages from a single source", "captionPosition": "lower-third" },
+      "generate": [
+        {
+          "kind": "footage",
+          "prompt": "Audio waveform morphing from one language into another over a stylised map, slow animation, dark background, cool accent colour",
+          "options": { "requestedDurationSec": 6, "motion": "slow", "aspect": "16:9" },
+          "assetId": null, "jobId": null
+        }
+      ]
+    },
+    {
+      "id": "s8", "intent": "cta", "weight": "medium", "emphasis": "medium", "vo": null,
+      "template": "outro-cta",
+      "slots": { "tagline": "Infrastructure for digital identity", "cta": "humans.ai" },
+      "generate": []
+    }
+  ]
+}

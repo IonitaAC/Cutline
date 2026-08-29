@@ -1,0 +1,149 @@
+{
+  "manifestVersion": 1,
+  "caseId": "open-beta",
+  "approvedAt": "2026-08-28T10:25:03.185Z",
+  "approvedBy": "ionit@IonitaPC",
+  "approvedWith": "scripts/golden.ts --approve",
+  "source": {
+    "runId": "golden-open-beta",
+    "version": 1,
+    "prompt": "Short launch teaser for the open beta: build a digital avatar in minutes and keep the rights to everything you generate.",
+    "styleProfile": "hype-trailer",
+    "language": "en",
+    "targetDurationSec": 60,
+    "musicBedId": "bed-hype-01",
+    "totalDurationSec": 60,
+    "sceneCount": 32,
+    "storyboardSha256": "dbfdae3e886a0c31a8686015173a0d8317383723bfe30129439b3dbd58192078",
+    "compositionSha256": "d71212547bac36e85b86c0578cc0c6b07bdf816c6137e3002791ca8a0370a612"
+  },
+  "environment": {
+    "rendering": {
+      "platform": "win32",
+      "arch": "x64",
+      "chrome": "152.0.7928.2",
+      "hyperframes": "0.7.70",
+      "container": "none",
+      "adapters": "mock"
+    },
+    "measurement": {
+      "ffmpeg": "8.1.2-full_build-www.gyan.dev"
+    },
+    "informational": {
+      "node": "v24.15.0",
+      "hostname": "IonitaPC",
+      "dockerAvailable": true
+    }
+  },
+  "thresholds": {
+    "minSsim": 0.999,
+    "maxPeakDeviation": 24,
+    "maxMeanDeviation": 0.02,
+    "maxChangedPixelRatio": 0.0005,
+    "noiseFloor": 3
+  },
+  "frames": [
+    {
+      "index": 0,
+      "timeSec": 1.225,
+      "file": "frames/frame-00-at-1.225s.png",
+      "sha256": "7b2513e4a390d2196d0fa1120c88fa7d3a2b26b7c6d858eb308d9bcf9afb5aff",
+      "scene": {
+        "id": "s1",
+        "template": "title-card",
+        "startSec": 0,
+        "durationSec": 1.9,
+        "offsetSec": 1.225,
+        "windowSec": [
+          0.95,
+          1.5
+        ]
+      }
+    },
+    {
+      "index": 1,
+      "timeSec": 13.93,
+      "file": "frames/frame-01-at-13.93s.png",
+      "sha256": "7aeb1b0b730dd25faa2897676545abbd950503fa2864cad7f7bb3acb41326314",
+      "scene": {
+        "id": "s7",
+        "template": "split-focus",
+        "startSec": 9.408,
+        "durationSec": 8.495,
+        "offsetSec": 4.522,
+        "windowSec": [
+          10.358,
+          17.503
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "timeSec": 24.582,
+      "file": "frames/frame-02-at-24.582s.png",
+      "sha256": "d517b982b860ad1ac0aabdff6e377586f76a97f0d659c5d3911e0be8d866c52c",
+      "scene": {
+        "id": "s11",
+        "template": "stat-punch",
+        "startSec": 23.507,
+        "durationSec": 1.6,
+        "offsetSec": 1.075,
+        "windowSec": [
+          24.457,
+          24.707
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "timeSec": 35.887,
+      "file": "frames/frame-03-at-35.887s.png",
+      "sha256": "c54b0ff5dba4e40609d6116f433477730fb94f8ea056efb08b56f452d76248c2",
+      "scene": {
+        "id": "s18",
+        "template": "title-card",
+        "startSec": 34.549,
+        "durationSec": 2.125,
+        "offsetSec": 1.338,
+        "windowSec": [
+          35.499,
+          36.274
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "timeSec": 48.427,
+      "file": "frames/frame-04-at-48.427s.png",
+      "sha256": "b55a209e1f76582ec228adb718f2e5d8a237ee17188a874dee54d0714bc6bfec",
+      "scene": {
+        "id": "s26",
+        "template": "broll-caption",
+        "startSec": 47.419,
+        "durationSec": 1.466,
+        "offsetSec": 1.008,
+        "windowSec": [
+          48.369,
+          48.485
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "timeSec": 58.976,
+      "file": "frames/frame-05-at-58.976s.png",
+      "sha256": "7306f717efc36ca78feeb8bd4d5e362df670e5ae08c0f036616c770b76ec0257",
+      "scene": {
+        "id": "s32",
+        "template": "outro-cta",
+        "startSec": 57.401,
+        "durationSec": 2.599,
+        "offsetSec": 1.575,
+        "windowSec": [
+          58.351,
+          59.6
+        ]
+      }
+    }
+  ]
+}

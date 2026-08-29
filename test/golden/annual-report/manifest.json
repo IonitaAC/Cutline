@@ -1,0 +1,149 @@
+{
+  "manifestVersion": 1,
+  "caseId": "annual-report",
+  "approvedAt": "2026-08-28T10:25:22.980Z",
+  "approvedBy": "ionit@IonitaPC",
+  "approvedWith": "scripts/golden.ts --approve",
+  "source": {
+    "runId": "golden-annual-report",
+    "version": 1,
+    "prompt": "Year in review for the community. Licensed avatars grew fourfold across the platform. An independent audit of the ledger published its findings in full. We opened in four new markets, and next year the programme goes self-serve.",
+    "styleProfile": "corporate-clean",
+    "language": "en",
+    "targetDurationSec": 90,
+    "musicBedId": "bed-calm-01",
+    "totalDurationSec": 91.919,
+    "sceneCount": 38,
+    "storyboardSha256": "e88e388255a980e420e5da7238c6ff74f22dd5986ffe7e607bd25f770e89f608",
+    "compositionSha256": "0ce8c21c62ff6a608cb954f49ad4cc8d113dd1004ab0b12e29f0611fe2d495fd"
+  },
+  "environment": {
+    "rendering": {
+      "platform": "win32",
+      "arch": "x64",
+      "chrome": "152.0.7928.2",
+      "hyperframes": "0.7.70",
+      "container": "none",
+      "adapters": "mock"
+    },
+    "measurement": {
+      "ffmpeg": "8.1.2-full_build-www.gyan.dev"
+    },
+    "informational": {
+      "node": "v24.15.0",
+      "hostname": "IonitaPC",
+      "dockerAvailable": true
+    }
+  },
+  "thresholds": {
+    "minSsim": 0.999,
+    "maxPeakDeviation": 24,
+    "maxMeanDeviation": 0.02,
+    "maxChangedPixelRatio": 0.0005,
+    "noiseFloor": 3
+  },
+  "frames": [
+    {
+      "index": 0,
+      "timeSec": 1.475,
+      "file": "frames/frame-00-at-1.475s.png",
+      "sha256": "f4f6cb5fbf40df933222725ea232921fc099bf11934572cad134cdf43013c12b",
+      "scene": {
+        "id": "s1",
+        "template": "title-card",
+        "startSec": 0,
+        "durationSec": 2.4,
+        "offsetSec": 1.475,
+        "windowSec": [
+          0.95,
+          2
+        ]
+      }
+    },
+    {
+      "index": 1,
+      "timeSec": 23.365,
+      "file": "frames/frame-01-at-23.365s.png",
+      "sha256": "d1e6862e2814640d5c29572dfc110bbb579c92b99d27ffc485ca997087ca0428",
+      "scene": {
+        "id": "s8",
+        "template": "broll-caption",
+        "startSec": 22.065,
+        "durationSec": 2.05,
+        "offsetSec": 1.3,
+        "windowSec": [
+          23.015,
+          23.715
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "timeSec": 45.572,
+      "file": "frames/frame-02-at-45.572s.png",
+      "sha256": "5030674b831fa9a474fc0be66845b73c6c67e53b33ebdb28aeb0ff0c5074c4b9",
+      "scene": {
+        "id": "s16",
+        "template": "stat-punch",
+        "startSec": 43.922,
+        "durationSec": 2.75,
+        "offsetSec": 1.65,
+        "windowSec": [
+          44.872,
+          46.272
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "timeSec": 64.44,
+      "file": "frames/frame-03-at-64.44s.png",
+      "sha256": "1b7dbcce9a391075daae552fe84c9b21fbb91e84ad3ce5e2042d1fa2bc66d0b5",
+      "scene": {
+        "id": "s23",
+        "template": "broll-caption",
+        "startSec": 63.415,
+        "durationSec": 1.5,
+        "offsetSec": 1.025,
+        "windowSec": [
+          64.365,
+          64.515
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "timeSec": 77.54,
+      "file": "frames/frame-04-at-77.54s.png",
+      "sha256": "98b370dc2c7d8039763a716f8299b904430cd35446e128fe929ad700a79bd17c",
+      "scene": {
+        "id": "s31",
+        "template": "broll-caption",
+        "startSec": 76.515,
+        "durationSec": 1.5,
+        "offsetSec": 1.025,
+        "windowSec": [
+          77.465,
+          77.615
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "timeSec": 90.742,
+      "file": "frames/frame-05-at-90.742s.png",
+      "sha256": "4fddec493c58f8282c80083c3f1547f9ffa7bfcc76b3f4500ada7e04375f7450",
+      "scene": {
+        "id": "s38",
+        "template": "outro-cta",
+        "startSec": 89.015,
+        "durationSec": 2.904,
+        "offsetSec": 1.727,
+        "windowSec": [
+          89.965,
+          91.519
+        ]
+      }
+    }
+  ]
+}

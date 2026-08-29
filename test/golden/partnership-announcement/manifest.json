@@ -1,0 +1,149 @@
+{
+  "manifestVersion": 1,
+  "caseId": "partnership-announcement",
+  "approvedAt": "2026-08-28T10:25:45.076Z",
+  "approvedBy": "ionit@IonitaPC",
+  "approvedWith": "scripts/golden.ts --approve",
+  "source": {
+    "runId": "golden-partnership-announcement",
+    "version": 1,
+    "prompt": "Partnership announcement with a global advertising agency. One licensed avatar now carries a campaign across eleven languages. Production that took six weeks lands in five days. The talent is paid per use, automatically. Every placement stays auditable from the first frame to the invoice.",
+    "styleProfile": "hype-trailer",
+    "language": "en",
+    "targetDurationSec": 120,
+    "musicBedId": "bed-hype-01",
+    "totalDurationSec": 120.006,
+    "sceneCount": 67,
+    "storyboardSha256": "7a241b5a981f0549d7b0d4a72cac3631e05168103ce1187f3c9a788cd3843109",
+    "compositionSha256": "bf69585cc52d38d39dfb6012451576ba56f3e1a99e2c17a230905ba02d170828"
+  },
+  "environment": {
+    "rendering": {
+      "platform": "win32",
+      "arch": "x64",
+      "chrome": "152.0.7928.2",
+      "hyperframes": "0.7.70",
+      "container": "none",
+      "adapters": "mock"
+    },
+    "measurement": {
+      "ffmpeg": "8.1.2-full_build-www.gyan.dev"
+    },
+    "informational": {
+      "node": "v24.15.0",
+      "hostname": "IonitaPC",
+      "dockerAvailable": true
+    }
+  },
+  "thresholds": {
+    "minSsim": 0.999,
+    "maxPeakDeviation": 24,
+    "maxMeanDeviation": 0.02,
+    "maxChangedPixelRatio": 0.0005,
+    "noiseFloor": 3
+  },
+  "frames": [
+    {
+      "index": 0,
+      "timeSec": 1.225,
+      "file": "frames/frame-00-at-1.225s.png",
+      "sha256": "9df8077408a7f8c854f1188aac5551677e80ca6148a9cb797aea363b03b61066",
+      "scene": {
+        "id": "s1",
+        "template": "title-card",
+        "startSec": 0,
+        "durationSec": 1.9,
+        "offsetSec": 1.225,
+        "windowSec": [
+          0.95,
+          1.5
+        ]
+      }
+    },
+    {
+      "index": 1,
+      "timeSec": 20.44,
+      "file": "frames/frame-01-at-20.44s.png",
+      "sha256": "85524092f717a0ae629ff53a33b04c0107487e40fe96a03f8183dbd686cf87c0",
+      "scene": {
+        "id": "s8",
+        "template": "stat-punch",
+        "startSec": 19.215,
+        "durationSec": 1.9,
+        "offsetSec": 1.225,
+        "windowSec": [
+          20.165,
+          20.715
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "timeSec": 41.674,
+      "file": "frames/frame-02-at-41.674s.png",
+      "sha256": "40e985aeddc86ce07d19b25e4bf517da75f44481a30c5f0cfb5125c5769bab10",
+      "scene": {
+        "id": "s19",
+        "template": "split-focus",
+        "startSec": 38.012,
+        "durationSec": 6.774,
+        "offsetSec": 3.662,
+        "windowSec": [
+          38.962,
+          44.386
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "timeSec": 64.341,
+      "file": "frames/frame-03-at-64.341s.png",
+      "sha256": "a404e2c26842c049db6c9d9a5ed9552da0373ad24baa5af6a379f8664a6d2375",
+      "scene": {
+        "id": "s32",
+        "template": "stat-punch",
+        "startSec": 63.266,
+        "durationSec": 1.6,
+        "offsetSec": 1.075,
+        "windowSec": [
+          64.216,
+          64.466
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "timeSec": 92.021,
+      "file": "frames/frame-04-at-92.021s.png",
+      "sha256": "813f82b56b852fcbe5e250f5e1cbeec7c04b5513f97dd448ad9bfcaa44618570",
+      "scene": {
+        "id": "s51",
+        "template": "stat-punch",
+        "startSec": 90.946,
+        "durationSec": 1.6,
+        "offsetSec": 1.075,
+        "windowSec": [
+          91.896,
+          92.146
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "timeSec": 117.561,
+      "file": "frames/frame-05-at-117.561s.png",
+      "sha256": "330dada528238f69967fb437b54f1e16e7b1cf2f70d7d62adffeb4faa6431c0f",
+      "scene": {
+        "id": "s67",
+        "template": "outro-cta",
+        "startSec": 114.566,
+        "durationSec": 5.44,
+        "offsetSec": 2.995,
+        "windowSec": [
+          115.516,
+          119.606
+        ]
+      }
+    }
+  ]
+}

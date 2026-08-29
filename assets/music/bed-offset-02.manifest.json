@@ -1,0 +1,36 @@
+{
+  "id": "bed-offset-02",
+  "path": "assets/music/bed-offset-02.wav",
+  "durationSec": 60,
+  "bpm": 96,
+  "downbeatOffsetMs": 175,
+  "timeSignature": 4,
+  "sections": [
+    {
+      "name": "intro",
+      "start": 0,
+      "energy": 0.2
+    },
+    {
+      "name": "body",
+      "start": 12.175,
+      "energy": 0.5
+    },
+    {
+      "name": "lift",
+      "start": 36.175,
+      "energy": 0.7
+    },
+    {
+      "name": "outro",
+      "start": 52.175,
+      "energy": 0.3
+    }
+  ],
+  "hits": [
+    12.175,
+    36.175
+  ],
+  "endBehavior": "fade",
+  "license": "Synthesised by scripts/make-music.mjs. No rights reserved. Replace with a licensed bed for anything shipped."
+}

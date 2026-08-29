@@ -1,0 +1,72 @@
+/* broll-caption — the workhorse. Most of the runtime. */
+
+.clip--broll-caption .bc {
+  position: absolute;
+  inset: 0;
+}
+
+.clip--broll-caption .bc__bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: var(--track-background);
+  transform-origin: center center;
+}
+
+.clip--broll-caption .bc__scrim {
+  position: absolute;
+  inset: 0;
+  background: var(--hf-scrim);
+  z-index: var(--track-overlay);
+}
+
+.clip--broll-caption .bc__caption {
+  position: absolute;
+  z-index: var(--track-text);
+  line-height: 1.24;
+  max-width: 62%;
+  text-wrap: balance;
+}
+
+/*
+ * Centred horizontally, at every anchor. Workbook item 2.
+ *
+ * "The text glitches and doesn't appear centered in the screen and appears in
+ * the left side of the screen. The text must be centered all times."
+ *
+ * This anchor is the default for 16:9 and 9:16 and `broll-caption` carries most
+ * of a piece's runtime, so a 62%-wide box pinned at `left: var(--safe-x)` was
+ * what most captions in most renders actually looked like.
+ *
+ * The anchor still means what it says — lower third is still the lower third —
+ * but the box is now centred in the frame and the text centred inside the box.
+ * `left`/`right` symmetric with `margin: 0 auto` rather than the
+ * `left: 50%; translateX(-50%)` used by `--center`, because that pairing writes
+ * `transform`, and `transform` is what the transition tweens animate. A caption
+ * that sets its own would fight `push-left` on the way in.
+ */
+.clip--broll-caption .bc__caption--lower-third {
+  left: var(--safe-x);
+  right: var(--safe-x);
+  bottom: calc(var(--safe-y) + 24px);
+  margin: 0 auto;
+  text-align: center;
+}
+
+.clip--broll-caption .bc__caption--top-left {
+  left: var(--safe-x);
+  right: var(--safe-x);
+  top: var(--safe-y);
+  margin: 0 auto;
+  text-align: center;
+}
+
+.clip--broll-caption .bc__caption--center {
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  max-width: 70%;
+}

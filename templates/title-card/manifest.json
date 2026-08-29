@@ -1,0 +1,67 @@
+{
+  "id": "title-card",
+  "durationPolicy": "fixed_range",
+  "durationRange": {
+    "min": 0.8,
+    "max": 5
+  },
+  "requires": [],
+  "optional": [
+    {
+      "kind": "footage",
+      "count": 1
+    }
+  ],
+  "textSlots": {
+    "kicker": {
+      "maxChars": 40,
+      "maxLines": 1,
+      "autoFit": true,
+      "minFontPx": 16,
+      "scaleKey": "kicker",
+      "widthPct": 0.6,
+      "nowrap": true,
+      "uppercase": true
+    },
+    "title": {
+      "maxChars": 60,
+      "maxLines": 2,
+      "autoFit": true,
+      "minFontPx": 44,
+      "scaleKey": "title",
+      "widthPct": 0.72
+    },
+    "subtitle": {
+      "maxChars": 90,
+      "maxLines": 2,
+      "autoFit": true,
+      "minFontPx": 24,
+      "scaleKey": "subtitle",
+      "widthPct": 0.6
+    }
+  },
+  "allowedTransitionsIn": [
+    "cut",
+    "fade",
+    "blur-cross",
+    "zoom-through",
+    "flash-white"
+  ],
+  "layouts": {
+    "16:9": {
+      "captionAnchor": "center"
+    },
+    "9:16": {
+      "safeBox": {
+        "x": 60,
+        "y": 160
+      },
+      "captionAnchor": "center"
+    }
+  },
+  "tracks": {
+    "background": 0,
+    "overlay": 1,
+    "text": 2
+  }
+}

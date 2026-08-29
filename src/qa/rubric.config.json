@@ -1,0 +1,43 @@
+{
+  "$comment": [
+    "Thresholds for the §13 rubric. A rule says WHAT is wrong; a profile says HOW MUCH is too much.",
+    "These are the 'how much' numbers for the five mechanically measurable criteria, kept out of",
+    "src/qa/rubric.ts for the same reason src/lint/rules.ts keeps its numbers in styles/*.json.",
+    "",
+    "Where these numbers came from — none of them was picked by running the eval and choosing a",
+    "value that made it green:",
+    "  voPlacementToleranceMs  one frame at 30 fps is 33.3 ms, rounded up. Far stricter than the",
+    "                          perceptual lip-sync window (ITU-R BT.1359 allows ~45 ms lead), which",
+    "                          is the point: this measures arithmetic, not perception.",
+    "  duckDepthToleranceDb    the band scripts/verify-audio.ts already prints 'ok' inside.",
+    "  overflowTolerancePx     hyperframes inspect's own default, passed explicitly so the report",
+    "                          records it rather than inheriting it silently.",
+    "  contrast / overflow / min-on-screen counts are 0 because all three are error-severity",
+    "                          findings: one is already too many.",
+    "",
+    "byStyle overrides merge over default, keyed by style profile id. Empty on purpose: no",
+    "criterion has yet been shown to need a different number per profile. If one does, the honest",
+    "long-term home is a `qa` block in styles/*.json next to `lint`, so an editor tunes taste in",
+    "one file. That move needs src/schema/style.ts and all four profiles edited together and is",
+    "flagged rather than done here."
+  ],
+  "version": 1,
+  "default": {
+    "textLegible": {
+      "maxMinOnScreenErrors": 0,
+      "minContrastPassRatio": 1.0
+    },
+    "noOverflow": {
+      "maxLayoutIssues": 0,
+      "overflowTolerancePx": 2
+    },
+    "audioSynced": {
+      "voPlacementToleranceMs": 40,
+      "duckDepthToleranceDb": 2.5
+    },
+    "noTransitionSpam": {
+      "overBudgetAllowance": 0
+    }
+  },
+  "byStyle": {}
+}

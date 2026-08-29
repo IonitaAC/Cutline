@@ -1,0 +1,1494 @@
+{
+  "schemaVersion": 1,
+  "providerId": "fixture-kenburns",
+  "version": "kb1+voice1",
+  "note": "Baked by tools/local-gen/. Footage: FLUX.1-schnell GGUF stills given motion by an ffmpeg pan/zoom. Speech: see per-entry producedBy.",
+  "entries": [
+    {
+      "file": "footage-slow-05f31ffbb330.mp4",
+      "kind": "footage",
+      "durationSec": 6.0,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "05f31ffbb330966b07748c366eea4bd8",
+      "producedBy": "flux.1-schnell-gguf-Q4_K_S+shuttle-3-encoders+ffmpeg zoompan",
+      "licence": "Apache-2.0",
+      "nonCommercial": false,
+      "source": "Cadru larg dintr-un spațiu de lucru modern cu ecrane care arată lansarea, mișcare foarte lentă de dolly, contrast ridicat, fundal neutru"
+    },
+    {
+      "file": "footage-slow-0e73a3b0d55f.mp4",
+      "kind": "footage",
+      "durationSec": 6.0,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "0e73a3b0d55f7b22d2aa6d14a4a85f4e",
+      "producedBy": "flux.1-schnell-gguf-Q4_K_S+shuttle-3-encoders+ffmpeg zoompan",
+      "licence": "Apache-2.0",
+      "nonCommercial": false,
+      "source": "Macro shot of a glass surface where digital appears, fine light particles, camera moving in very slowly, dark frame, cold light"
+    },
+    {
+      "file": "footage-static-1417fc13802c.mp4",
+      "kind": "footage",
+      "durationSec": 6.0,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "static",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "1417fc13802c8a3c52ca1f81e3f77e86",
+      "producedBy": "flux.1-schnell-gguf-Q4_K_S+shuttle-3-encoders+ffmpeg zoompan",
+      "licence": "Apache-2.0",
+      "nonCommercial": false,
+      "source": "Plan detaliat pe un ecran care afișează licențiate, lumină rece de studio, mișcare lentă de cameră spre dreapta, fundal întunecat"
+    },
+    {
+      "file": "footage-dynamic-147598bdf4d6.mp4",
+      "kind": "footage",
+      "durationSec": 6.0,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "dynamic",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "147598bdf4d649f74bafeb48c9957515",
+      "producedBy": "flux.1-schnell-gguf-Q4_K_S+shuttle-3-encoders+ffmpeg zoompan",
+      "licence": "Apache-2.0",
+      "nonCommercial": false,
+      "source": "Cadru larg dintr-un spațiu de lucru modern cu ecrane care arată demonstrații, mișcare foarte lentă de dolly, contrast ridicat, fundal neutru"
+    },
+    {
+      "file": "footage-dynamic-1645af437bca.mp4",
+      "kind": "footage",
+      "durationSec": 6.0,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "dynamic",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "1645af437bcacd241a8a95a330fc7689",
+      "producedBy": "flux.1-schnell-gguf-Q4_K_S+shuttle-3-encoders+ffmpeg zoompan",
+      "licence": "Apache-2.0",
+      "nonCommercial": false,
+      "source": "Portret filmat cu lumină controlată de studio în timp ce în spate se derulează multilingve, cameră aproape statică, fundal uniform"
+    },
+    {
+      "file": "footage-dynamic-178fa804500f.mp4",
+      "kind": "footage",
+      "durationSec": 6.0,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "dynamic",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "178fa804500fe3f583f3dc81f2b848b7",
+      "producedBy": "flux.1-schnell-gguf-Q4_K_S+shuttle-3-encoders+ffmpeg zoompan",
+      "licence": "Apache-2.0",
+      "nonCommercial": false,
+      "source": "Macro shot of a glass surface where consent appears, fine light particles, camera moving in very slowly, dark frame, cold light"
+    },
+    {
+      "file": "footage-dynamic-251b836a99b4.mp4",
+      "kind": "footage",
+      "durationSec": 6.0,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "dynamic",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "251b836a99b4b52776efd0b0c8e2698c",
+      "producedBy": "flux.1-schnell-gguf-Q4_K_S+shuttle-3-encoders+ffmpeg zoompan",
+      "licence": "Apache-2.0",
+      "nonCommercial": false,
+      "source": "Portret filmat cu lumină controlată de studio în timp ce în spate se derulează avatare, cameră aproape statică, fundal uniform"
+    },
+    {
+      "file": "footage-dynamic-259343e8e596.mp4",
+      "kind": "footage",
+      "durationSec": 6.0,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "dynamic",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "259343e8e5965380ee6e1ec7955fabc6",
+      "producedBy": "flux.1-schnell-gguf-Q4_K_S+shuttle-3-encoders+ffmpeg zoompan",
+      "licence": "Apache-2.0",
+      "nonCommercial": false,
+      "source": "Portret filmat cu lumină controlată de studio în timp ce în spate se derulează conferința, cameră aproape statică, fundal uniform"
+    },
+    {
+      "file": "footage-slow-29606e607503.mp4",
+      "kind": "footage",
+      "durationSec": 6.0,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "29606e607503fd1b9424d32bd72e5302",
+      "producedBy": "flux.1-schnell-gguf-Q4_K_S+shuttle-3-encoders+ffmpeg zoompan",
+      "licence": "Apache-2.0",
+      "nonCommercial": false,
+      "source": "Portret filmat cu lumină controlată de studio în timp ce în spate se derulează publicul, cameră aproape statică, fundal uniform"
+    },
+    {
+      "file": "footage-static-331d7da08a4c.mp4",
+      "kind": "footage",
+      "durationSec": 6.0,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "static",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "331d7da08a4cb9da49279d24df67d757",
+      "producedBy": "flux.1-schnell-gguf-Q4_K_S+shuttle-3-encoders+ffmpeg zoompan",
+      "licence": "Apache-2.0",
+      "nonCommercial": false,
+      "source": "Prim-plan pe o suprafață de sticlă pe care apare agenție, particule fine de lumină, cameră care se apropie foarte lent, fundal închis"
+    },
+    {
+      "file": "footage-slow-3cdf3f92a679.mp4",
+      "kind": "footage",
+      "durationSec": 6.0,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "3cdf3f92a679af19fe3155e3f7c66cc6",
+      "producedBy": "flux.1-schnell-gguf-Q4_K_S+shuttle-3-encoders+ffmpeg zoompan",
+      "licence": "Apache-2.0",
+      "nonCommercial": false,
+      "source": "Mâini care lucrează pe o interfață tactilă ce afișează modelul, lumină caldă laterală, adâncime mică de câmp, mișcare lentă de cameră"
+    },
+    {
+      "file": "footage-slow-43a244916f1d.mp4",
+      "kind": "footage",
+      "durationSec": 6.0,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "43a244916f1d35aaacb39157acd40117",
+      "producedBy": "flux.1-schnell-gguf-Q4_K_S+shuttle-3-encoders+ffmpeg zoompan",
+      "licence": "Apache-2.0",
+      "nonCommercial": false,
+      "source": "Grafică abstractă cu noduri conectate care pulsează sincron ca referință pentru piață, fundal negru, accente de culoare rece, mișcare lentă"
+    },
+    {
+      "file": "footage-static-46990543ce98.mp4",
+      "kind": "footage",
+      "durationSec": 6.0,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "static",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "46990543ce983b114f2194f2b0370b9e",
+      "producedBy": "flux.1-schnell-gguf-Q4_K_S+shuttle-3-encoders+ffmpeg zoompan",
+      "licence": "Apache-2.0",
+      "nonCommercial": false,
+      "source": "Wide shot of a modern workspace with screens showing licensing, very slow camera move, high contrast, neutral background, no people"
+    },
+    {
+      "file": "footage-dynamic-49b5b000c7c4.mp4",
+      "kind": "footage",
+      "durationSec": 6.0,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "dynamic",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "49b5b000c7c471cc5a60e8399a997e93",
+      "producedBy": "flux.1-schnell-gguf-Q4_K_S+shuttle-3-encoders+ffmpeg zoompan",
+      "licence": "Apache-2.0",
+      "nonCommercial": false,
+      "source": "Mâini care lucrează pe o interfață tactilă ce afișează piețe, lumină caldă laterală, adâncime mică de câmp, mișcare lentă de cameră"
+    },
+    {
+      "file": "footage-slow-49e0ee1f6030.mp4",
+      "kind": "footage",
+      "durationSec": 6.0,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "49e0ee1f6030610ddbf7b4e08492ae02",
+      "producedBy": "flux.1-schnell-gguf-Q4_K_S+shuttle-3-encoders+ffmpeg zoompan",
+      "licence": "Apache-2.0",
+      "nonCommercial": false,
+      "source": "Mâini care lucrează pe o interfață tactilă ce afișează identitate, lumină caldă laterală, adâncime mică de câmp, mișcare lentă de cameră"
+    },
+    {
+      "file": "footage-dynamic-503cc308c9ea.mp4",
+      "kind": "footage",
+      "durationSec": 6.0,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "dynamic",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "503cc308c9eaa5f91f1812637c84247f",
+      "producedBy": "flux.1-schnell-gguf-Q4_K_S+shuttle-3-encoders+ffmpeg zoompan",
+      "licence": "Apache-2.0",
+      "nonCommercial": false,
+      "source": "Cadru larg dintr-un spațiu de lucru modern cu ecrane care arată digitală, mișcare foarte lentă de dolly, contrast ridicat, fundal neutru"
+    },
+    {
+      "file": "footage-slow-56126cac7467.mp4",
+      "kind": "footage",
+      "durationSec": 6.0,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "56126cac7467d784a414a1305a527f5b",
+      "producedBy": "flux.1-schnell-gguf-Q4_K_S+shuttle-3-encoders+ffmpeg zoompan",
+      "licence": "Apache-2.0",
+      "nonCommercial": false,
+      "source": "Hands working a touch interface that displays beta, warm side light, shallow depth of field, slow camera move, dark room"
+    },
+    {
+      "file": "footage-slow-5854694b1a74.mp4",
+      "kind": "footage",
+      "durationSec": 6.0,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "5854694b1a74f01007ee25f2102fc0d7",
+      "producedBy": "flux.1-schnell-gguf-Q4_K_S+shuttle-3-encoders+ffmpeg zoompan",
+      "licence": "Apache-2.0",
+      "nonCommercial": false,
+      "source": "Grafică abstractă cu noduri conectate care pulsează sincron ca referință pentru revocat, fundal negru, accente de culoare rece, mișcare lentă"
+    },
+    {
+      "file": "footage-slow-5b42211da70b.mp4",
+      "kind": "footage",
+      "durationSec": 6.0,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "5b42211da70b6297ed514b83a6cb8e15",
+      "producedBy": "flux.1-schnell-gguf-Q4_K_S+shuttle-3-encoders+ffmpeg zoompan",
+      "licence": "Apache-2.0",
+      "nonCommercial": false,
+      "source": "Mâini care lucrează pe o interfață tactilă ce afișează anului, lumină caldă laterală, adâncime mică de câmp, mișcare lentă de cameră"
+    },
+    {
+      "file": "footage-slow-5e292768dc10.mp4",
+      "kind": "footage",
+      "durationSec": 6.0,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "5e292768dc105a51a4ea44ab6e5ec2c0",
+      "producedBy": "flux.1-schnell-gguf-Q4_K_S+shuttle-3-encoders+ffmpeg zoompan",
+      "licence": "Apache-2.0",
+      "nonCommercial": false,
+      "source": "Prim-plan pe o suprafață de sticlă pe care apare anunțul, particule fine de lumină, cameră care se apropie foarte lent, fundal închis"
+    },
+    {
+      "file": "footage-slow-6292762bdd3b.mp4",
+      "kind": "footage",
+      "durationSec": 6.0,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "6292762bdd3b28f89aeac20b5b53aa9b",
+      "producedBy": "flux.1-schnell-gguf-Q4_K_S+shuttle-3-encoders+ffmpeg zoompan",
+      "licence": "Apache-2.0",
+      "nonCommercial": false,
+      "source": "Grafică abstractă cu noduri conectate care pulsează sincron ca referință pentru verificabilă, fundal negru, accente de culoare rece, mișcare lentă"
+    },
+    {
+      "file": "footage-slow-639e05ed9d1e.mp4",
+      "kind": "footage",
+      "durationSec": 6.0,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "639e05ed9d1ee069788e118eae354bbf",
+      "producedBy": "flux.1-schnell-gguf-Q4_K_S+shuttle-3-encoders+ffmpeg zoompan",
+      "licence": "Apache-2.0",
+      "nonCommercial": false,
+      "source": "Portrait under controlled studio light while engineering scrolls on a screen behind, almost static camera, even background, high contrast"
+    },
+    {
+      "file": "footage-dynamic-6c0d5dc186a8.mp4",
+      "kind": "footage",
+      "durationSec": 6.0,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "dynamic",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "6c0d5dc186a8fe3a5810ed7106bb6715",
+      "producedBy": "flux.1-schnell-gguf-Q4_K_S+shuttle-3-encoders+ffmpeg zoompan",
+      "licence": "Apache-2.0",
+      "nonCommercial": false,
+      "source": "Abstract graphic of connected nodes pulsing in sync as a reference for playback, black background, cool accent colour, slow motion"
+    },
+    {
+      "file": "footage-slow-6d7da911211c.mp4",
+      "kind": "footage",
+      "durationSec": 6.0,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "6d7da911211c51bab05104543744242a",
+      "producedBy": "flux.1-schnell-gguf-Q4_K_S+shuttle-3-encoders+ffmpeg zoompan",
+      "licence": "Apache-2.0",
+      "nonCommercial": false,
+      "source": "Prim-plan pe o suprafață de sticlă pe care apare planul, particule fine de lumină, cameră care se apropie foarte lent, fundal închis"
+    },
+    {
+      "file": "footage-static-7501f96235ed.mp4",
+      "kind": "footage",
+      "durationSec": 6.0,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "static",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "7501f96235ed5fc391b7e85c575c56de",
+      "producedBy": "flux.1-schnell-gguf-Q4_K_S+shuttle-3-encoders+ffmpeg zoompan",
+      "licence": "Apache-2.0",
+      "nonCommercial": false,
+      "source": "Mâini care lucrează pe o interfață tactilă ce afișează licențiat, lumină caldă laterală, adâncime mică de câmp, mișcare lentă de cameră"
+    },
+    {
+      "file": "footage-static-7769d16d8208.mp4",
+      "kind": "footage",
+      "durationSec": 6.0,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "static",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "7769d16d8208b5b7c401b867ab720e27",
+      "producedBy": "flux.1-schnell-gguf-Q4_K_S+shuttle-3-encoders+ffmpeg zoompan",
+      "licence": "Apache-2.0",
+      "nonCommercial": false,
+      "source": "Grafică abstractă cu noduri conectate care pulsează sincron ca referință pentru humans.ai, fundal negru, accente de culoare rece, mișcare lentă"
+    },
+    {
+      "file": "footage-static-7a2b81bf1b1e.mp4",
+      "kind": "footage",
+      "durationSec": 6.0,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "static",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "7a2b81bf1b1e6c668e3e1479018c3f60",
+      "producedBy": "flux.1-schnell-gguf-Q4_K_S+shuttle-3-encoders+ffmpeg zoompan",
+      "licence": "Apache-2.0",
+      "nonCommercial": false,
+      "source": "Plan detaliat pe un ecran care afișează humans.ai, lumină rece de studio, mișcare lentă de cameră spre dreapta, fundal întunecat"
+    },
+    {
+      "file": "footage-slow-7ac4dfe41ee9.mp4",
+      "kind": "footage",
+      "durationSec": 6.0,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "7ac4dfe41ee9b79051727aec166df29a",
+      "producedBy": "flux.1-schnell-gguf-Q4_K_S+shuttle-3-encoders+ffmpeg zoompan",
+      "licence": "Apache-2.0",
+      "nonCommercial": false,
+      "source": "Portret filmat cu lumină controlată de studio în timp ce în spate se derulează drepturile, cameră aproape statică, fundal uniform"
+    },
+    {
+      "file": "footage-slow-832bac1c1f25.mp4",
+      "kind": "footage",
+      "durationSec": 6.0,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "832bac1c1f2513f08c86d420d02c4f38",
+      "producedBy": "flux.1-schnell-gguf-Q4_K_S+shuttle-3-encoders+ffmpeg zoompan",
+      "licence": "Apache-2.0",
+      "nonCommercial": false,
+      "source": "Prim-plan pe o suprafață de sticlă pe care apare venit, particule fine de lumină, cameră care se apropie foarte lent, fundal închis"
+    },
+    {
+      "file": "footage-slow-842d4c6c61f6.mp4",
+      "kind": "footage",
+      "durationSec": 6.0,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "842d4c6c61f6d810c7aa8c5f0d75aafd",
+      "producedBy": "flux.1-schnell-gguf-Q4_K_S+shuttle-3-encoders+ffmpeg zoompan",
+      "licence": "Apache-2.0",
+      "nonCommercial": false,
+      "source": "Cadru larg dintr-un spațiu de lucru modern cu ecrane care arată singur, mișcare foarte lentă de dolly, contrast ridicat, fundal neutru"
+    },
+    {
+      "file": "footage-dynamic-8673f8cbe946.mp4",
+      "kind": "footage",
+      "durationSec": 6.0,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "dynamic",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "8673f8cbe9468d42ea0fad7fd551f7a1",
+      "producedBy": "flux.1-schnell-gguf-Q4_K_S+shuttle-3-encoders+ffmpeg zoompan",
+      "licence": "Apache-2.0",
+      "nonCommercial": false,
+      "source": "Hands working a touch interface that displays avatar, warm side light, shallow depth of field, slow camera move, dark room"
+    },
+    {
+      "file": "footage-slow-8802122e3a2f.mp4",
+      "kind": "footage",
+      "durationSec": 6.0,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "8802122e3a2fced6093dbabcaf45fb03",
+      "producedBy": "flux.1-schnell-gguf-Q4_K_S+shuttle-3-encoders+ffmpeg zoompan",
+      "licence": "Apache-2.0",
+      "nonCommercial": false,
+      "source": "Grafică abstractă cu noduri conectate care pulsează sincron ca referință pentru avatar, fundal negru, accente de culoare rece, mișcare lentă"
+    },
+    {
+      "file": "footage-dynamic-8e80d926b279.mp4",
+      "kind": "footage",
+      "durationSec": 6.0,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "dynamic",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "8e80d926b279b592999f95834978a9ec",
+      "producedBy": "flux.1-schnell-gguf-Q4_K_S+shuttle-3-encoders+ffmpeg zoompan",
+      "licence": "Apache-2.0",
+      "nonCommercial": false,
+      "source": "Portret filmat cu lumină controlată de studio în timp ce în spate se derulează platformei, cameră aproape statică, fundal uniform"
+    },
+    {
+      "file": "footage-static-963850834b3b.mp4",
+      "kind": "footage",
+      "durationSec": 6.0,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "static",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "963850834b3ba6e408c6ef7ceb3a3e27",
+      "producedBy": "flux.1-schnell-gguf-Q4_K_S+shuttle-3-encoders+ffmpeg zoompan",
+      "licence": "Apache-2.0",
+      "nonCommercial": false,
+      "source": "Mâini care lucrează pe o interfață tactilă ce afișează avatar, lumină caldă laterală, adâncime mică de câmp, mișcare lentă de cameră"
+    },
+    {
+      "file": "footage-slow-98997b3e93fa.mp4",
+      "kind": "footage",
+      "durationSec": 6.0,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "98997b3e93fa9ac44b2453670be9d432",
+      "producedBy": "flux.1-schnell-gguf-Q4_K_S+shuttle-3-encoders+ffmpeg zoompan",
+      "licence": "Apache-2.0",
+      "nonCommercial": false,
+      "source": "Mâini care lucrează pe o interfață tactilă ce afișează își, lumină caldă laterală, adâncime mică de câmp, mișcare lentă de cameră"
+    },
+    {
+      "file": "footage-dynamic-9acc7ce67ca9.mp4",
+      "kind": "footage",
+      "durationSec": 6.0,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "dynamic",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "9acc7ce67ca982d72e61662ecf942105",
+      "producedBy": "flux.1-schnell-gguf-Q4_K_S+shuttle-3-encoders+ffmpeg zoompan",
+      "licence": "Apache-2.0",
+      "nonCommercial": false,
+      "source": "Plan detaliat pe un ecran care afișează persoana, lumină rece de studio, mișcare lentă de cameră spre dreapta, fundal întunecat"
+    },
+    {
+      "file": "footage-dynamic-a3590c0ec493.mp4",
+      "kind": "footage",
+      "durationSec": 6.0,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "dynamic",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "a3590c0ec4938c7620acecbaf03b737f",
+      "producedBy": "flux.1-schnell-gguf-Q4_K_S+shuttle-3-encoders+ffmpeg zoompan",
+      "licence": "Apache-2.0",
+      "nonCommercial": false,
+      "source": "Prim-plan pe o suprafață de sticlă pe care apare creșterea, particule fine de lumină, cameră care se apropie foarte lent, fundal închis"
+    },
+    {
+      "file": "footage-dynamic-a4987f1e9c84.mp4",
+      "kind": "footage",
+      "durationSec": 6.0,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "dynamic",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "a4987f1e9c84f70a010eaf5581126b62",
+      "producedBy": "flux.1-schnell-gguf-Q4_K_S+shuttle-3-encoders+ffmpeg zoompan",
+      "licence": "Apache-2.0",
+      "nonCommercial": false,
+      "source": "Plan detaliat pe un ecran care afișează infrastructura, lumină rece de studio, mișcare lentă de cameră spre dreapta, fundal întunecat"
+    },
+    {
+      "file": "footage-dynamic-a85748163684.mp4",
+      "kind": "footage",
+      "durationSec": 6.0,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "dynamic",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "a8574816368478a8bb82e7031111cc3d",
+      "producedBy": "flux.1-schnell-gguf-Q4_K_S+shuttle-3-encoders+ffmpeg zoompan",
+      "licence": "Apache-2.0",
+      "nonCommercial": false,
+      "source": "Cadru larg dintr-un spațiu de lucru modern cu ecrane care arată pași, mișcare foarte lentă de dolly, contrast ridicat, fundal neutru"
+    },
+    {
+      "file": "footage-slow-a88259b93604.mp4",
+      "kind": "footage",
+      "durationSec": 6.0,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "a88259b93604722c11cf7b082ec5b50f",
+      "producedBy": "flux.1-schnell-gguf-Q4_K_S+shuttle-3-encoders+ffmpeg zoompan",
+      "licence": "Apache-2.0",
+      "nonCommercial": false,
+      "source": "Plan detaliat pe un ecran care afișează pornite, lumină rece de studio, mișcare lentă de cameră spre dreapta, fundal întunecat"
+    },
+    {
+      "file": "footage-slow-b6d0121dab0d.mp4",
+      "kind": "footage",
+      "durationSec": 6.0,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "b6d0121dab0de56ad720be293a11415c",
+      "producedBy": "flux.1-schnell-gguf-Q4_K_S+shuttle-3-encoders+ffmpeg zoompan",
+      "licence": "Apache-2.0",
+      "nonCommercial": false,
+      "source": "Grafică abstractă cu noduri conectate care pulsează sincron ca referință pentru extinderea, fundal negru, accente de culoare rece, mișcare lentă"
+    },
+    {
+      "file": "footage-static-be4755805523.mp4",
+      "kind": "footage",
+      "durationSec": 6.0,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "static",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "be475580552327e4109e75078bedb0a5",
+      "producedBy": "flux.1-schnell-gguf-Q4_K_S+shuttle-3-encoders+ffmpeg zoompan",
+      "licence": "Apache-2.0",
+      "nonCommercial": false,
+      "source": "Cadru larg dintr-un spațiu de lucru modern cu ecrane care arată identitate, mișcare foarte lentă de dolly, contrast ridicat, fundal neutru"
+    },
+    {
+      "file": "footage-dynamic-be9d210c5132.mp4",
+      "kind": "footage",
+      "durationSec": 6.0,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "dynamic",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "be9d210c513205a64aef2193f13736df",
+      "producedBy": "flux.1-schnell-gguf-Q4_K_S+shuttle-3-encoders+ffmpeg zoompan",
+      "licence": "Apache-2.0",
+      "nonCommercial": false,
+      "source": "Portrait under controlled studio light while avatar scrolls on a screen behind, almost static camera, even background, high contrast"
+    },
+    {
+      "file": "footage-dynamic-bf570e821a88.mp4",
+      "kind": "footage",
+      "durationSec": 6.0,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "dynamic",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "bf570e821a88554871a5a9616396a108",
+      "producedBy": "flux.1-schnell-gguf-Q4_K_S+shuttle-3-encoders+ffmpeg zoompan",
+      "licence": "Apache-2.0",
+      "nonCommercial": false,
+      "source": "Mâini care lucrează pe o interfață tactilă ce afișează dreptul, lumină caldă laterală, adâncime mică de câmp, mișcare lentă de cameră"
+    },
+    {
+      "file": "footage-dynamic-c04e64bcb3b5.mp4",
+      "kind": "footage",
+      "durationSec": 6.0,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "dynamic",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "c04e64bcb3b5aa3349110748d80b8377",
+      "producedBy": "flux.1-schnell-gguf-Q4_K_S+shuttle-3-encoders+ffmpeg zoompan",
+      "licence": "Apache-2.0",
+      "nonCommercial": false,
+      "source": "Grafică abstractă cu noduri conectate care pulsează sincron ca referință pentru integrări, fundal negru, accente de culoare rece, mișcare lentă"
+    },
+    {
+      "file": "footage-dynamic-c913e8a21cea.mp4",
+      "kind": "footage",
+      "durationSec": 6.0,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "dynamic",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "c913e8a21cea303a203ce89b4b74d80f",
+      "producedBy": "flux.1-schnell-gguf-Q4_K_S+shuttle-3-encoders+ffmpeg zoompan",
+      "licence": "Apache-2.0",
+      "nonCommercial": false,
+      "source": "Cadru larg dintr-un spațiu de lucru modern cu ecrane care arată auditul, mișcare foarte lentă de dolly, contrast ridicat, fundal neutru"
+    },
+    {
+      "file": "footage-slow-de223e06e695.mp4",
+      "kind": "footage",
+      "durationSec": 6.0,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "de223e06e69510034d018a9bde61ba05",
+      "producedBy": "flux.1-schnell-gguf-Q4_K_S+shuttle-3-encoders+ffmpeg zoompan",
+      "licence": "Apache-2.0",
+      "nonCommercial": false,
+      "source": "Portret filmat cu lumină controlată de studio în timp ce în spate se derulează creatori, cameră aproape statică, fundal uniform"
+    },
+    {
+      "file": "footage-slow-e421eec9007f.mp4",
+      "kind": "footage",
+      "durationSec": 6.0,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "e421eec9007f02878f7d78c52547ddf9",
+      "producedBy": "flux.1-schnell-gguf-Q4_K_S+shuttle-3-encoders+ffmpeg zoompan",
+      "licence": "Apache-2.0",
+      "nonCommercial": false,
+      "source": "Portret filmat cu lumină controlată de studio în timp ce în spate se derulează digital, cameră aproape statică, fundal uniform"
+    },
+    {
+      "file": "footage-slow-e5f82187695d.mp4",
+      "kind": "footage",
+      "durationSec": 6.0,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "e5f82187695d031083cc70fda36b861a",
+      "producedBy": "flux.1-schnell-gguf-Q4_K_S+shuttle-3-encoders+ffmpeg zoompan",
+      "licence": "Apache-2.0",
+      "nonCommercial": false,
+      "source": "Prim-plan pe o suprafață de sticlă pe care apare licențiat, particule fine de lumină, cameră care se apropie foarte lent, fundal închis"
+    },
+    {
+      "file": "footage-slow-e70323de8600.mp4",
+      "kind": "footage",
+      "durationSec": 6.0,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "e70323de860041eb58bbf565aec3c4c1",
+      "producedBy": "flux.1-schnell-gguf-Q4_K_S+shuttle-3-encoders+ffmpeg zoompan",
+      "licence": "Apache-2.0",
+      "nonCommercial": false,
+      "source": "Prim-plan pe o suprafață de sticlă pe care apare utilizare, particule fine de lumină, cameră care se apropie foarte lent, fundal închis"
+    },
+    {
+      "file": "footage-slow-e8966b6dc68e.mp4",
+      "kind": "footage",
+      "durationSec": 6.0,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "mid"
+      },
+      "contentKey": "e8966b6dc68ebc72a9ea799cdd677ed4",
+      "producedBy": "flux.1-schnell-gguf-Q4_K_S+shuttle-3-encoders+ffmpeg zoompan",
+      "licence": "Apache-2.0",
+      "nonCommercial": false,
+      "source": "Plan detaliat pe un ecran care afișează format, lumină rece de studio, mișcare lentă de cameră spre dreapta, fundal întunecat"
+    },
+    {
+      "file": "footage-dynamic-f2b44e120054.mp4",
+      "kind": "footage",
+      "durationSec": 6.0,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "dynamic",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "f2b44e120054a13bf209150ebacb045d",
+      "producedBy": "flux.1-schnell-gguf-Q4_K_S+shuttle-3-encoders+ffmpeg zoompan",
+      "licence": "Apache-2.0",
+      "nonCommercial": false,
+      "source": "Close-up of a display showing team, cold studio light, slow dolly move to the right, dark background, shallow depth of field"
+    },
+    {
+      "file": "footage-slow-f6f941545222.mp4",
+      "kind": "footage",
+      "durationSec": 6.0,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "f6f941545222971a05fac4dc21dcf8f0",
+      "producedBy": "flux.1-schnell-gguf-Q4_K_S+shuttle-3-encoders+ffmpeg zoompan",
+      "licence": "Apache-2.0",
+      "nonCommercial": false,
+      "source": "Plan detaliat pe un ecran care afișează dezvoltatori, lumină rece de studio, mișcare lentă de cameră spre dreapta, fundal întunecat"
+    },
+    {
+      "file": "footage-slow-f8e3cc19eda9.mp4",
+      "kind": "footage",
+      "durationSec": 6.0,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "f8e3cc19eda920b8a2045df2e7bcf7c8",
+      "producedBy": "flux.1-schnell-gguf-Q4_K_S+shuttle-3-encoders+ffmpeg zoompan",
+      "licence": "Apache-2.0",
+      "nonCommercial": false,
+      "source": "Mâini care lucrează pe o interfață tactilă ce afișează parteneri, lumină caldă laterală, adâncime mică de câmp, mișcare lentă de cameră"
+    },
+    {
+      "file": "footage-static-ff4bf668c11b.mp4",
+      "kind": "footage",
+      "durationSec": 6.0,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "static",
+        "aspect": "16:9",
+        "brightness": "dark"
+      },
+      "contentKey": "ff4bf668c11be2103d892cd74d5a0e34",
+      "producedBy": "flux.1-schnell-gguf-Q4_K_S+shuttle-3-encoders+ffmpeg zoompan",
+      "licence": "Apache-2.0",
+      "nonCommercial": false,
+      "source": "Prim-plan pe o suprafață de sticlă pe care apare avatar, particule fine de lumină, cameră care se apropie foarte lent, fundal închis"
+    },
+    {
+      "file": "avatar-ro-f785c26985d7.mp4",
+      "kind": "avatar",
+      "durationSec": 1.73,
+      "hasAudio": true,
+      "tags": {
+        "language": "ro"
+      },
+      "contentKey": "f785c26985d790f03a283fb4f0b40f2a",
+      "producedBy": "piper:ro_RO-mihai-medium+ffmpeg plate",
+      "licence": "MIT",
+      "nonCommercial": false,
+      "source": "Avatarul rămâne al tău.",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "avatar-ro-2aeefb36cfe7.mp4",
+      "kind": "avatar",
+      "durationSec": 7.964,
+      "hasAudio": true,
+      "tags": {
+        "language": "ro"
+      },
+      "contentKey": "2aeefb36cfe71f38361c3094ceb5acf8",
+      "producedBy": "piper:ro_RO-mihai-medium+ffmpeg plate",
+      "licence": "MIT",
+      "nonCommercial": false,
+      "source": "Construim infrastructura care leagă publicitate de persoana reală din spatele lui, iar fiecare utilizare rămâne înregistrată.",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "avatar-en-395b6d576f78.mp4",
+      "kind": "avatar",
+      "durationSec": 5.631,
+      "hasAudio": true,
+      "tags": {
+        "language": "en"
+      },
+      "contentKey": "395b6d576f789df30af1f00705536fe0",
+      "producedBy": "piper:en_US-lessac-medium+ffmpeg plate",
+      "licence": "MIT",
+      "nonCommercial": false,
+      "source": "We build the infrastructure that ties ledger to the real person behind it, and every use stays recorded.",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "avatar-en-4834ce8584cb.mp4",
+      "kind": "avatar",
+      "durationSec": 5.561,
+      "hasAudio": true,
+      "tags": {
+        "language": "en"
+      },
+      "contentKey": "4834ce8584cba3c796793d79dc998bc4",
+      "producedBy": "piper:en_US-lessac-medium+ffmpeg plate",
+      "licence": "MIT",
+      "nonCommercial": false,
+      "source": "We build the infrastructure that ties film to the real person behind it, and every use stays recorded.",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "avatar-ro-552ad3296565.mp4",
+      "kind": "avatar",
+      "durationSec": 4.818,
+      "hasAudio": true,
+      "tags": {
+        "language": "ro"
+      },
+      "contentKey": "552ad3296565ba4cb4e970094a292687",
+      "producedBy": "piper:ro_RO-mihai-medium+ffmpeg plate",
+      "licence": "MIT",
+      "nonCommercial": false,
+      "source": "Construim infrastructura care leagă parteneri de persoana reală din spatele lui.",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "avatar-ro-7f13a9f9a038.mp4",
+      "kind": "avatar",
+      "durationSec": 7.953,
+      "hasAudio": true,
+      "tags": {
+        "language": "ro"
+      },
+      "contentKey": "7f13a9f9a0388c8f38be71cec23e5636",
+      "producedBy": "piper:ro_RO-mihai-medium+ffmpeg plate",
+      "licence": "MIT",
+      "nonCommercial": false,
+      "source": "Construim infrastructura care leagă comunitate de persoana reală din spatele lui, iar fiecare utilizare rămâne înregistrată.",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "avatar-ro-84d2249ac8c8.mp4",
+      "kind": "avatar",
+      "durationSec": 7.442,
+      "hasAudio": true,
+      "tags": {
+        "language": "ro"
+      },
+      "contentKey": "84d2249ac8c8ed9612ec60058f6c41c1",
+      "producedBy": "piper:ro_RO-mihai-medium+ffmpeg plate",
+      "licence": "MIT",
+      "nonCommercial": false,
+      "source": "Construim infrastructura care leagă betei de persoana reală din spatele lui, iar fiecare utilizare rămâne înregistrată.",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "avatar-en-8fbcb58a0b21.mp4",
+      "kind": "avatar",
+      "durationSec": 5.712,
+      "hasAudio": true,
+      "tags": {
+        "language": "en"
+      },
+      "contentKey": "8fbcb58a0b214dbcefde567ae5e84a28",
+      "producedBy": "piper:en_US-lessac-medium+ffmpeg plate",
+      "licence": "MIT",
+      "nonCommercial": false,
+      "source": "We build the infrastructure that ties avatar to the real person behind it, and every use stays recorded.",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "avatar-ro-94884d0e0942.mp4",
+      "kind": "avatar",
+      "durationSec": 7.872,
+      "hasAudio": true,
+      "tags": {
+        "language": "ro"
+      },
+      "contentKey": "94884d0e0942ce637100fcf0cf8d5fa3",
+      "producedBy": "piper:ro_RO-mihai-medium+ffmpeg plate",
+      "licence": "MIT",
+      "nonCommercial": false,
+      "source": "Construim infrastructura care leagă auditul de persoana reală din spatele lui, iar fiecare utilizare rămâne înregistrată.",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "avatar-ro-aec7b6f7927f.mp4",
+      "kind": "avatar",
+      "durationSec": 4.911,
+      "hasAudio": true,
+      "tags": {
+        "language": "ro"
+      },
+      "contentKey": "aec7b6f7927f59a0364481c93b7086d9",
+      "producedBy": "piper:ro_RO-mihai-medium+ffmpeg plate",
+      "licence": "MIT",
+      "nonCommercial": false,
+      "source": "Construim infrastructura care leagă drepturile de persoana reală din spatele lui.",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "avatar-en-b085503351b7.mp4",
+      "kind": "avatar",
+      "durationSec": 3.785,
+      "hasAudio": true,
+      "tags": {
+        "language": "en"
+      },
+      "contentKey": "b085503351b7e20cb4a608a18328b7a9",
+      "producedBy": "piper:en_US-lessac-medium+ffmpeg plate",
+      "licence": "MIT",
+      "nonCommercial": false,
+      "source": "We build the infrastructure that ties open to the real person behind it.",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "avatar-en-b332d9b151df.mp4",
+      "kind": "avatar",
+      "durationSec": 4.017,
+      "hasAudio": true,
+      "tags": {
+        "language": "en"
+      },
+      "contentKey": "b332d9b151dfd80b6522f14c94e96000",
+      "producedBy": "piper:en_US-lessac-medium+ffmpeg plate",
+      "licence": "MIT",
+      "nonCommercial": false,
+      "source": "We build the infrastructure that ties digital to the real person behind it.",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "avatar-ro-be0b842ed62a.mp4",
+      "kind": "avatar",
+      "durationSec": 8.011,
+      "hasAudio": true,
+      "tags": {
+        "language": "ro"
+      },
+      "contentKey": "be0b842ed62a38b06858af88945513e8",
+      "producedBy": "piper:ro_RO-mihai-medium+ffmpeg plate",
+      "licence": "MIT",
+      "nonCommercial": false,
+      "source": "Construim infrastructura care leagă licențiază de persoana reală din spatele lui, iar fiecare utilizare rămâne înregistrată.",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "avatar-ro-c04051a405da.mp4",
+      "kind": "avatar",
+      "durationSec": 7.628,
+      "hasAudio": true,
+      "tags": {
+        "language": "ro"
+      },
+      "contentKey": "c04051a405da05c8682b4d811c722fa6",
+      "producedBy": "piper:ro_RO-mihai-medium+ffmpeg plate",
+      "licence": "MIT",
+      "nonCommercial": false,
+      "source": "Construim infrastructura care leagă avatar de persoana reală din spatele lui, iar fiecare utilizare rămâne înregistrată.",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "avatar-en-cec911a86720.mp4",
+      "kind": "avatar",
+      "durationSec": 5.666,
+      "hasAudio": true,
+      "tags": {
+        "language": "en"
+      },
+      "contentKey": "cec911a86720b000cc9e29ffeedfd3b4",
+      "producedBy": "piper:en_US-lessac-medium+ffmpeg plate",
+      "licence": "MIT",
+      "nonCommercial": false,
+      "source": "We build the infrastructure that ties team to the real person behind it, and every use stays recorded.",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "avatar-ro-ebe77d1c2731.mp4",
+      "kind": "avatar",
+      "durationSec": 7.43,
+      "hasAudio": true,
+      "tags": {
+        "language": "ro"
+      },
+      "contentKey": "ebe77d1c2731a336570d0c992614a811",
+      "producedBy": "piper:ro_RO-mihai-medium+ffmpeg plate",
+      "licence": "MIT",
+      "nonCommercial": false,
+      "source": "Construim infrastructura care leagă piață de persoana reală din spatele lui, iar fiecare utilizare rămâne înregistrată.",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "avatar-ro-ec021501a17d.mp4",
+      "kind": "avatar",
+      "durationSec": 7.964,
+      "hasAudio": true,
+      "tags": {
+        "language": "ro"
+      },
+      "contentKey": "ec021501a17db19bd0cdfa5aa3705be7",
+      "producedBy": "piper:ro_RO-mihai-medium+ffmpeg plate",
+      "licence": "MIT",
+      "nonCommercial": false,
+      "source": "Construim infrastructura care leagă utilizare de persoana reală din spatele lui, iar fiecare utilizare rămâne înregistrată.",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "avatar-ro-ee4647958911.mp4",
+      "kind": "avatar",
+      "durationSec": 7.895,
+      "hasAudio": true,
+      "tags": {
+        "language": "ro"
+      },
+      "contentKey": "ee4647958911a0b5cdfae7f9711f0498",
+      "producedBy": "piper:ro_RO-mihai-medium+ffmpeg plate",
+      "licence": "MIT",
+      "nonCommercial": false,
+      "source": "Construim infrastructura care leagă identitate de persoana reală din spatele lui, iar fiecare utilizare rămâne înregistrată.",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "avatar-ro-fc504e2e7ef2.mp4",
+      "kind": "avatar",
+      "durationSec": 7.825,
+      "hasAudio": true,
+      "tags": {
+        "language": "ro"
+      },
+      "contentKey": "fc504e2e7ef27954c6b5434c2571d5fd",
+      "producedBy": "piper:ro_RO-mihai-medium+ffmpeg plate",
+      "licence": "MIT",
+      "nonCommercial": false,
+      "source": "Construim infrastructura care leagă singur de persoana reală din spatele lui, iar fiecare utilizare rămâne înregistrată.",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "avatar-en-19181fea8ade.mp4",
+      "kind": "avatar",
+      "durationSec": 5.526,
+      "hasAudio": true,
+      "tags": {
+        "language": "en"
+      },
+      "contentKey": "19181fea8ade362c1357bd32c5192c84",
+      "producedBy": "piper:en_US-lessac-medium+ffmpeg plate",
+      "licence": "MIT",
+      "nonCommercial": false,
+      "source": "We build the infrastructure that ties audit to the real person behind it, and every use stays recorded.",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "avatar-en-1e6b7e627a01.mp4",
+      "kind": "avatar",
+      "durationSec": 6.002,
+      "hasAudio": true,
+      "tags": {
+        "language": "en"
+      },
+      "contentKey": "1e6b7e627a01844fc0be6d89b681baf3",
+      "producedBy": "piper:en_US-lessac-medium+ffmpeg plate",
+      "licence": "MIT",
+      "nonCommercial": false,
+      "source": "We build the infrastructure that ties agency to the real person behind it, and every use stays recorded.",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "avatar-en-24eba0866065.mp4",
+      "kind": "avatar",
+      "durationSec": 5.677,
+      "hasAudio": true,
+      "tags": {
+        "language": "en"
+      },
+      "contentKey": "24eba0866065c87475c95c666ab8b1e3",
+      "producedBy": "piper:en_US-lessac-medium+ffmpeg plate",
+      "licence": "MIT",
+      "nonCommercial": false,
+      "source": "We build the infrastructure that ties digital to the real person behind it, and every use stays recorded.",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "avatar-en-452a5663b10b.mp4",
+      "kind": "avatar",
+      "durationSec": 5.457,
+      "hasAudio": true,
+      "tags": {
+        "language": "en"
+      },
+      "contentKey": "452a5663b10ba659ce16e59e1d3bec93",
+      "producedBy": "piper:en_US-lessac-medium+ffmpeg plate",
+      "licence": "MIT",
+      "nonCommercial": false,
+      "source": "We build the infrastructure that ties revoked to the real person behind it, and every use stays recorded.",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "avatar-en-4c08030f8d49.mp4",
+      "kind": "avatar",
+      "durationSec": 5.526,
+      "hasAudio": true,
+      "tags": {
+        "language": "en"
+      },
+      "contentKey": "4c08030f8d4909817029f6e575671689",
+      "producedBy": "piper:en_US-lessac-medium+ffmpeg plate",
+      "licence": "MIT",
+      "nonCommercial": false,
+      "source": "We build the infrastructure that ties beta to the real person behind it, and every use stays recorded.",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "avatar-en-69a504b14532.mp4",
+      "kind": "avatar",
+      "durationSec": 5.654,
+      "hasAudio": true,
+      "tags": {
+        "language": "en"
+      },
+      "contentKey": "69a504b145322b37497271df406ebeed",
+      "producedBy": "piper:en_US-lessac-medium+ffmpeg plate",
+      "licence": "MIT",
+      "nonCommercial": false,
+      "source": "We build the infrastructure that ties market to the real person behind it, and every use stays recorded.",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "avatar-en-7c0beb176a4e.mp4",
+      "kind": "avatar",
+      "durationSec": 6.153,
+      "hasAudio": true,
+      "tags": {
+        "language": "en"
+      },
+      "contentKey": "7c0beb176a4e3aecf47b3a3d61f0699c",
+      "producedBy": "piper:en_US-lessac-medium+ffmpeg plate",
+      "licence": "MIT",
+      "nonCommercial": false,
+      "source": "We build the infrastructure that ties community to the real person behind it, and every use stays recorded.",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "avatar-en-a3ba30439679.mp4",
+      "kind": "avatar",
+      "durationSec": 5.782,
+      "hasAudio": true,
+      "tags": {
+        "language": "en"
+      },
+      "contentKey": "a3ba30439679f87383262d85cd4741ea",
+      "producedBy": "piper:en_US-lessac-medium+ffmpeg plate",
+      "licence": "MIT",
+      "nonCommercial": false,
+      "source": "We build the infrastructure that ties single to the real person behind it, and every use stays recorded.",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "avatar-en-a8c72ae3f701.mp4",
+      "kind": "avatar",
+      "durationSec": 3.82,
+      "hasAudio": true,
+      "tags": {
+        "language": "en"
+      },
+      "contentKey": "a8c72ae3f7017467907911170fb1aa9d",
+      "producedBy": "piper:en_US-lessac-medium+ffmpeg plate",
+      "licence": "MIT",
+      "nonCommercial": false,
+      "source": "We build the infrastructure that ties new to the real person behind it.",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "avatar-en-acb6807714f1.mp4",
+      "kind": "avatar",
+      "durationSec": 5.457,
+      "hasAudio": true,
+      "tags": {
+        "language": "en"
+      },
+      "contentKey": "acb6807714f15ab381766d453f8c024d",
+      "producedBy": "piper:en_US-lessac-medium+ffmpeg plate",
+      "licence": "MIT",
+      "nonCommercial": false,
+      "source": "We build the infrastructure that ties build to the real person behind it, and every use stays recorded.",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "avatar-en-dc3907ed03ab.mp4",
+      "kind": "avatar",
+      "durationSec": 3.889,
+      "hasAudio": true,
+      "tags": {
+        "language": "en"
+      },
+      "contentKey": "dc3907ed03ab6d81d7a497c98578d698",
+      "producedBy": "piper:en_US-lessac-medium+ffmpeg plate",
+      "licence": "MIT",
+      "nonCommercial": false,
+      "source": "We build the infrastructure that ties several to the real person behind it.",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "avatar-en-184331c7318b.mp4",
+      "kind": "avatar",
+      "durationSec": 1.66,
+      "hasAudio": true,
+      "tags": {
+        "language": "en"
+      },
+      "contentKey": "184331c7318bdbd50fb96515581b2175",
+      "producedBy": "piper:en_US-lessac-medium+ffmpeg plate",
+      "licence": "MIT",
+      "nonCommercial": false,
+      "source": "The avatar stays yours.",
+      "width": 1920,
+      "height": 1080
+    }
+  ]
+}

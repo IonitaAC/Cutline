@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 1,
+  "providerId": "fixture-selftest",
+  "version": "1",
+  "note": "Synthetic self-test set, baked by tools/local-gen/bake-selftest.mjs. Proves the fixture seam without a GPU. NOT a substitute for real footage — see the script header.",
+  "entries": [
+    {
+      "file": "sel-mandelbrot-zoom.mp4",
+      "kind": "footage",
+      "durationSec": 8,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "dynamic",
+        "brightness": "mid",
+        "aspect": "16:9"
+      },
+      "producedBy": "ffmpeg lavfi: mandelbrot",
+      "licence": "CC0-1.0",
+      "nonCommercial": false,
+      "source": "high-frequency detail at every scale; worst case for caption legibility"
+    },
+    {
+      "file": "sel-bars-static.mp4",
+      "kind": "footage",
+      "durationSec": 8,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "static",
+        "brightness": "bright",
+        "aspect": "16:9"
+      },
+      "producedBy": "ffmpeg lavfi: smptehdbars",
+      "licence": "CC0-1.0",
+      "nonCommercial": false,
+      "source": "100% white and 0% black in one frame; breaks a scrim tuned on mid-grey"
+    },
+    {
+      "file": "sel-life-slow.mp4",
+      "kind": "footage",
+      "durationSec": 8,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "brightness": "dark",
+        "aspect": "16:9"
+      },
+      "producedBy": "ffmpeg lavfi: life",
+      "licence": "CC0-1.0",
+      "nonCommercial": false,
+      "source": "sparse bright detail on near-black; the low end of the exposure range"
+    },
+    {
+      "file": "sel-cellauto-dynamic.mp4",
+      "kind": "footage",
+      "durationSec": 8,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "dynamic",
+        "brightness": "bright",
+        "aspect": "16:9"
+      },
+      "producedBy": "ffmpeg lavfi: cellauto",
+      "licence": "CC0-1.0",
+      "nonCommercial": false,
+      "source": "continuous vertical scroll; motion under a lower-third"
+    },
+    {
+      "file": "sel-gradient-slow.mp4",
+      "kind": "footage",
+      "durationSec": 8,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "slow",
+        "brightness": "mid",
+        "aspect": "16:9"
+      },
+      "producedBy": "ffmpeg lavfi: gradients",
+      "licence": "CC0-1.0",
+      "nonCommercial": false,
+      "source": "the flattering case, closest to what the mocks already provide"
+    },
+    {
+      "file": "sel-testsrc-burntext.mp4",
+      "kind": "footage",
+      "durationSec": 8,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "dynamic",
+        "brightness": "mid",
+        "hasBurntText": true,
+        "aspect": "16:9"
+      },
+      "producedBy": "ffmpeg lavfi: testsrc2",
+      "licence": "CC0-1.0",
+      "nonCommercial": false,
+      "source": "testsrc2 carries its own burned-in counter; tests text over text"
+    },
+    {
+      "file": "sel-black-static.mp4",
+      "kind": "footage",
+      "durationSec": 8,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "static",
+        "brightness": "dark",
+        "aspect": "16:9"
+      },
+      "producedBy": "ffmpeg lavfi: color",
+      "licence": "CC0-1.0",
+      "nonCommercial": false,
+      "source": "near-black floor; the easiest possible caption background, as a control"
+    },
+    {
+      "file": "sel-white-static.mp4",
+      "kind": "footage",
+      "durationSec": 8,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "tags": {
+        "motion": "static",
+        "brightness": "bright",
+        "aspect": "16:9"
+      },
+      "producedBy": "ffmpeg lavfi: color",
+      "licence": "CC0-1.0",
+      "nonCommercial": false,
+      "source": "near-white ceiling; white type on this must fail the contrast gate"
+    }
+  ]
+}

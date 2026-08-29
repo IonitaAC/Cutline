@@ -1,0 +1,149 @@
+{
+  "manifestVersion": 1,
+  "caseId": "ledger-explainer",
+  "approvedAt": "2026-08-28T10:24:53.544Z",
+  "approvedBy": "ionit@IonitaPC",
+  "approvedWith": "scripts/golden.ts --approve",
+  "source": {
+    "runId": "golden-ledger-explainer",
+    "version": 1,
+    "prompt": "Explain how the licensing ledger records every playback of an avatar, who can audit it, and how consent is revoked. Audience is technical partners.",
+    "styleProfile": "product-explainer",
+    "language": "en",
+    "targetDurationSec": 35,
+    "musicBedId": "bed-calm-01",
+    "totalDurationSec": 34.668,
+    "sceneCount": 18,
+    "storyboardSha256": "ea9add6e6499efaece8b28142c99a9d187d0521451e6ea4e0a8c73bd43f47d84",
+    "compositionSha256": "3b54d19c9631d027192b1d938d5be7c67c16344e4270b3b50b0b10ad8bbd8b52"
+  },
+  "environment": {
+    "rendering": {
+      "platform": "win32",
+      "arch": "x64",
+      "chrome": "152.0.7928.2",
+      "hyperframes": "0.7.70",
+      "container": "none",
+      "adapters": "mock"
+    },
+    "measurement": {
+      "ffmpeg": "8.1.2-full_build-www.gyan.dev"
+    },
+    "informational": {
+      "node": "v24.15.0",
+      "hostname": "IonitaPC",
+      "dockerAvailable": true
+    }
+  },
+  "thresholds": {
+    "minSsim": 0.999,
+    "maxPeakDeviation": 24,
+    "maxMeanDeviation": 0.02,
+    "maxChangedPixelRatio": 0.0005,
+    "noiseFloor": 3
+  },
+  "frames": [
+    {
+      "index": 0,
+      "timeSec": 1.426,
+      "file": "frames/frame-00-at-1.426s.png",
+      "sha256": "91de400d2f091b3b7b8762dfc1d04a1e55e652108fff4bb8868f43898949bc1e",
+      "scene": {
+        "id": "s1",
+        "template": "title-card",
+        "startSec": 0,
+        "durationSec": 2.301,
+        "offsetSec": 1.426,
+        "windowSec": [
+          0.95,
+          1.901
+        ]
+      }
+    },
+    {
+      "index": 1,
+      "timeSec": 7.15,
+      "file": "frames/frame-01-at-7.15s.png",
+      "sha256": "360b0b8e6edb9cf0fa65326ca9126c5eff8690d0663a9fd3d192e69119cd02df",
+      "scene": {
+        "id": "s4",
+        "template": "broll-caption",
+        "startSec": 5.97,
+        "durationSec": 1.81,
+        "offsetSec": 1.18,
+        "windowSec": [
+          6.92,
+          7.38
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "timeSec": 11.73,
+      "file": "frames/frame-02-at-11.73s.png",
+      "sha256": "ab34ea9ac8d7b6cf0a2cc7b1bf0bb5b5050de74b70488fe0ea1ef25ceec2c7fe",
+      "scene": {
+        "id": "s6",
+        "template": "broll-caption",
+        "startSec": 10.55,
+        "durationSec": 1.81,
+        "offsetSec": 1.18,
+        "windowSec": [
+          11.5,
+          11.96
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "timeSec": 18.88,
+      "file": "frames/frame-03-at-18.88s.png",
+      "sha256": "1d753c94b42f278c7bccdbf24399536c38891e7ab704165c56d3e54ee1dbb029",
+      "scene": {
+        "id": "s10",
+        "template": "stat-punch",
+        "startSec": 17.7,
+        "durationSec": 1.81,
+        "offsetSec": 1.18,
+        "windowSec": [
+          18.65,
+          19.11
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "timeSec": 23.14,
+      "file": "frames/frame-04-at-23.14s.png",
+      "sha256": "5cac0cf889f323eff9e7ecd3a03c9077a814e0059b8706baa34bd4663a7e0727",
+      "scene": {
+        "id": "s12",
+        "template": "stat-punch",
+        "startSec": 21.64,
+        "durationSec": 2.45,
+        "offsetSec": 1.5,
+        "windowSec": [
+          22.59,
+          23.69
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "timeSec": 33.557,
+      "file": "frames/frame-05-at-33.557s.png",
+      "sha256": "6361a3fd40a1fa1670ae364b6d623269ffd69cd5e81db5e63cf5252be8854510",
+      "scene": {
+        "id": "s18",
+        "template": "outro-cta",
+        "startSec": 31.895,
+        "durationSec": 2.773,
+        "offsetSec": 1.662,
+        "windowSec": [
+          32.845,
+          34.268
+        ]
+      }
+    }
+  ]
+}

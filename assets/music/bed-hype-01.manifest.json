@@ -1,0 +1,38 @@
+{
+  "id": "bed-hype-01",
+  "path": "assets/music/bed-hype-01.wav",
+  "durationSec": 60,
+  "bpm": 124,
+  "downbeatOffsetMs": 0,
+  "timeSignature": 4,
+  "sections": [
+    {
+      "name": "intro",
+      "start": 0,
+      "energy": 0.3
+    },
+    {
+      "name": "build",
+      "start": 8,
+      "energy": 0.6
+    },
+    {
+      "name": "drop",
+      "start": 16,
+      "energy": 1
+    },
+    {
+      "name": "outro",
+      "start": 44,
+      "energy": 0.4
+    }
+  ],
+  "hits": [
+    16,
+    24,
+    32,
+    40
+  ],
+  "endBehavior": "resolve",
+  "license": "Synthesised by scripts/make-music.mjs. No rights reserved. Replace with a licensed bed for anything shipped."
+}

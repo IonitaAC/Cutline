@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cutline</title>
+<!--
+  One file, no framework, no build step.
+
+  This project has a single runtime dependency and CLAUDE.md asks before adding
+  another. A queue and two forms do not need a toolchain, and a build step
+  between the source and what runs is a thing to debug at exactly the moment
+  something else is already broken.
+-->
+<style>
+  :root {
+    --bg: #0b0f17;
+    --panel: #131a26;
+    --panel-2: #1a2331;
+    --line: #26303f;
+    --text: #e6ecf5;
+    --dim: #8fa0b8;
+    --accent: #5aa9ff;
+    --ok: #4ec9a5;
+    --warn: #e0b155;
+    --bad: #e0736d;
+    --mono: ui-monospace, "Cascadia Mono", "SF Mono", Menlo, Consolas, monospace;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 15px/1.55 -apple-system, "Segoe UI", Roboto, system-ui, sans-serif;
+  }
+  header {
+    padding: 18px 28px; border-bottom: 1px solid var(--line);
+    display: flex; align-items: baseline; gap: 16px;
+  }
+  header h1 { font-size: 16px; margin: 0; font-weight: 600; letter-spacing: .01em; }
+  header .sub { color: var(--dim); font-size: 13px; }
+  main { display: grid; grid-template-columns: 380px 1fr; gap: 0; align-items: start; }
+  .col { padding: 22px 28px; }
+  .col + .col { border-left: 1px solid var(--line); min-height: calc(100vh - 61px); }
+  /* One column under ~900px: the form is 380px fixed, so the queue was losing to
+     it on a laptop screen well before anything looked obviously broken. */
+  @media (max-width: 900px) {
+    main { grid-template-columns: 1fr; }
+    .col + .col { border-left: 0; border-top: 1px solid var(--line); min-height: 0; }
+  }
+  h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .08em; color: var(--dim); margin: 0 0 14px; font-weight: 600; }
+  label { display: block; margin: 0 0 13px; font-size: 13px; color: var(--dim); }
+  label span { display: block; margin-bottom: 5px; }
+  input, select, textarea, button {
+    font: inherit; color: var(--text); background: var(--panel-2);
+    border: 1px solid var(--line); border-radius: 6px; padding: 8px 10px; width: 100%;
+  }
+  textarea { min-height: 108px; resize: vertical; line-height: 1.5; }
+  input:focus, select:focus, textarea:focus { outline: 2px solid var(--accent); outline-offset: -1px; }
+  button {
+    background: var(--accent); color: #06121f; border: 0; font-weight: 600;
+    cursor: pointer; padding: 10px 14px;
+  }
+  button:disabled { opacity: .45; cursor: not-allowed; }
+  button.ghost { background: transparent; border: 1px solid var(--line); color: var(--text); font-weight: 500; }
+  .row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  /* Three controls in a two-column grid left "Render quality" stranded on its
+     own half-width line, which read as an afterthought rather than a setting. */
+  .row.three { grid-template-columns: repeat(3, 1fr); }
+  .row.three select { padding-left: 7px; }
+  .hint { font-size: 12px; color: var(--dim); margin: -8px 0 13px; }
+  .hint b { color: var(--accent); font-weight: 600; }
+  .hint.warn { color: var(--warn); }
+
+  /* Section labels in Settings. Eight vendor names in a flat column do not
+     answer "which of these do I need"; the pipeline's three asset kinds do. */
+  .credGroup {
+    font-size: 12px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase;
+    color: var(--dim); margin: 22px 0 10px; padding-bottom: 6px;
+    border-bottom: 1px solid var(--line);
+  }
+  .credGroup:first-child { margin-top: 4px; }
+
+  /* A provider row is one field and two buttons, not a two-column grid. Reusing
+     `.row` put Remove on a line of its own and stranded the status mid-row,
+     which was survivable at three providers and reads as broken at eight. */
+  .credHead {
+    display: flex; align-items: baseline; justify-content: space-between;
+    gap: 12px; margin-bottom: 9px;
+  }
+  .credControls { display: grid; grid-template-columns: 1fr auto auto; gap: 8px; }
+  .credControls button { padding: 9px 16px; }
+  /* Occupies exactly the Remove button's width on rows that have no Remove,
+     so every Save in a card lines up. */
+  .credSpacer { visibility: hidden; padding: 9px 16px; font-weight: 600; }
+  /* Voice / avatar chooser. Sits under the key it belongs to, because the two
+     questions - "can you authenticate" and "as whom" - are one setup step. */
+  .credPicker {
+    display: grid; grid-template-columns: 1fr auto; gap: 8px 10px;
+    align-items: center; margin-top: 10px;
+  }
+  .credPicker .hint { grid-column: 1 / -1; margin: 0 0 2px; }
+  .credPicker button { width: auto; padding: 9px 16px; }
+
+  /* A measure, not the whole window. The queue column is most of a 1400px screen
+     and cards stretched into all of it, so a stage line sat alone across a foot
+     of empty panel. Nothing here wants to be read edge to edge. */
+  #queue, #review { max-width: 880px; }
+  /* Tidying is not the loudest thing on the page. `button` is width:100% by
+     default, so "Clear N finished" rendered as a full-width bar above the work
+     it was offering to clear. */
+  .toolbar { display: flex; justify-content: flex-end; margin-bottom: 12px; }
+  .toolbar button { width: auto; padding: 6px 12px; font-size: 12.5px; }
+
+  .submitrow { display: grid; grid-template-columns: 1fr auto; gap: 10px; }
+  .submitrow button { width: 100%; }
+  /* The cost, before it is spent. Quiet by default — on mock and fixtures the
+     answer is nearly always zero, and a loud zero teaches people to ignore it
+     on the day it stops being zero. */
+  .est {
+    margin-top: 14px; border: 1px solid var(--line); border-radius: 8px;
+    background: var(--panel); padding: 12px 14px; font-size: 13px;
+  }
+  .est .big { font-size: 20px; font-weight: 600; letter-spacing: -.01em; }
+  .est .big.free { color: var(--ok); }
+  .est .big.spend { color: var(--warn); }
+  .est .big.over { color: var(--bad); }
+  .est dl { margin: 10px 0 0; display: grid; grid-template-columns: auto 1fr; gap: 3px 12px; }
+  .est dt { color: var(--dim); font-size: 12px; }
+  .est dd { margin: 0; font-family: var(--mono); font-size: 12px; }
+  .est .why { color: var(--dim); font-size: 12px; margin-top: 10px; line-height: 1.5; }
+
+  .job {
+    background: var(--panel); border: 1px solid var(--line); border-radius: 8px;
+    padding: 14px 16px; margin-bottom: 12px;
+  }
+  .job-top { display: flex; align-items: center; gap: 10px; margin-bottom: 6px; }
+  .job-title { font-weight: 600; font-size: 14px; flex: 1; word-break: break-word; }
+  .pill {
+    font-size: 11px; text-transform: uppercase; letter-spacing: .06em; font-weight: 700;
+    padding: 3px 8px; border-radius: 999px; white-space: nowrap;
+  }
+  .pill.queued     { background: #223047; color: var(--dim); }
+  .pill.composing,
+  .pill.rendering  { background: #1d3a55; color: var(--accent); }
+  .pill.done       { background: #17402f; color: var(--ok); }
+  .pill.blocked    { background: #40331a; color: var(--warn); }
+  .pill.failed,
+  .pill.interrupted{ background: #43201f; color: var(--bad); }
+  .pill.cancelled  { background: #2a2f38; color: var(--dim); }
+  .job-meta { font-size: 12px; color: var(--dim); font-family: var(--mono); }
+  .job-stage { font-size: 12.5px; color: var(--text); margin-top: 6px; opacity: .85; }
+  .job-actions { display: flex; gap: 8px; margin-top: 12px; flex-wrap: wrap; }
+  .job-actions button, .job-actions .btn { width: auto; padding: 7px 12px; font-size: 13px; }
+  /* The download is an <a download>, not a button — same-origin, streamed by the
+     browser, so a 90 MB render never lands in a tab's memory. It has to be told
+     to look like the buttons it sits beside. */
+  a.btn {
+    display: inline-block; text-decoration: none; border-radius: 6px;
+    font: inherit; font-weight: 600; cursor: pointer; padding: 10px 14px;
+    background: var(--accent); color: #06121f; border: 0;
+  }
+  a.btn.ghost { background: transparent; border: 1px solid var(--line); color: var(--text); font-weight: 500; }
+  a.btn.ghost:hover { border-color: var(--accent); color: var(--accent); }
+  .takeit { display: flex; align-items: center; gap: 12px; margin-top: 14px; }
+  .takeit .btn { padding: 7px 12px; font-size: 13px; }
+
+  .notice { border-radius: 6px; padding: 11px 13px; margin-top: 11px; font-size: 13px; }
+  .notice.blocked { background: #2a2312; border: 1px solid #4b3d1c; }
+  .notice.failed  { background: #2a1817; border: 1px solid #4b2523; }
+  /* Neither a warning nor an error: the file is fine, it is just behind. */
+  .notice.stale   { background: #16283a; border: 1px solid #2b4763; }
+  .notice pre {
+    margin: 8px 0 0; font-family: var(--mono); font-size: 11.5px; line-height: 1.5;
+    white-space: pre-wrap; word-break: break-word; max-height: 190px; overflow: auto;
+    color: var(--dim);
+  }
+  /* The pipeline's own message, kept but folded away. It is sixty lines of
+     HyperFrames trace on the commonest failure, and the sentence above it is
+     the part a person acts on. */
+  /* The linter's findings, lifted out of the log so the blocking one is the
+     thing you see first. Spec §6. */
+  .findings { list-style: none; margin: 9px 0 0; padding: 0; }
+  .findings li {
+    border-left: 2px solid var(--line); padding: 0 0 0 10px; margin: 0 0 8px;
+    font-size: 12.5px; line-height: 1.5;
+  }
+  .findings li:last-child { margin-bottom: 0; }
+  .notice.blocked > .findings li { border-left-color: var(--warn); }
+  .notice.failed > .findings li { border-left-color: var(--bad); }
+  .findings .rule { font-family: var(--mono); font-size: 11.5px; color: var(--accent); }
+  .findings .scene { font-family: var(--mono); font-size: 11.5px; color: var(--dim); }
+  .notice details { margin-top: 9px; }
+  .notice summary {
+    cursor: pointer; font-size: 12px; color: var(--dim); user-select: none;
+  }
+  .notice summary:hover { color: var(--text); }
+  .empty { color: var(--dim); font-size: 14px; padding: 30px 0; text-align: center; }
+  a { color: var(--accent); }
+
+  /* preview */
+  dialog {
+    background: var(--panel); color: var(--text); border: 1px solid var(--line);
+    border-radius: 10px; padding: 0; width: min(940px, 94vw); max-height: 92vh;
+  }
+  dialog::backdrop { background: rgba(4,7,12,.72); }
+  .dlg-head {
+    display: flex; align-items: center; gap: 12px;
+    padding: 14px 18px; border-bottom: 1px solid var(--line);
+  }
+  .dlg-head h3 { margin: 0; font-size: 14px; font-weight: 600; flex: 1; }
+  .dlg-body { padding: 18px; overflow: auto; max-height: calc(92vh - 58px); }
+  video { width: 100%; border-radius: 8px; background: #000; display: block; }
+  .scrub { display: flex; align-items: center; gap: 12px; margin: 12px 0 4px; }
+  .scrub input[type=range] { flex: 1; padding: 0; }
+  .stamp { font-family: var(--mono); font-size: 13px; color: var(--accent); min-width: 62px; }
+  .editrow { display: flex; gap: 8px; margin-top: 6px; }
+  .editrow input { flex: 1; }
+  .editrow button { width: auto; white-space: nowrap; }
+  .cost { font-size: 12px; color: var(--dim); margin-top: 8px; }
+  .cost b { color: var(--ok); }
+  /* tabs + review */
+  .tabs { display: flex; gap: 6px; margin-bottom: 16px; }
+  .tabs button {
+    width: auto; background: transparent; border: 1px solid var(--line);
+    color: var(--dim); font-weight: 600; font-size: 12px; text-transform: uppercase;
+    letter-spacing: .06em; padding: 7px 13px;
+  }
+  .tabs button.on { background: var(--panel-2); color: var(--text); border-color: var(--accent); }
+  .rcase { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; margin-bottom: 12px; }
+  .rcase h4 { margin: 0 0 3px; font-size: 14px; }
+  .rslot { display: flex; align-items: center; gap: 9px; margin-top: 10px; flex-wrap: wrap; }
+  .rslot .name { font-size: 13px; min-width: 120px; color: var(--dim); }
+  .rslot button { width: auto; padding: 5px 12px; font-size: 12.5px; }
+  .rslot .verdict { font-size: 12px; font-family: var(--mono); }
+  .verdict.pass { color: var(--ok); }
+  .verdict.fail { color: var(--bad); }
+  .verdict.stale { color: var(--warn); }
+  .verdict.none { color: var(--dim); }
+  pre.log {
+    font-family: var(--mono); font-size: 11.5px; line-height: 1.5; white-space: pre-wrap;
+    word-break: break-word; background: var(--bg); border: 1px solid var(--line);
+    border-radius: 6px; padding: 12px; max-height: 320px; overflow: auto; color: var(--dim);
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Cutline</h1>
+  <span class="sub" id="serverInfo">connecting…</span>
+</header>
+
+<main>
+  <section class="col">
+    <h2>New job</h2>
+    <form id="jobForm">
+      <label>
+        <span>Prompt or script</span>
+        <textarea id="prompt" required
+          placeholder="Platform launch for a verified digital identity product. Every avatar is tied to a real person, every use is recorded, and the talent is paid automatically."></textarea>
+      </label>
+      <div class="hint" id="suggestHint">The suggested duration comes from how many claims the script actually carries.</div>
+
+      <div class="row">
+        <label><span>Style</span><select id="styleProfile"></select></label>
+        <label><span>Duration (s)</span><input id="durationSec" type="number" min="30" max="120" step="1" value="30"></label>
+      </div>
+      <!-- Why this profile, in the profile's own words. A pick you cannot
+           understand is a pick you cannot correct. -->
+      <div class="hint" id="styleHint">The style and the music bed follow the brief until you pick your own.</div>
+      <div class="row">
+        <label><span>Music bed</span><select id="musicBedId"></select></label>
+        <label><span>Preset</span><select id="adapterPreset"></select></label>
+      </div>
+      <!-- One control per asset kind, because bring-your-own-keys means people
+           arrive with combinations - Runway footage and ElevenLabs speech - and
+           naming every pairing as a preset is a combinatorial explosion. The
+           preset above is a shortcut that fills these three; these three are
+           what actually gets sent. -->
+      <div class="row three">
+        <label><span>Footage</span><select id="providerFootage"></select></label>
+        <label><span>Voice</span><select id="providerVoice"></select></label>
+        <label><span>Avatar</span><select id="providerAvatar"></select></label>
+      </div>
+      <div class="hint" id="adapterHint"></div>
+      <div class="row three">
+        <label><span>Language</span>
+          <select id="language">
+            <option value="en" selected>en</option>
+            <option value="ro">ro</option>
+          </select>
+        </label>
+        <label><span>Aspect</span>
+          <select id="aspect">
+            <option value="16:9" selected>16:9</option>
+            <!--
+              Enabled 26 Aug 2026. Until then the manifests carried 9:16 and the
+              templates did not, so it composed and looked wrong - and quietly,
+              because centred templates survive an aspect change and only the
+              speech shots came out broken. split-focus now splits along the
+              frame's long axis instead of always sideways, and data-aspect on
+              #root is what lets a template ask. Verified on mock media.
+            -->
+            <option value="9:16">9:16 - vertical</option>
+          </select>
+        </label>
+        <label><span>Render quality</span>
+          <select id="quality">
+            <option value="draft" selected>draft</option>
+            <option value="standard">standard</option>
+            <option value="high">high</option>
+          </select>
+        </label>
+      </div>
+      <div class="hint" id="qualityHint">Draft is right for judging pacing, copy and hook — none of them change with encoder effort.</div>
+      <div class="submitrow">
+        <button type="submit" id="submitBtn">Queue it</button>
+        <button type="button" class="ghost" id="estimateBtn">What will it cost?</button>
+      </div>
+      <div id="estimate"></div>
+    </form>
+  </section>
+
+  <section class="col">
+    <div class="tabs" role="tablist">
+      <button id="tabQueue" class="on" role="tab" aria-selected="true" aria-controls="queue">Queue <span id="queueCount"></span></button>
+      <button id="tabReview" role="tab" aria-selected="false" aria-controls="review">Review <span id="reviewCount"></span></button>
+      <button id="tabSettings" role="tab" aria-selected="false" aria-controls="settings">Settings</button>
+    </div>
+    <div id="queue"><div class="empty">Nothing queued yet.</div></div>
+    <div id="review" hidden></div>
+
+    <!--
+      Settings - provider API keys.
+
+      Keys are stored on this machine, in the OS config directory, and this tool
+      never sends them anywhere: there is no server to send them to. The panel
+      shows whether a provider is configured and the last four characters, and no
+      route returns a key, so nothing here can put one on a shared screen or in a
+      screenshot.
+
+      Providers are listed before their adapters exist, on purpose. A key can be
+      pasted today and used the day the integration lands; a settings screen that
+      appears only after the integration is one nobody can prepare.
+    -->
+    <div id="settings" hidden>
+      <p class="hint" id="credHint"></p>
+      <div id="credList"></div>
+    </div>
+  </section>
+</main>
+
+<dialog id="previewDlg">
+  <div class="dlg-head">
+    <h3 id="dlgTitle">Preview</h3>
+    <button class="ghost" style="width:auto" id="dlgClose">Close</button>
+  </div>
+  <div class="dlg-body" id="dlgBody"></div>
+</dialog>
+
+<script type="module" src="/app.js"></script>
+</body>
+</html>

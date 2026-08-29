@@ -1,0 +1,71 @@
+{
+  "id": "talking-head",
+  "durationPolicy": "vo_driven",
+  "durationRange": {
+    "min": 1.5,
+    "max": 30
+  },
+  "requires": [
+    {
+      "kind": "avatar",
+      "count": 1
+    }
+  ],
+  "optional": [
+    {
+      "kind": "voice",
+      "count": 1
+    }
+  ],
+  "textSlots": {
+    "lowerThirdName": {
+      "maxChars": 40,
+      "maxLines": 1,
+      "autoFit": true,
+      "minFontPx": 24,
+      "scaleKey": "subtitle",
+      "widthPct": 0.34,
+      "nowrap": true
+    },
+    "lowerThirdRole": {
+      "maxChars": 60,
+      "maxLines": 1,
+      "autoFit": true,
+      "minFontPx": 18,
+      "scaleKey": "kicker",
+      "widthPct": 0.34,
+      "nowrap": true,
+      "uppercase": true
+    },
+    "caption": {
+      "maxChars": 90,
+      "maxLines": 2,
+      "autoFit": true,
+      "minFontPx": 26,
+      "scaleKey": "caption",
+      "widthPct": 0.7
+    }
+  },
+  "allowedTransitionsIn": [
+    "cut",
+    "fade",
+    "blur-cross"
+  ],
+  "layouts": {
+    "16:9": {
+      "captionAnchor": "lower-third"
+    },
+    "9:16": {
+      "safeBox": {
+        "x": 60,
+        "y": 160
+      },
+      "captionAnchor": "lower-third"
+    }
+  },
+  "tracks": {
+    "background": 0,
+    "overlay": 1,
+    "text": 2
+  }
+}

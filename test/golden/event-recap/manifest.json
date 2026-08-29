@@ -1,0 +1,149 @@
+{
+  "manifestVersion": 1,
+  "caseId": "event-recap",
+  "approvedAt": "2026-08-28T10:25:13.191Z",
+  "approvedBy": "ionit@IonitaPC",
+  "approvedWith": "scripts/golden.ts --approve",
+  "source": {
+    "runId": "golden-event-recap",
+    "version": 1,
+    "prompt": "Recap of the developer conference. Live demos put the verification flow on stage for the first time. Three partners shipped integrations during the week. The creator programme opened to applications on the closing day.",
+    "styleProfile": "rapid-trailer",
+    "language": "en",
+    "targetDurationSec": 75,
+    "musicBedId": "bed-hype-01",
+    "totalDurationSec": 75.48,
+    "sceneCount": 42,
+    "storyboardSha256": "4a3c008da2f61adce5b8992dfaa65b361912d7ec5c85205a972f9aa0b31570ed",
+    "compositionSha256": "465f54cc80a6358d3d6d108b15355b857ff1302ac22de490bba601ebe1a17e19"
+  },
+  "environment": {
+    "rendering": {
+      "platform": "win32",
+      "arch": "x64",
+      "chrome": "152.0.7928.2",
+      "hyperframes": "0.7.70",
+      "container": "none",
+      "adapters": "mock"
+    },
+    "measurement": {
+      "ffmpeg": "8.1.2-full_build-www.gyan.dev"
+    },
+    "informational": {
+      "node": "v24.15.0",
+      "hostname": "IonitaPC",
+      "dockerAvailable": true
+    }
+  },
+  "thresholds": {
+    "minSsim": 0.999,
+    "maxPeakDeviation": 24,
+    "maxMeanDeviation": 0.02,
+    "maxChangedPixelRatio": 0.0005,
+    "noiseFloor": 3
+  },
+  "frames": [
+    {
+      "index": 0,
+      "timeSec": 1.013,
+      "file": "frames/frame-00-at-1.013s.png",
+      "sha256": "a3896bbc8d37c9c9a6e14151bd285f5126e3840a52ff79611f4dc152f3b70a93",
+      "scene": {
+        "id": "s1",
+        "template": "title-card",
+        "startSec": 0,
+        "durationSec": 1.475,
+        "offsetSec": 1.013,
+        "windowSec": [
+          0.95,
+          1.075
+        ]
+      }
+    },
+    {
+      "index": 1,
+      "timeSec": 10.896,
+      "file": "frames/frame-01-at-10.896s.png",
+      "sha256": "2a7ebff11fd4b4beb7e5519480729ca86520b178a2429a115a47d5d5a21ec44a",
+      "scene": {
+        "id": "s5",
+        "template": "broll-caption",
+        "startSec": 9.871,
+        "durationSec": 1.5,
+        "offsetSec": 1.025,
+        "windowSec": [
+          10.821,
+          10.971
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "timeSec": 25.769,
+      "file": "frames/frame-02-at-25.769s.png",
+      "sha256": "871dae6b2dd6413b8687d0c0125f88063312682cb405d06c1a192f1fbc11b8f2",
+      "scene": {
+        "id": "s10",
+        "template": "split-focus",
+        "startSec": 22.373,
+        "durationSec": 6.241,
+        "offsetSec": 3.396,
+        "windowSec": [
+          23.323,
+          28.214
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "timeSec": 46.99,
+      "file": "frames/frame-03-at-46.99s.png",
+      "sha256": "e0fd46388e794903ec51504c0a8b4de9ee7074c5bf86ebfa47ae9d866208aafd",
+      "scene": {
+        "id": "s21",
+        "template": "stat-punch",
+        "startSec": 46.015,
+        "durationSec": 1.4,
+        "offsetSec": 0.975,
+        "windowSec": [
+          46.965,
+          47.015
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "timeSec": 60.062,
+      "file": "frames/frame-04-at-60.062s.png",
+      "sha256": "be3c8114e0c94d222c088b067aca24f399e7226b13d0524a9779716085b1cc09",
+      "scene": {
+        "id": "s31",
+        "template": "stat-punch",
+        "startSec": 59.087,
+        "durationSec": 1.4,
+        "offsetSec": 0.975,
+        "windowSec": [
+          60.037,
+          60.087
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "timeSec": 74.255,
+      "file": "frames/frame-05-at-74.255s.png",
+      "sha256": "5a27630f17595295d9aba7c6eceeaf09b514f22b1584c3a467f704d5a37ab9c6",
+      "scene": {
+        "id": "s42",
+        "template": "outro-cta",
+        "startSec": 72.48,
+        "durationSec": 3,
+        "offsetSec": 1.775,
+        "windowSec": [
+          73.43,
+          75.08
+        ]
+      }
+    }
+  ]
+}

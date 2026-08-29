@@ -1,0 +1,87 @@
+{
+  "id": "rapid-trailer",
+  "label": "Rapid Trailer",
+  "selector": {
+    "blurb": "Hardest cuts in the set, built for a scroll. For social, hype and short teasers.",
+    "keywords": {
+      "en": ["fast", "rapid", "punchy", "hype", "social", "reel", "short", "snappy", "energetic", "recap", "highlights", "quick"],
+      "ro": ["rapid", "scurt", "energic", "social", "recapitulare", "highlights", "dinamic", "ritm"]
+    }
+  },
+
+  "canvas": {
+    "background": "#05050A",
+    "accent": "#FF2D55",
+    "scrimRadial": "radial-gradient(circle at 50% 46%, rgba(0,0,0,0.06) 0%, rgba(0,0,0,0.80) 100%)"
+  },
+
+  "pacing": {
+    "baseShotSec": 0.9,
+    "weightMultipliers": { "short": 0.6, "medium": 1.0, "long": 1.8 },
+    "curve": [[0.0, 1.25], [0.12, 1.0], [0.35, 0.8], [0.6, 0.7], [0.82, 0.78], [1.0, 1.5]],
+    "energyInfluence": 0.4,
+    "beatQuantizeToleranceMs": 90,
+    "quantizeTo": "beat",
+    "voPadSec": 0.2,
+
+    "durationRangeOverrides": {
+      "title-card": { "min": 0.8, "max": 2.0 },
+      "broll-caption": { "min": 0.6, "max": 2.2 },
+      "stat-punch": { "min": 0.5, "max": 1.4 },
+      "split-focus": { "min": 1.2, "max": 6.0 },
+      "talking-head": { "min": 1.0, "max": 8.0 },
+      "outro-cta": { "min": 1.8, "max": 3.0 }
+    }
+  },
+
+  "transitions": {
+    "budgetPer30s": 4,
+    "defaultDurationSec": 0.14,
+    "table": [
+      { "from": "*", "to": "stat-punch", "use": "flash-white", "durationSec": 0.12 },
+      { "from": "stat-punch", "to": "*", "use": "cut" },
+      { "from": "*", "to": "outro-cta", "use": "flash-white", "durationSec": 0.15 },
+      { "from": "*", "to": "*", "use": "cut" }
+    ]
+  },
+
+  "type": {
+    "family": "'Inter', system-ui, sans-serif",
+    "scale": { "title": 96, "subtitle": 42, "caption": 40, "kicker": 24, "stat": 220 },
+    "weights": { "title": 800, "subtitle": 600, "caption": 700, "stat": 900 },
+    "tracking": { "title": "-0.03em", "stat": "-0.05em" },
+    "color": "#FFFFFF",
+    "scrim": "linear-gradient(transparent 35%, rgba(0,0,0,0.75) 100%)",
+    "autoFit": { "minScale": 0.65, "maxLines": 2 },
+    "safeBoxPct": { "x": 6.25, "y": 7.4 },
+    "minOnScreenSec": { "floor": 0.45, "perWord": 0.16 }
+  },
+
+  "grade": {
+    "location": "ffmpeg",
+    "lut": "assets/luts/warm-cinematic.cube",
+    "strength": 1.0,
+    "previewApprox": "contrast(1.12) saturate(1.18) brightness(0.97)"
+  },
+
+  "audio": {
+    "targetLufs": -14,
+    "musicGainDb": -14,
+    "duck": { "amountDb": -10, "attackMs": 120, "releaseMs": 260 },
+    "voGainDb": -3,
+    "sfxOnlyAtBoundaries": true,
+    "sfxSet": "trailer-impact",
+    "sfxGainDb": -12,
+    "musicEndsWith": "resolve"
+  },
+
+  "lint": {
+    "maxTextChars": 34,
+    "maxGenerativeClips": 24,
+    "minShotSec": 1.08,
+    "maxStaticShotSec": 3.0,
+    "maxSimultaneousTextElements": 2,
+    "hookMustLandBySec": 1.5,
+    "maxConsecutiveSameTemplate": 3
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 1,
+  "meta": {
+    "title": "Humans.ai — trailer",
+    "targetDurationSec": 30,
+    "language": "en",
+    "aspect": "16:9",
+    "styleProfile": "rapid-trailer",
+    "musicBedId": "bed-hype-01"
+  },
+  "scenes": [
+    {
+      "id": "s1", "intent": "hook", "weight": "short", "emphasis": "high", "vo": null,
+      "note": "Silent open. Two text elements, not three.",
+      "template": "title-card",
+      "slots": { "kicker": "HUMANS.AI", "title": "Identity, verifiable" },
+      "generate": []
+    },
+    {
+      "id": "s2", "intent": "claim", "weight": "medium", "emphasis": "medium", "vo": null,
+      "template": "broll-caption",
+      "slots": { "caption": "One avatar, one identity", "captionPosition": "center" },
+      "generate": [
+        {
+          "kind": "footage",
+          "prompt": "Close-up of a digital face forming out of cool light particles, black background, very slow camera move",
+          "options": { "requestedDurationSec": 3, "motion": "slow", "aspect": "16:9" },
+          "assetId": null, "jobId": null
+        }
+      ]
+    },
+    {
+      "id": "s3", "intent": "context", "weight": "short", "emphasis": "medium", "vo": null,
+      "template": "broll-caption",
+      "slots": { "caption": "Dozens of campaigns, one face", "captionPosition": "center" },
+      "generate": [
+        {
+          "kind": "footage",
+          "prompt": "Grid of screens showing the same advert in different languages, cool studio light, high contrast, fast cutting",
+          "options": { "requestedDurationSec": 3, "motion": "dynamic", "aspect": "16:9" },
+          "assetId": null, "jobId": null
+        }
+      ]
+    },
+    {
+      "id": "s4", "intent": "emphasis", "weight": "short", "emphasis": "high", "vo": null,
+      "note": "Pacing instrument. Breaks the b-roll run without costing a clip.",
+      "template": "stat-punch",
+      "slots": { "headline": "3.2M", "support": "avatars generated" },
+      "generate": []
+    },
+    {
+      "id": "s5", "intent": "proof", "weight": "medium", "emphasis": "medium", "vo": null,
+      "template": "broll-caption",
+      "slots": { "caption": "Every playback leaves a trace", "captionPosition": "center" },
+      "generate": [
+        {
+          "kind": "footage",
+          "prompt": "Lines of code scrolling across a transaction ledger, cool blue light, shallow depth of field, dark background",
+          "options": { "requestedDurationSec": 3, "motion": "dynamic", "aspect": "16:9" },
+          "assetId": null, "jobId": null
+        }
+      ]
+    },
+    {
+      "id": "s6", "intent": "claim", "weight": "short", "emphasis": "medium", "vo": null,
+      "template": "broll-caption",
+      "slots": { "caption": "Rights stay with the person", "captionPosition": "center" },
+      "generate": [
+        {
+          "kind": "footage",
+          "prompt": "Hands signing a digital contract on a tablet, warm side light, shallow depth of field, neutral background",
+          "options": { "requestedDurationSec": 3, "motion": "slow", "aspect": "16:9" },
+          "assetId": null, "jobId": null
+        }
+      ]
+    },
+    {
+      "id": "s7", "intent": "emphasis", "weight": "short", "emphasis": "high", "vo": null,
+      "template": "stat-punch",
+      "slots": { "headline": "0 clones", "support": "without consent" },
+      "generate": []
+    },
+    {
+      "id": "s8", "intent": "proof", "weight": "medium", "emphasis": "medium",
+      "vo": "The avatar stays yours, in every campaign.",
+      "note": "The only vo_driven scene. It locks time, which is why there is one.",
+      "template": "split-focus",
+      "slots": { "caption": "Owned, not borrowed", "layout": "60-40", "avatarSide": "left" },
+      "generate": [
+        {
+          "kind": "avatar",
+          "script": "The avatar stays yours, in every campaign.",
+          "options": { "voiceId": "default", "language": "en", "tone": "energetic" },
+          "assetId": null, "jobId": null
+        },
+        {
+          "kind": "footage",
+          "prompt": "A control panel listing active licences, slow vertical scroll, large type, dark background, cool light",
+          "options": { "requestedDurationSec": 4, "motion": "slow", "aspect": "16:9" },
+          "assetId": null, "jobId": null
+        }
+      ]
+    },
+    {
+      "id": "s9", "intent": "context", "weight": "short", "emphasis": "medium", "vo": null,
+      "template": "broll-caption",
+      "slots": { "caption": "Not the platform", "captionPosition": "center" },
+      "generate": [
+        {
+          "kind": "footage",
+          "prompt": "Server rack seen from below looking up, blinking green lights, static camera, wide perspective, strong contrast",
+          "options": { "requestedDurationSec": 3, "motion": "static", "aspect": "16:9" },
+          "assetId": null, "jobId": null
+        }
+      ]
+    },
+    {
+      "id": "s10", "intent": "claim", "weight": "medium", "emphasis": "medium", "vo": null,
+      "template": "broll-caption",
+      "slots": { "caption": "Generate in seconds", "captionPosition": "center" },
+      "generate": [
+        {
+          "kind": "footage",
+          "prompt": "A video generation interface producing new frames in real time, fast motion, cool palette, dark background",
+          "options": { "requestedDurationSec": 3, "motion": "dynamic", "aspect": "16:9" },
+          "assetId": null, "jobId": null
+        }
+      ]
+    },
+    {
+      "id": "s11", "intent": "emphasis", "weight": "short", "emphasis": "high", "vo": null,
+      "template": "stat-punch",
+      "slots": { "headline": "12 languages", "support": "one source" },
+      "generate": []
+    },
+    {
+      "id": "s12", "intent": "proof", "weight": "medium", "emphasis": "medium", "vo": null,
+      "template": "broll-caption",
+      "slots": { "caption": "Publish the same day", "captionPosition": "center" },
+      "generate": [
+        {
+          "kind": "footage",
+          "prompt": "Phone showing a video post rising through a feed, slow vertical motion, neon light, dark background",
+          "options": { "requestedDurationSec": 3, "motion": "dynamic", "aspect": "16:9" },
+          "assetId": null, "jobId": null
+        }
+      ]
+    },
+    {
+      "id": "s13", "intent": "cta", "weight": "medium", "emphasis": "high", "vo": null,
+      "template": "outro-cta",
+      "slots": { "tagline": "Identity owned by people", "cta": "humans.ai" },
+      "generate": []
+    }
+  ]
+}

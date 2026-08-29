@@ -1,0 +1,36 @@
+{
+  "id": "bed-calm-01",
+  "path": "assets/music/bed-calm-01.wav",
+  "durationSec": 60,
+  "bpm": 90,
+  "downbeatOffsetMs": 0,
+  "timeSignature": 4,
+  "sections": [
+    {
+      "name": "intro",
+      "start": 0,
+      "energy": 0.2
+    },
+    {
+      "name": "body",
+      "start": 10,
+      "energy": 0.45
+    },
+    {
+      "name": "lift",
+      "start": 34,
+      "energy": 0.65
+    },
+    {
+      "name": "outro",
+      "start": 50,
+      "energy": 0.25
+    }
+  ],
+  "hits": [
+    10,
+    34
+  ],
+  "endBehavior": "fade",
+  "license": "Synthesised by scripts/make-music.mjs. No rights reserved. Replace with a licensed bed for anything shipped."
+}

@@ -1,0 +1,89 @@
+/* talking-head — the person saying the thing. */
+
+.clip--talking-head .th {
+  position: absolute;
+  inset: 0;
+  --lt-x: var(--safe-x);
+  --lt-y: var(--safe-y);
+}
+
+.clip--talking-head .th__video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: var(--track-background);
+}
+
+.clip--talking-head .th__scrim {
+  position: absolute;
+  inset: 0;
+  background: var(--hf-scrim);
+  z-index: var(--track-overlay);
+}
+
+.clip--talking-head .th__lower-third {
+  position: absolute;
+  left: var(--lt-x);
+  bottom: calc(var(--lt-y) + 40px);
+  z-index: var(--track-text);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding-left: 22px;
+  border-left: 5px solid var(--hf-accent);
+  transform-origin: left center;
+}
+
+.clip--talking-head .th__name {
+  line-height: 1.1;
+  white-space: nowrap;
+}
+
+.clip--talking-head .th__role {
+  line-height: 1.2;
+  opacity: 0.74;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+/*
+ * Burn-in caption rail. Populated from the VO by the retime pass (plan §8 step
+ * 7) in Phase 2 — in Phase 1 the container renders empty and the composer warns.
+ */
+.clip--talking-head .th__captions {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: var(--safe-y);
+  width: 70%;
+  text-align: center;
+  z-index: var(--track-text);
+  line-height: 1.28;
+}
+
+/*
+ * Portrait stacks what landscape sets side by side.
+ *
+ * In 16:9 the lower-third sits at `left: var(--safe-x)` and the caption rail is
+ * 70% of the frame centred, so at 1920 wide the caption band starts at x=288
+ * and the name plate never reaches it. At 1080 the same 70% starts at x=162,
+ * the name plate is still ~250px wide from x=60, and the caption wraps to two
+ * lines — so it is drawn straight through "Andrei Ionita / PRODUCT LEAD".
+ *
+ * Measured on the composed frame: name 40px at line-height 1.1, role 22px at
+ * 1.2, 6px gap — about 76px of plate, sitting 40px above the safe box, so it
+ * reaches ~116px up. 150px clears it with room and is a variable rather than a
+ * literal so a style profile with larger type can raise it without touching
+ * this file.
+ *
+ * This is the first rule to hang off the `data-aspect` hook `document.ts` has
+ * emitted since 26 August; split-focus solved its own portrait problem in
+ * `splitGeometry` because absolute left/width cannot be reached from CSS.
+ */
+#root[data-aspect="9:16"] .clip--talking-head .th__captions {
+  bottom: calc(var(--safe-y) + var(--th-caption-clearance, 150px));
+  /* A narrow frame wants more of its own width; 70% of 1080 wraps too early. */
+  width: 88%;
+}

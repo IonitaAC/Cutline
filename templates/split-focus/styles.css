@@ -1,0 +1,101 @@
+/* split-focus — "here is what I mean". Avatar on one side, the referent on the other. */
+
+.clip--split-focus .sf {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-columns: var(--split-tracks);
+  overflow: hidden;
+}
+
+.clip--split-focus .sf__pane {
+  position: relative;
+  overflow: hidden;
+  z-index: var(--track-background);
+}
+
+/*
+ * Panes are empty containers now: the videos are hoisted to top-level timed
+ * elements and positioned from the same geometry (see render.ts). What is left
+ * here is the missing-asset plate.
+ */
+.clip--split-focus .sf__pane > .hf-missing {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* Ordering is set by grid position so the DOM order stays avatar-then-visual. */
+.clip--split-focus .sf--avatar-left .sf__pane--avatar { grid-column: 1; }
+.clip--split-focus .sf--avatar-left .sf__pane--visual { grid-column: 2; }
+.clip--split-focus .sf--avatar-right .sf__pane--avatar { grid-column: 2; }
+.clip--split-focus .sf--avatar-right .sf__pane--visual { grid-column: 1; }
+
+/*
+ * Portrait stacks instead of splitting sideways.
+ *
+ * 60-40 across 1080px of a 1920-tall frame is two slivers; the same share taken
+ * top-to-bottom is the shot this template means. `render.ts` sets `--split-tracks`
+ * from the frame, so only the axis changes here — the shares, the slot and the
+ * seam all keep their meaning. `grid-column` is reset to `auto` before `grid-row`
+ * is set, or the landscape rules above would still place both panes in column 1.
+ */
+.clip--split-focus .sf--stacked {
+  grid-template-columns: none;
+  grid-template-rows: var(--split-tracks);
+}
+.clip--split-focus .sf--stacked .sf__pane { grid-column: auto; }
+.clip--split-focus .sf--stacked.sf--avatar-left .sf__pane--avatar { grid-row: 1; }
+.clip--split-focus .sf--stacked.sf--avatar-left .sf__pane--visual { grid-row: 2; }
+.clip--split-focus .sf--stacked.sf--avatar-right .sf__pane--avatar { grid-row: 2; }
+.clip--split-focus .sf--stacked.sf--avatar-right .sf__pane--visual { grid-row: 1; }
+
+.clip--split-focus .sf__seam {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: var(--seam);
+  width: 3px;
+  background: var(--hf-accent);
+  opacity: 0.9;
+  z-index: var(--track-overlay);
+  transform-origin: center top;
+}
+
+/* The seam runs along the split, so in portrait it is a horizontal rule. */
+.clip--split-focus .sf--stacked .sf__seam {
+  top: var(--seam);
+  bottom: auto;
+  left: 0;
+  right: 0;
+  width: auto;
+  height: 3px;
+  transform-origin: left center;
+}
+
+.clip--split-focus .sf__caption-band {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 40px var(--safe-x) var(--safe-y);
+  background: var(--hf-scrim);
+  z-index: var(--track-text);
+}
+
+/*
+ * Centred in the band, not left-aligned against the seam. Workbook item 2.
+ *
+ * This one had no `text-align` at all, so it inherited `left` — and the band
+ * spans the whole frame while the box is 64% of it, which put every split-focus
+ * caption under the *left* panel regardless of which half it described. On a
+ * 60-40 layout with the avatar on the left, the caption sat over the face.
+ */
+.clip--split-focus .sf__caption {
+  line-height: 1.24;
+  max-width: 64%;
+  margin: 0 auto;
+  text-align: center;
+  text-wrap: balance;
+}

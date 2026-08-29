@@ -1,0 +1,149 @@
+{
+  "manifestVersion": 1,
+  "caseId": "platform-launch",
+  "approvedAt": "2026-08-28T10:24:19.314Z",
+  "approvedBy": "ionit@IonitaPC",
+  "approvedWith": "scripts/golden.ts --approve",
+  "source": {
+    "runId": "golden-platform-launch",
+    "version": 1,
+    "prompt": "Launch trailer for the Humans.ai platform: verifiable digital identity, one licensed avatar across several campaigns, rights stay with the real person.",
+    "styleProfile": "rapid-trailer",
+    "language": "en",
+    "targetDurationSec": 30,
+    "musicBedId": "bed-hype-01",
+    "totalDurationSec": 29.032,
+    "sceneCount": 16,
+    "storyboardSha256": "63e15d35c75e6d48029ca3f41bea9498b9396636950a1606b61809ad69602cfc",
+    "compositionSha256": "7450555c7b94bda3a250f0411f22383e3f690b3c80a3e1978e3766f6b2cd22ea"
+  },
+  "environment": {
+    "rendering": {
+      "platform": "win32",
+      "arch": "x64",
+      "chrome": "152.0.7928.2",
+      "hyperframes": "0.7.70",
+      "container": "none",
+      "adapters": "mock"
+    },
+    "measurement": {
+      "ffmpeg": "8.1.2-full_build-www.gyan.dev"
+    },
+    "informational": {
+      "node": "v24.15.0",
+      "hostname": "IonitaPC",
+      "dockerAvailable": true
+    }
+  },
+  "thresholds": {
+    "minSsim": 0.999,
+    "maxPeakDeviation": 24,
+    "maxMeanDeviation": 0.02,
+    "maxChangedPixelRatio": 0.0005,
+    "noiseFloor": 3
+  },
+  "frames": [
+    {
+      "index": 0,
+      "timeSec": 1.121,
+      "file": "frames/frame-00-at-1.121s.png",
+      "sha256": "1c2558d73f9ed673eebb1ad6a3e2f6c68255943cf1fe1e9b269a959db621b17d",
+      "scene": {
+        "id": "s1",
+        "template": "title-card",
+        "startSec": 0,
+        "durationSec": 1.692,
+        "offsetSec": 1.121,
+        "windowSec": [
+          0.95,
+          1.292
+        ]
+      }
+    },
+    {
+      "index": 1,
+      "timeSec": 5.451,
+      "file": "frames/frame-01-at-5.451s.png",
+      "sha256": "521340660158119b668ced870a205147d14def81ff12d19439f9c81011eee715",
+      "scene": {
+        "id": "s4",
+        "template": "broll-caption",
+        "startSec": 4.426,
+        "durationSec": 1.5,
+        "offsetSec": 1.025,
+        "windowSec": [
+          5.376,
+          5.526
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "timeSec": 13.382,
+      "file": "frames/frame-02-at-13.382s.png",
+      "sha256": "40ff61deb7843b720c5e33914ae7800143c97e040e57dc0a79721550b0f4aef8",
+      "scene": {
+        "id": "s6",
+        "template": "broll-caption",
+        "startSec": 12.357,
+        "durationSec": 1.5,
+        "offsetSec": 1.025,
+        "windowSec": [
+          13.307,
+          13.457
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "timeSec": 16.711,
+      "file": "frames/frame-03-at-16.711s.png",
+      "sha256": "610d06b44ec5195a592351244780e975cc383f303a4281dcf76fe3cb1f520352",
+      "scene": {
+        "id": "s8",
+        "template": "stat-punch",
+        "startSec": 15.736,
+        "durationSec": 1.4,
+        "offsetSec": 0.975,
+        "windowSec": [
+          16.686,
+          16.736
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "timeSec": 21.807,
+      "file": "frames/frame-04-at-21.807s.png",
+      "sha256": "1b124374a1afdb5c6b46aafa8c609ae0ccd1a7f6fd4c89612ce7db8242c2cb69",
+      "scene": {
+        "id": "s12",
+        "template": "broll-caption",
+        "startSec": 20.806,
+        "durationSec": 1.452,
+        "offsetSec": 1.001,
+        "windowSec": [
+          21.756,
+          21.858
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "timeSec": 27.807,
+      "file": "frames/frame-05-at-27.807s.png",
+      "sha256": "f930b3eefa808b5c621f8be7b8a754ee1530f09ed7ac28b7fe7849222cf2a3bd",
+      "scene": {
+        "id": "s16",
+        "template": "outro-cta",
+        "startSec": 26.032,
+        "durationSec": 3,
+        "offsetSec": 1.775,
+        "windowSec": [
+          26.982,
+          28.632
+        ]
+      }
+    }
+  ]
+}

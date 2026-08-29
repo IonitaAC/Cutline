@@ -1,0 +1,53 @@
+{
+  "id": "broll-caption",
+  "durationPolicy": "asset_driven",
+  "durationRange": {
+    "min": 0.6,
+    "max": 6
+  },
+  "requires": [
+    {
+      "kind": "footage",
+      "count": 1
+    }
+  ],
+  "optional": [
+    {
+      "kind": "voice",
+      "count": 1
+    }
+  ],
+  "textSlots": {
+    "caption": {
+      "maxChars": 90,
+      "maxLines": 2,
+      "autoFit": true,
+      "minFontPx": 28,
+      "scaleKey": "caption",
+      "widthPct": 0.62
+    }
+  },
+  "allowedTransitionsIn": [
+    "cut",
+    "fade",
+    "push-left",
+    "blur-cross"
+  ],
+  "layouts": {
+    "16:9": {
+      "captionAnchor": "lower-third"
+    },
+    "9:16": {
+      "safeBox": {
+        "x": 60,
+        "y": 160
+      },
+      "captionAnchor": "lower-third"
+    }
+  },
+  "tracks": {
+    "background": 0,
+    "overlay": 1,
+    "text": 2
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "outro-cta",
+  "durationPolicy": "fixed_range",
+  "durationRange": {
+    "min": 2.5,
+    "max": 14.4
+  },
+  "requires": [],
+  "optional": [],
+  "textSlots": {
+    "tagline": {
+      "maxChars": 70,
+      "maxLines": 2,
+      "autoFit": true,
+      "minFontPx": 28,
+      "scaleKey": "subtitle",
+      "widthPct": 0.56
+    },
+    "cta": {
+      "maxChars": 50,
+      "maxLines": 1,
+      "autoFit": true,
+      "minFontPx": 34,
+      "scaleKey": "title",
+      "widthPct": 0.62,
+      "nowrap": true
+    }
+  },
+  "allowedTransitionsIn": [
+    "cut",
+    "fade",
+    "flash-white"
+  ],
+  "layouts": {
+    "16:9": {
+      "captionAnchor": "center"
+    },
+    "9:16": {
+      "safeBox": {
+        "x": 60,
+        "y": 160
+      },
+      "captionAnchor": "center"
+    }
+  },
+  "tracks": {
+    "background": 0,
+    "overlay": 1,
+    "text": 2
+  }
+}

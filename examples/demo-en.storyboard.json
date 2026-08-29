@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "meta": {
+    "title": "Humans.ai — digital identity",
+    "targetDurationSec": 32,
+    "language": "en",
+    "aspect": "16:9",
+    "styleProfile": "hype-trailer",
+    "musicBedId": null
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "intent": "hook",
+      "weight": "short",
+      "emphasis": "high",
+      "vo": null,
+      "note": "Silent open. Subtitle cut earlier (13 words needed 4.6s); title then cut 5 words to 3, once item 16 stopped counting the entrance as read time. 6 words was 2.50s of reading inside a 3s hook.",
+      "template": "title-card",
+      "slots": {
+        "kicker": "HUMANS.AI",
+        "title": "Your identity, digitised"
+      },
+      "generate": []
+    },
+    {
+      "id": "s2",
+      "intent": "context",
+      "weight": "medium",
+      "emphasis": "medium",
+      "vo": "We build the infrastructure that ties a digital avatar to the real person behind it.",
+      "template": "talking-head",
+      "slots": {
+        "lowerThirdName": "Andrei Ionita",
+        "lowerThirdRole": "Product Lead",
+        "showCaptions": true
+      },
+      "generate": [
+        {
+          "kind": "avatar",
+          "script": "We build the infrastructure that ties a digital avatar to the real person behind it.",
+          "options": { "voiceId": "default", "language": "en", "tone": "professional" },
+          "assetId": null,
+          "jobId": null
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "intent": "claim",
+      "weight": "medium",
+      "emphasis": "medium",
+      "vo": null,
+      "template": "broll-caption",
+      "slots": {
+        "caption": "One avatar, licensed across dozens of campaigns",
+        "captionPosition": "lower-third"
+      },
+      "generate": [
+        {
+          "kind": "footage",
+          "prompt": "Macro shot with cool light on a screen showing a digital profile, slow dolly move to the right",
+          "options": { "requestedDurationSec": 6, "motion": "slow", "aspect": "16:9" },
+          "assetId": null,
+          "jobId": null
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "intent": "emphasis",
+      "weight": "short",
+      "emphasis": "high",
+      "vo": null,
+      "note": "Pacing instrument. Do not cut this one.",
+      "template": "stat-punch",
+      "slots": {
+        "headline": "3.2M",
+        "support": "avatars generated"
+      },
+      "generate": []
+    },
+    {
+      "id": "s5",
+      "intent": "proof",
+      "weight": "medium",
+      "emphasis": "medium",
+      "vo": null,
+      "template": "broll-caption",
+      "slots": {
+        "caption": "Every playback leaves a verifiable trace",
+        "captionPosition": "lower-third"
+      },
+      "generate": [
+        {
+          "kind": "footage",
+          "prompt": "Wide shot of a dark studio with screens showing data graphs, very slow camera move",
+          "options": { "requestedDurationSec": 6, "motion": "slow", "aspect": "16:9" },
+          "assetId": null,
+          "jobId": null
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "intent": "proof",
+      "weight": "medium",
+      "emphasis": "medium",
+      "vo": "Every use is recorded, and the rights stay with the person who licensed their likeness.",
+      "template": "split-focus",
+      "slots": {
+        "caption": "The avatar stays tied to the real person",
+        "layout": "60-40",
+        "avatarSide": "left"
+      },
+      "generate": [
+        {
+          "kind": "avatar",
+          "script": "Every use is recorded, and the rights stay with the person who licensed their likeness.",
+          "options": { "voiceId": "default", "language": "en", "tone": "warm" },
+          "assetId": null,
+          "jobId": null
+        },
+        {
+          "kind": "footage",
+          "prompt": "An admin interface showing a licence ledger, slow vertical scroll, cool tones and high contrast",
+          "options": { "requestedDurationSec": 5, "motion": "slow", "aspect": "16:9" },
+          "assetId": null,
+          "jobId": null
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "intent": "emphasis",
+      "weight": "short",
+      "emphasis": "high",
+      "vo": null,
+      "template": "stat-punch",
+      "slots": {
+        "headline": "0 clones",
+        "support": "without consent"
+      },
+      "generate": []
+    },
+    {
+      "id": "s8",
+      "intent": "cta",
+      "weight": "medium",
+      "emphasis": "medium",
+      "vo": null,
+      "template": "outro-cta",
+      "slots": {
+        "tagline": "Infrastructure for digital identity",
+        "cta": "humans.ai"
+      },
+      "generate": []
+    }
+  ]
+}

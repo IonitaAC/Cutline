@@ -1,0 +1,16 @@
+{
+  "id": "split-focus",
+  "durationPolicy": "vo_driven",
+  "durationRange": { "min": 2.0, "max": 20.0 },
+  "requires": [{ "kind": "avatar", "count": 1 }, { "kind": "footage", "count": 1 }],
+  "optional": [{ "kind": "voice", "count": 1 }],
+  "textSlots": {
+    "caption": { "maxChars": 90, "maxLines": 2, "autoFit": true, "minFontPx": 26, "scaleKey": "caption", "widthPct": 0.44 }
+  },
+  "allowedTransitionsIn": ["cut", "fade", "push-left", "blur-cross"],
+  "layouts": {
+    "16:9": { "safeBox": { "x": 96, "y": 72 }, "captionAnchor": "lower-third" },
+    "9:16": { "safeBox": { "x": 48, "y": 140 }, "captionAnchor": "lower-third" }
+  },
+  "tracks": { "background": 0, "overlay": 1, "text": 2 }
+}

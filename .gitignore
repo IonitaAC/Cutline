@@ -1,0 +1,76 @@
+node_modules/
+.env
+.cache/
+.thumbnails/
+
+# Build outputs — regenerable from the storyboard JSON at any time (plan §2).
+#
+# Anchored. Unanchored, `index.html` matches at every depth, and it silently
+# swallowed `src/ui/public/index.html` — the Phase 7 UI's markup and its entire
+# stylesheet — so every Phase 7 commit shipped an `app.js` with no page to load
+# it and `npm run ui` served a 404 at `/` on any fresh clone. It worked here only
+# because the file was on disk. The composed HyperFrames output this line is
+# actually for is the one at the project root.
+/index.html
+compositions/*.html
+*.mp4
+
+# Final render outputs. `*.mp4` above already covers the videos, but the audio
+# graph also drops intermediate `.mix.wav` here (~11 MB per run) and those are
+# just as regenerable — `npm run build-video` rebuilds both from storyboard.v*.json.
+renders/
+
+# Content-addressed asset cache (Phase 2).
+assets/cache/
+
+# Run artifacts (Phase 2+).
+runs/
+
+# Phase 0 spike: fixtures regenerate from make-fixtures.mjs, index.html from
+# make-composition.mjs. The findings in spike/phase0/README.md are the artifact.
+spike/phase0/assets/
+spike/phase0/renders/
+spike/phase0/index.html
+
+# Locally-hosted model weights and the Python venv that runs them (~25 GB).
+# TESTING ONLY — these are not part of the handoff and must never be committed.
+# See tools/local-gen/README.md. The directory is inside the repo because the
+# machine has ~25 GB free on C: and ~800 GB on D:, so every cache the model
+# stack would otherwise put under the user profile is redirected here.
+Local-Hosted Models/
+
+# Baked fixture media. `*.mp4` above already covers the clips; the audio and the
+# stills need naming too. Each library's library.json IS committed — it is the
+# provenance record (what produced each file, under which licence) and it is
+# what makes a re-bake reproducible.
+assets/fixtures/**/*.wav
+assets/fixtures/**/*.png
+assets/fixtures/**/*.jpg
+
+# The raw SFX drop: 1366 files, ~1.2 GB, 62 categories. Testing input, and far
+# more than the tool needs — §12 puts SFX only at section boundaries, so a 30s
+# trailer uses two or three. Committing it would make every clone of this repo
+# pay 1.2 GB forever for sounds nobody ships.
+#
+# `assets/sfx/curated/` is the exception and IS committed: a handful of files,
+# a few MB, normalised to one format, with a manifest recording where each was
+# cut from and under what licence. That is what makes a fresh clone able to
+# render with sound — the same split as the fixture libraries above.
+assets/sfx/*/
+!assets/sfx/curated/
+# Sound Forge peak caches that came along with the drop. Not audio.
+*.sfk
+
+# dev-pipeline working directory: plans, gate verdicts, test reports.
+# Scratch for the build, not project state. HANDOFF.md and the session logs are the record.
+.pipeline/
+
+# Python bytecode from the local-gen bake scripts.
+tools/local-gen/__pycache__/
+
+# Music beds are synthesised by scripts/make-music.mjs, byte-identically, in
+# about three seconds. They are 44 MB of placeholder audio that every manifest
+# already tells you to replace with a licensed bed — so they are generated at
+# install rather than carried in git. `npm install` runs the generator; if you
+# ever need them back by hand, `npm run make-music`.
+assets/music/*.wav

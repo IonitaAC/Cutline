@@ -1,0 +1,17 @@
+# This project's QA story is byte-identical reproduction: golden frames compare
+# PNGs at SSIM 1.000000, and `composed.json` binds a render to a SHA-256 of
+# index.html. Line-ending translation is a silent way to change a file's bytes
+# between clones, so it is turned off everywhere rather than left to autocrlf.
+
+* -text
+
+# Explicitly binary, so no tool is ever tempted to diff or normalise them.
+*.png   binary
+*.jpg   binary
+*.mp4   binary
+*.wav   binary
+*.mp3   binary
+
+# LUTs are text, but FFmpeg reads them verbatim and `grade.strength` is applied
+# against the exact table. Kept byte-stable for the same reason as the frames.
+*.cube  binary

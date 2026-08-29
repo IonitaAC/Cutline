@@ -1,0 +1,149 @@
+{
+  "manifestVersion": 1,
+  "caseId": "licensing-explainer",
+  "approvedAt": "2026-08-28T10:24:36.157Z",
+  "approvedBy": "ionit@IonitaPC",
+  "approvedWith": "scripts/golden.ts --approve",
+  "source": {
+    "runId": "golden-licensing-explainer",
+    "version": 1,
+    "prompt": "Explain step by step how an avatar is licensed and how the right to use it is revoked. The audience is business customers assessing legal risk.",
+    "styleProfile": "product-explainer",
+    "language": "en",
+    "targetDurationSec": 40,
+    "musicBedId": "bed-calm-01",
+    "totalDurationSec": 40.001,
+    "sceneCount": 20,
+    "storyboardSha256": "17cdce8d5078f5177729411f323ddeadb336a5761d7ca4032a62269a4f9dfc81",
+    "compositionSha256": "3a9f1731441fc743d41a223d77eaba3b136e61d95ee57a812e0ef5129f9cf350"
+  },
+  "environment": {
+    "rendering": {
+      "platform": "win32",
+      "arch": "x64",
+      "chrome": "152.0.7928.2",
+      "hyperframes": "0.7.70",
+      "container": "none",
+      "adapters": "mock"
+    },
+    "measurement": {
+      "ffmpeg": "8.1.2-full_build-www.gyan.dev"
+    },
+    "informational": {
+      "node": "v24.15.0",
+      "hostname": "IonitaPC",
+      "dockerAvailable": true
+    }
+  },
+  "thresholds": {
+    "minSsim": 0.999,
+    "maxPeakDeviation": 24,
+    "maxMeanDeviation": 0.02,
+    "maxChangedPixelRatio": 0.0005,
+    "noiseFloor": 3
+  },
+  "frames": [
+    {
+      "index": 0,
+      "timeSec": 1.34,
+      "file": "frames/frame-00-at-1.34s.png",
+      "sha256": "dd3af4d051171477122079da4f67a16858d860f329c2975e453ea3f81b16aeae",
+      "scene": {
+        "id": "s1",
+        "template": "title-card",
+        "startSec": 0,
+        "durationSec": 2.13,
+        "offsetSec": 1.34,
+        "windowSec": [
+          0.95,
+          1.73
+        ]
+      }
+    },
+    {
+      "index": 1,
+      "timeSec": 7.73,
+      "file": "frames/frame-01-at-7.73s.png",
+      "sha256": "94bef58b4c397490e3db0b61d5fab5413deb812911f3bb5bc249e1043a7fb87f",
+      "scene": {
+        "id": "s4",
+        "template": "broll-caption",
+        "startSec": 6.39,
+        "durationSec": 2.13,
+        "offsetSec": 1.34,
+        "windowSec": [
+          7.34,
+          8.12
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "timeSec": 14.436,
+      "file": "frames/frame-02-at-14.436s.png",
+      "sha256": "183bd6070682ee24436b1ddeb506fee9d8e3cf3bbe700c1c1081c4e3a02c2a72",
+      "scene": {
+        "id": "s7",
+        "template": "title-card",
+        "startSec": 12.667,
+        "durationSec": 2.988,
+        "offsetSec": 1.769,
+        "windowSec": [
+          13.617,
+          15.255
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "timeSec": 23.027,
+      "file": "frames/frame-03-at-23.027s.png",
+      "sha256": "9c6722f513da87c2fe7b58379ce5fca347ac9c42127c9c3c5b4cffd0cd137321",
+      "scene": {
+        "id": "s11",
+        "template": "broll-caption",
+        "startSec": 22.002,
+        "durationSec": 1.5,
+        "offsetSec": 1.025,
+        "windowSec": [
+          22.952,
+          23.102
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "timeSec": 29.431,
+      "file": "frames/frame-04-at-29.431s.png",
+      "sha256": "f3079dcb1a44423eb014bc87d4817efc6c517d9e9fcdf136f956ea832c22988a",
+      "scene": {
+        "id": "s15",
+        "template": "stat-punch",
+        "startSec": 27.931,
+        "durationSec": 2.45,
+        "offsetSec": 1.5,
+        "windowSec": [
+          28.881,
+          29.981
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "timeSec": 38.676,
+      "file": "frames/frame-05-at-38.676s.png",
+      "sha256": "c4df01127a7c7618444529c213e0dddee84e2bc57bc0f696e6cff98bc7afd179",
+      "scene": {
+        "id": "s20",
+        "template": "outro-cta",
+        "startSec": 36.801,
+        "durationSec": 3.2,
+        "offsetSec": 1.875,
+        "windowSec": [
+          37.751,
+          39.601
+        ]
+      }
+    }
+  ]
+}

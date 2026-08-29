@@ -1,0 +1,77 @@
+{
+  "id": "corporate-clean",
+  "label": "Corporate Clean",
+  "selector": {
+    "blurb": "Measured pace, wide margins. For a report, an audit, an investor or board audience.",
+    "keywords": {
+      "en": ["report", "annual", "investor", "board", "results", "audit", "quarterly", "corporate", "stakeholders", "overview", "summary", "presentation"],
+      "ro": ["raport", "anual", "investitor", "rezultate", "audit", "trimestrial", "corporativ", "prezentare", "sumar"]
+    }
+  },
+
+  "canvas": {
+    "background": "#0B1220",
+    "accent": "#4C8DFF",
+    "scrimRadial": "radial-gradient(circle at 50% 45%, rgba(6,12,24,0.05) 0%, rgba(6,12,24,0.62) 100%)"
+  },
+
+  "pacing": {
+    "baseShotSec": 4.5,
+    "weightMultipliers": { "short": 0.7, "medium": 1.0, "long": 1.5 },
+    "curve": [[0.0, 1.15], [0.2, 1.0], [0.5, 0.95], [0.8, 1.0], [1.0, 1.1]],
+    "energyInfluence": 0.15,
+    "beatQuantizeToleranceMs": 90,
+    "quantizeTo": "half-bar",
+    "voPadSec": 0.45
+  },
+
+  "transitions": {
+    "budgetPer30s": 3,
+    "defaultDurationSec": 0.5,
+    "table": [
+      { "from": "talking-head", "to": "talking-head", "use": "cut" },
+      { "from": "broll-caption", "to": "broll-caption", "use": "cut" },
+      { "from": "*", "to": "stat-punch", "use": "cut" },
+      { "from": "stat-punch", "to": "*", "use": "cut" },
+      { "from": "*", "to": "*", "use": "fade", "durationSec": 0.5 }
+    ]
+  },
+
+  "type": {
+    "family": "'Inter', system-ui, sans-serif",
+    "scale": { "title": 64, "subtitle": 32, "caption": 30, "kicker": 18, "stat": 132 },
+    "weights": { "title": 600, "subtitle": 400, "caption": 400, "stat": 700 },
+    "tracking": { "title": "-0.01em", "stat": "-0.02em" },
+    "color": "#F4F7FB",
+    "scrim": "linear-gradient(transparent 45%, rgba(6,12,24,0.72) 100%)",
+    "autoFit": { "minScale": 0.8, "maxLines": 2 },
+    "safeBoxPct": { "x": 7.5, "y": 8.5 },
+    "minOnScreenSec": { "floor": 1.0, "perWord": 0.35 }
+  },
+
+  "grade": {
+    "location": "ffmpeg",
+    "lut": "assets/luts/neutral-corporate.cube",
+    "strength": 0.5,
+    "previewApprox": "contrast(1.02) saturate(0.98)"
+  },
+
+  "audio": {
+    "targetLufs": -16,
+    "musicGainDb": -22,
+    "duck": { "amountDb": -12, "attackMs": 250, "releaseMs": 500 },
+    "voGainDb": -3,
+    "sfxOnlyAtBoundaries": true,
+    "sfxSet": null,
+    "sfxGainDb": -16,
+    "musicEndsWith": "fade"
+  },
+
+  "lint": {
+    "minShotSec": 1.5,
+    "maxStaticShotSec": 8.0,
+    "maxSimultaneousTextElements": 2,
+    "hookMustLandBySec": 5.0,
+    "maxConsecutiveSameTemplate": 3
+  }
+}

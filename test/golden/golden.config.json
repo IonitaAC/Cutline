@@ -1,0 +1,56 @@
+{
+  "configVersion": 1,
+
+  "_what": "Golden-frame profile. A rule says WHAT is wrong; this file says HOW MUCH is too much. Same split as styles/*.json and src/lint/.",
+
+  "_defaultCases": "The ten eval prompts in src/plan/evalset.ts. This used to name a three-case subset chosen to span the parameter space (rapid-trailer/ro/30s/bed, corporate-clean/ro/45s/no bed, hype-trailer/en/20s/bed). The eval set was rebuilt and renamed; these three ids were not, so from then until 19 Aug 2026 a bare `npm run golden` intersected three dead ids with the approved set and printed `0 passed · 0 failed` — green, having checked nothing. The subset is not coming back: it is only worth its cost if someone maintains it against evalset.ts, and nobody did. Bare and --all now differ in one way only — --all names every eval prompt whether or not it has been approved, so an unapproved case is reported rather than skipped, while the bare run checks what is approved on disk. selectCases in scripts/golden.ts now refuses an empty selection instead of reporting it as a pass. The prompts are fixed; changing one in evalset.ts invalidates the goldens approved against it.",
+  "defaultCases": [
+    "platform-launch",
+    "creator-beta",
+    "licensing-explainer",
+    "investor-deck",
+    "ledger-explainer",
+    "open-beta",
+    "event-recap",
+    "annual-report",
+    "recruiting",
+    "partnership-announcement"
+  ],
+
+  "capture": {
+    "_timeoutMs": "Passed to hyperframes snapshot --timeout: how long the runtime gets to settle before the first seek. Default is 5000; raised because the first seek is the one that has to have fonts and video decoders ready.",
+    "timeoutMs": 8000,
+
+    "_headMarginSec": "Distance from a scene's start that a golden timestamp must keep. Derived by reading templates/: the latest entry tween is split-focus's caption band and outro-cta's CTA, both starting at +0.50s with duration 0.45s, settled at +0.95s. Measured consequence of getting this wrong: a frame captured 0.226s into s6 (mid caption entry, tween +0.18s for 0.45s) reproduced as two different images across six runs, SSIM 0.996327 between them.",
+    "headMarginSec": 0.95,
+
+    "_tailMarginSec": "Distance from a scene's end. broll-caption starts its exit at duration-0.35s and the hard-kill tl.set lands on the clip boundary itself, so 0.40 clears both.",
+    "tailMarginSec": 0.4,
+
+    "_maxFramesPerCase": "Each extra frame costs about 0.5s of Chrome on top of a ~7.5s fixed cost per case. Six covers a 20-60s video without turning the suite into a render.",
+    "maxFramesPerCase": 6
+  },
+
+  "thresholds": {
+    "_measured_noise": "Baseline on this machine, hyperframes 0.7.70 / chrome 146.0.7680.153: 39 frame pairs captured across repeated runs of an unchanged index.html at settled timestamps were byte-identical — SSIM exactly 1.000000, peak deviation 0, 0.0000% of pixels changed. The noise floor at sampled timestamps is zero, so none of these thresholds is absorbing observed noise. They exist so a difference too small for a human to see does not fail a build.",
+
+    "_measured_signal": "Four deliberate regressions, all reverted. (A) scrim opacity 1.00 to 0.97, whole-frame and invisible: ssim 0.9855-0.9873, peak 4-5/255, mean 0.218-0.425, changed 0.016-0.041%. (B) caption letter-spacing +0.4px, localised and visible: ssim 0.9945-0.9975, peak 225-235/255, mean 0.190-0.465, changed 0.098-0.223%. (C) pacing baseShotSec 0.9 to 1.15, a timing regression: ssim 0.99771-0.99984, peak 22-58/255, mean 0.0296-0.1033, changed 0.246-0.775%. (D) a uniform +2/255 brightness lift, the kind a lossy re-save or a grade slip produces: ssim 0.984961, peak 3.0/255, mean 1.1735, changed 0.0000%.",
+
+    "_why_four_numbers": "Case A is invisible and moves SSIM the most; case B is visible and moves it the least. SSIM alone would rank them backwards. In case C two frames measured SSIM 0.99971 and 0.99985 — above minSsim — and were caught only by mean deviation and changed-pixel ratio. In case D peak (3.0) and changed-pixel ratio (0.0000%) both stayed under threshold and only SSIM and mean deviation fired. Every metric here is load-bearing on at least one measured case, and no single one catches all four. Any one breach fails.",
+
+    "_minSsim": "0.9990. Sits between two measured anchors: identical capture is 1.000000, and the worst same-environment artefact this pipeline has produced is 0.996327 (a caption caught mid-tween, at a timestamp the selector now refuses to sample). That artefact is a real defect and fails at this threshold rather than being absorbed.",
+    "minSsim": 0.999,
+
+    "_maxPeakDeviation": "24/255, under 10% of range. The localised-change detector: case B moved a single pixel by 235/255 while barely moving SSIM. 24 sits an order of magnitude above the invisible case A (peak 5) and well below every real change measured.",
+    "maxPeakDeviation": 24,
+
+    "_maxMeanDeviation": "0.02/255 over the whole frame. The whole-frame-subtle detector, and the only metric that caught case A's smallest frames on its own. Identical capture measures exactly 0; the smallest real signal measured is 0.0201, so this threshold is at the edge of what the pipeline can produce and should be revisited if it starts firing on unchanged compositions.",
+    "maxMeanDeviation": 0.02,
+
+    "_maxChangedPixelRatio": "0.0005 = 0.05% of the frame = about 1000 pixels of 2073600, below one 96px glyph. The area detector. Deliberately does not fire on case A (0.016-0.041%), because a change that moves most pixels by one or two steps is a grade shift, which is mean deviation's job, not this one's.",
+    "maxChangedPixelRatio": 0.0005,
+
+    "_noiseFloor": "Per-pixel deviation, in luma steps, treated as PNG-to-YUV conversion noise rather than as change when counting changed pixels. Does not affect SSIM or peak deviation.",
+    "noiseFloor": 3
+  }
+}
