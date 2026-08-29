@@ -26,6 +26,9 @@ Brief → `1920×1080` or `1080×1920`, H.264 + AAC, mixed to broadcast‑standa
 > [What is not done](#what-is-not-done). This is a bring‑your‑own‑key tool: you
 > point it at your own provider account, and keys never leave your machine.
 
+>I am open to collaborations and suggestions on continuing the developement of
+>this tool. 
+
 ---
 
 ## What makes it different
