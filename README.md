@@ -248,4 +248,4 @@ inside a public repository. A fetch‑at‑install alternative is built and read
 it changes no rendered pixel — and asking GreenSock for written consent is the
 better long‑term answer; either takes GSAP off the critical path.
 
-Originally built at Humans.ai.
+Originally built for Humans.ai.
